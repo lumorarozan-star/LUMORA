@@ -1,0 +1,75 @@
+The Crowdfunder website connects to one of several different business-oriented equity crowdfunding websites. It offers EGCs or small business several avenues of funding, including equity, convertible notes, and debt. The primary advantage is the ability to raise equity capital without big fees, lots of federal regulations, and red tape.
+
+Business Domicile: State and Local Considerations
+
+There are multiple reasons why an entrepreneur may want to consider geographic location when forming and operating a business. Of course, one practical consideration is where the entrepreneur lives, at least in terms of operating a small local or regional business. However, there are other important considerations, such as differing formation/incorporation laws, widely varying levels of regulation, different types of permitting, and other relevant factors. As a rule, a corporation is considered a citizen of both its state of incorporation and the state of its principal place of business.
+
+The state where a person lives is not necessarily the state in which they must form and/or operate the business. For example, if a person lives in the New York City metro area, they might well have a choice of New York or New Jersey, or even Connecticut, Delaware, or Pennsylvania. The same may be true for the metro areas of other large cities. Additionally, even if a person lives in the middle of North or South Dakota, they might choose to start a business in another jurisdiction, such as Delaware, Alabama, or Wyoming, due to favorable formation regulations. The following section discusses the issue of choice of jurisdiction when forming a limited liability entity such as a corporation or an LLC.
+
+Choice of State When Incorporating/Registering Your Business
+
+Business entities seeking the protection of limited liability must be registered with a state. This typically includes corporations, LLCs, and LPs. Additionally, if a corporation seeks to sell stock to investors in a specific state (called an intrastate offering), it must be registered in that state. The first step is to select the type of entity to be created and then file the appropriate paperwork with the state. Each entity is typically created through the office of the secretary of state (or, in the case of Kentucky, Massachusetts, Pennsylvania, and Virginia, the secretary of the commonwealth), with each state having a different process for creating the entity. The Balance , a small business resource website, lists all state government offices in which to file the appropriate paperwork (https://www.thebalancesmb.com/secretary-of-state-websites-1201005).
+
+Forming a business in the state where the entrepreneur is physically located is generally the easiest way to create the entity through which the entrepreneur will conduct business. Some entrepreneurs choose to create their business entity in other states for privacy reasons or for tax savings. The entrepreneur will still have to file and pay taxes in every state in which the business operates and will have to register its presence in the state in which it is physically located. Some investors might prefer out-of-state incorporation, and the entrepreneur needs to remember that the corporation will be subject to taxes, filing requirements, and other fees imposed by each state of operation and the state of incorporation.
+
+Delaware is a particularly popular state in which to incorporate due to the ease of regulations regarding ownership structure and business-friendly laws; Nevada and Wyoming are popular as well for the same reasons. The reason these states are popular is that initial fees are cheap, there are little or no renewal fees, and the states emphasize asset protection. While Delaware, Nevada, and Wyoming offer good reasons to incorporate, they are not best choice for every business. If a business incorporates in one state but does business primarily in another, in all likelihood, it may very well have to pay the second state’s fees and/or taxes in addition to those of the first state. Entrepreneurs need to consider cost and ease of operations when determining the state in which to create their business entity.
+
+Multistate Taxation
+
+Most businesses have a website and are glad to sell products to any buyer, regardless of where the buyer is located. Amazon is an example of a company that capitalized on the concept of Internet sales. Amazon collects sales tax from all forty-five states that have a statewide sales tax because it owes tax in every state and city in which it operates.
+
+Multistate taxation is not something that most small businesses consider, but it is an issue that can arise in many different circumstances. For example, professional basketball players may be taxed by the state, or even the city, in which they play. This means that an NBA player could owe taxes in over 20 states if he went to every game. Just sitting on the bench in 20 different states could trigger multistate taxation, and, if the team plays in other countries, foreign taxes could also be owed. This is true for every sport and every business that operates in multiple states or other countries. It is not only multibillion-dollar corporations that are affected, but small businesses and individuals as well.
+
+Most online multistate businesses now collect and pay sales taxes in those states with a sales tax. This was not always the case, however. For years, Amazon and other online retailers sold products without collecting any state or local sales taxes at all. The legal requirement that companies did not have to collect sales taxes in a state unless they have a “physical presence,” such as warehouses, offices, and/or employees, gave online companies carte blanche to ignore state and local taxes for many years.” “Amazon’s Local, State and Federal Tax Issues Explained.” n.d. https://itep.org/amazons-local-state-and-federal-tax-issues-explained/ Until the 2018 US Supreme Court decision in South Dakota v. Wayfair , states generally did not require online sellers to collect and remit sales tax to the state. However, this case changed the rules by creating the concept of an economic nexus , a virtual connection with a state based on sales volume or number of transactions. This now means, in most states, that if your business meets a threshold of $100,000 in sales in that state, it may now require you to collect sales tax on online transactions. Therefore, your online business may have to collect and remit sales tax to as many as forty-five states (five states do not have a sales tax). All entrepreneurs need to develop an understanding of how the Internet and the related tax laws and regulations will affect their planned business operations. Creating a company in another state will no longer automatically avoid multistate taxes and regulations.
+
+Technology Considerations
+
+Most new entrepreneurs have some familiarity with technology, whether something as basic as social media or more advanced as extensive website development skills. However, most small businesses face challenges in the areas of information technology security and compliance with legal and regulatory requirements.
+
+Not all small businesses face these challenges. They are most common in companies that handle private information, such as health records or credit card data. The storage and protection of this type of information must comply with government regulations. For example, a small government IT contractor that deals with any type of classified governmental information would need to ensure classified information was protected per regulations and not at risk of exposure. In the healthcare field, recent hacks of patient health data, some of which are handled by small businesses such as a solo practice physician’s office, demonstrate the challenges of data protection. It is a significant challenge for companies with relatively small budgets to protect data. Technology security adds large costs and requires skilled personnel, for any business, large or small. summarizes the choices of business structure discussed throughout this chapter.
+
+Summary
+
+Multiple considerations play a role in the selection of the best business structure for each entrepreneur. This decision flows from the entrepreneur’s vision of how the proposed business will operate and affects all aspects of business operations. The decision includes issues related to legal liability, taxation, and the ability to raise capital. This process may also include consideration of the best state to form and operate in, as a result of taxation, regulation, and other related matters.
+
+Review Questions
+
+States can levy a sales tax on items sold online to a customer in a different state if ________.
+
+the business has a nexus with that state
+
+there is a contract between the business and the state comptroller
+
+the items sold are over $300
+
+the business is one that only sells foreign-made items
+
+As a general rule, LLCs, GPs, and SPs are taxed as ________.
+
+corporations
+
+not taxed
+
+individuals
+
+taxed twice, once as entity and once as individuals
+
+Entrepreneurs can choose what state to incorporate in, and many choose ________.
+
+New York
+
+Delaware
+
+California
+
+Texas
+
+Discussion Questions
+
+What are the general guidelines used to determine where your business must pay sales taxes for sales made online?
+
+equity crowdfunding 
+raising of capital through the online sale of securities to the general public 
+
+economic nexus 
+virtual connection with a state based on sales volume or number of transactions

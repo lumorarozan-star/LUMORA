@@ -1,0 +1,67 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Identify the major areas of operations management (money, methods, machines, people, and leadership)
+
+Develop a checklist of operational needs
+
+From the start, every entrepreneur needs a business plan. Your business plan will keep you focused on the very early stages of the business, when it is easy to be distracted. A written business plan can help redirect you back to your original idea.
+
+Business plans can be divided into four different types: operational, strategic, tactical, and contingency. In this section, the focus will be on the operational plan, the activities that an entrepreneur-owner absolutely needs to do. The core business activities and how those activities interface with customers are key to a business’s long-term success. Business plans are discussed in more detail in Business Model and Plan .
+
+Operational Business Plan
+
+In the early 1900s, the mechanical engineer and management consultant Frederick Taylor introduced scientific management techniques into manufacturing industries. Since then, operational planning has evolved into a major component of successfully managing a business. An operational business plan details the what, when, who, how long, with what, and how much of company activities. This type of plan may list specific functions: What the activities of the business are, when those activities occur, who is responsible for various tasks, how long each activity will occur, what tools or equipment are required, and how much time and funding are needed.
+
+Operational business plans should be flexible enough to allow for challenges that will occur. Some changes must be made on a daily or even an hourly basis. Other changes may be necessary only occasionally throughout the year. However, the purpose of the operational plan is to provide direction and guidance. This way, everyone in the business knows their specific assignments, who is responsible for individual tasks, and when major events occur.
+
+Creating a table or chart in an Excel or other spreadsheet format can help your planning and scheduling. illustrates how work station scheduling for a grocery store can be displayed in an Excel spreadsheet. Functional activities, specific job tasks, work shifts, or work stations are listed as column headings. Hours of operations are listed as row headings. Employees’ names are entered into individual cells, showing who is assigned to each specific task or station. The table doesn’t show every position, but enough positions are listed to give you an idea of how to use the same format for your own business.
+
+This type of schedule displays every functional position, the hours that each position has to be covered, and which employee is assigned to that function at what time. The manager can look at this schedule and know that each function has been assigned to an employee during a definite time period. If the work is not being completed, this type of schedule can help a manager make an informed decision about whether to hire more employees. Furthermore, if a problem occurs, the manager knows which employee(s) were working at that station when the problem occurred and can go directly to the employee(s) for information. When an employee is unable to fulfill a shift, the manager can change the schedule quickly to ensure that every task is being completed and every position is attended to.
+
+Individual schedules and assigned work stations can also be displayed in a worksheet ( ). This allows the manager to schedule an employee for the proper number of hours per week and helps budget payroll expenses. Employees know where they are expected to be and when they are scheduled to take lunch or dinner breaks, and the manager knows where the employee should be. When operational questions arise, the manager knows who was scheduled to be at the site and can go directly to that employee.
+
+Using tools such as spreadsheets for scheduling and managing day-to-day operations brings organization and stability to daily operations. Managers know that each task has a person assigned to it, and employees know where they should be or what they should be doing throughout the day. Complex businesses with many employees and many functions need more planning and structure. Businesses with very few employees can be less structured. However, a written plan should list most tasks and activities that need to be accomplished, who will do them, and when.
+
+Many templates and spreadsheets are available online that small employers can use to organize and schedule employees. Using key terms—for example, employee , schedule , work station , template —in popular search engines can produce multiple results.
+
+Scheduling Sounds Simple
+
+Scheduling materials and parts for a fixed operation can be difficult. However, it can be even more challenging to coordinate your personal schedule with on-demand childcare needs near your workplace. Avni Patel Thompson undertook this massive challenge when she started Poppy , an on-demand childcare service, in 2015.
+
+Recruiting customers and employees for any business can be challenging, but when a company business model is centered around customers who have unscheduled demands and employees who want consistent income, the company needs a high-tech solution. Poppy was an app where parents could submit their request for a caregiver. The app’s algorithm would then scan all available caregivers who were available during the window of time requested and were located reasonably nearby. After the app did its work, a staff member would make the final decision and confirm the caregiver with the family.
+
+Unfortunately, Poppy succumbed to the overall market and economic conditions plaguing the child care profession and closed in December 2018, but the business model is an example of one way to solve complex scheduling issues.
+
+Questions about Poppy and its scheduling procedures:
+
+How is an app better suited for this type of scheduling requirements than a full-time employee?
+
+What requirements are mandated for the customer? Employee? Company?
+
+Will a new application of technology overcome other economic and marketing factors?
+
+How reliable is the technology? What potential threats to the “established” method of scheduling are possible when technology is updated?
+
+For tasks requiring attention on a monthly, quarterly, or annual basis, a simple organizer/calendar can be an excellent tool to help organize and remind you of what needs to be done and when. Tasks that you must complete on time throughout the year include payroll tax deposits and reports, insurance renewal applications, permits and license renewals, employee training and recertification requirements, and account billing to certain customers. A calendar also can help you schedule advertising and marketing activities. Some events occur regularly each year at the same time or within a known time frame. This can help remind you when to start your advertising and marketing campaigns.
+
+You can plan for major maintenance and repair in advance or keep track of scheduled price increases, pay raises, adding or removing menu items, rearranging shelving for seasonal products, and major cleaning or maintenance activities.
+
+As you start your business, you may need to make some adjustments to your operational plan. An entrepreneur might overlook factors that occur regularly. Or a new entrepreneur may have considered some factors to be minimally influential when in fact they may be significant. Entrepreneurs might give high priority to influences that never materialize. Once the business is open, customers and competitors may not behave as expected. Employees may have skill sets that were omitted from the written plan, or they may lack needed skill sets. Even a well-written operational plan will most likely need to be tweaked shortly after operations start. But if you formulate your plan correctly at the beginning, your functional operational plan should rarely need a complete overhaul.
+
+Control
+
+One element that should be included in every operational plan is control. In an operational plan, a marketing plan, an employee development plan, or any other type of plan used in business, control refers to the measurement of outcomes and an evaluation of the activities that led to those outcomes. The control element of a business plans answers the questions, “Have we accomplished what we wanted to accomplish?” and “Have we met our goals within the time frame that we wanted?” Without measuring performance outcomes, the entrepreneur does not know if the business is operating as expected, worse than expected, or better than expected.
+
+If a business performs better than expected, the entrepreneur must consider if the original expectations were too low or if some other factor contributed to the better-than-expected performance. On the other hand, if the business performed worse than expected, two reviews must be conducted. First, why are outcomes less than expected and what can be changed to improve performance? Second, how do lower outcomes affect the viability of the business?
+
+Comparing actual outcomes with expected outcomes is a form of internal comparison called baselining . Baselining is important because the entrepreneur must conduct a self-evaluation on what the business has done versus what it can or should do. An entrepreneur can decide to adjust a business’s capability after conducting a baseline study. However, internal comparisons should be coupled with an external analysis, called benchmarking. By comparing your business with a close competitor’s or with the industry average, you can get a better idea of how your business fits into the larger market.
+
+Industry Benchmarks
+
+If a basketball team scores sixty-eight points, do they win? If a baseball team scores four runs, do they win? If a soccer team scores five goals, have they lost? The answer to all three questions is simple: We need more information. Without knowing the other team’s score, we don’t know if a team has won or lost. There must be some other score for comparison; otherwise, the points scored are meaningless.
+
+Similarly, businesses need to compare their individual performances with some external performance measurement. The comparison with an industry average, a leader within the industry, or a market segment is called benchmarking . Benchmarking allows a direct comparison of your company with the collective whole of the industry or market, or with an industry leader. By looking at several performance measurements, you can see if your company is performing at a level that will sustain itself over the long term or if your company’s local market is atypical compared with another company’s market. If the performance level of a startup company does not match the industry average or the industry leader, that does not mean that the company is poorly managed or cannot be profitable. Underperforming industry leaders indicates only that your company is not the same as those leaders. Frequently, benchmarking against a local market area is better than benchmarking against national leaders or the industry as a whole.
+
+Operations Management

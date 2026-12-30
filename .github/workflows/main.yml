@@ -1,0 +1,103 @@
+name: Build LUMORA Android APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lumora-android-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build LUMORA APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout LUMORA Project
+        uses: actions/checkout@v4
+
+      - name: Locate Android Gradle Project
+        shell: bash
+        run: |
+          set -e
+          WRAPPER=$(find . -type f -name gradlew -not -path './.git/*' -print -quit)
+          if [ -z "$WRAPPER" ]; then
+            echo "::error::No gradlew found."
+            exit 1
+          fi
+          ANDROID_ROOT=$(cd "$(dirname "$WRAPPER")" && pwd)
+          echo "ANDROID_ROOT=$ANDROID_ROOT" >> "$GITHUB_ENV"
+
+      - name: Set Up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set Up Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-read-only: false
+
+      - name: Strip Google Services Plugin in Runner Workspace
+        shell: bash
+        run: |
+          set -e
+          for f in "$ANDROID_ROOT/app/build.gradle" "$ANDROID_ROOT/app/build.gradle.kts" "$ANDROID_ROOT/build.gradle" "$ANDROID_ROOT/build.gradle.kts"; do
+            if [ -f "$f" ]; then
+              sed -i -E '/com\.google\.gms\.google-services|google-services/d' "$f"
+            fi
+          done
+
+      - name: Create debug.keystore Where LUMORA Expects It
+        shell: bash
+        run: |
+          set -e
+          KEYSTORE_PATH="$ANDROID_ROOT/debug.keystore"
+          if [ ! -f "$KEYSTORE_PATH" ]; then
+            keytool -genkeypair \
+              -keystore "$KEYSTORE_PATH" \
+              -storepass android \
+              -keypass android \
+              -alias androiddebugkey \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+          ls -la "$KEYSTORE_PATH"
+
+      - name: Grant Gradle Permission
+        run: chmod +x "$ANDROID_ROOT/gradlew"
+
+      - name: Build LUMORA Debug APK
+        shell: bash
+        run: |
+          set -e
+          cd "$ANDROID_ROOT"
+          ./gradlew --no-daemon --stacktrace assembleDebug -x processDebugGoogleServices
+
+      - name: Verify APK Files
+        shell: bash
+        run: |
+          set -e
+          APK_COUNT=$(find "$ANDROID_ROOT" -type f -path '*/build/outputs/apk/*/*.apk' | wc -l)
+          echo "Generated APK count: $APK_COUNT"
+          if [ "$APK_COUNT" -eq 0 ]; then
+            echo "::error::Build finished but no APK was generated."
+            exit 1
+          fi
+          find "$ANDROID_ROOT" -type f -path '*/build/outputs/apk/*/*.apk' -exec ls -lh {} \;
+
+      - name: Upload LUMORA APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: LUMORA-debug-APKs
+          path: '**/build/outputs/apk/**/*.apk'
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 14

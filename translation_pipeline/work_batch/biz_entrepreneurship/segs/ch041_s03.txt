@@ -1,0 +1,91 @@
+This is illustrated in the real-life example of the ride-sharing company Uber . One of the early investors in the company was Benchmark Capital . In the initial round of (venture capital) financing, Benchmark invested $12 million in Uber in exchange for stock. That stock, as of its IPO date in May 2019, was valued at over $6 billion, which is the price that the founders would have to pay to get Benchmark’s share back.
+
+Some financing sources are neither debt nor equity, such as gifts from family members, funds from crowdfunding websites such as Kickstarter , and grants from governments, trusts, or individuals. The advantages and disadvantages of these sources are discussed in Special Funding Strategies .
+
+Researching Venture Capital Sources
+
+Perform an internet search for venture capital firms. Review their websites to determine what specific industries each firm invests in. Would your idea for a business fit with any of these firms? What are some aspects that would indicate a good fit?
+
+Summary
+
+Entrepreneurial financing is concerned with understanding the funding requirements for a new business and what sources of funds are available. Each source comes with different expectations and requirements. Equity financing provides the entrepreneur with maximum flexibility: Dividends are not required and can be made when cash flow is strong enough to meet all obligations of the firm. Debt financing restricts financial flexibility but can be cheaper under some circumstances. For example, SBA loans can be subsidized by the federal government. Financing is not a one-size-fits-all procedure.
+
+Review Questions
+
+What are the different stages in a company’s lifecycle?
+
+How do financing requirements change at different stages of a company’s lifecycle?
+
+What are the two most common categories of financing available to an entrepreneur?
+
+What is the Small Business Administration?
+
+What is an SBA loan?
+
+Discussion Questions
+
+How do funding requirements differ in each stage of a company’s lifecycle? Why?
+
+What are the advantages and disadvantages of different sources of financing?
+
+How does collateral factor into your financing options?
+
+Case Questions
+
+Crowdfunding platforms, such as Kickstarter or GoFundMe, allow startups to access many different investors who may be able to contribute only small amounts in return for relatively small rewards. In the case of the iBackPack, those providing funds through Kickstarter were largely unaware of the company’s postfunding operations.
+
+How did the lack of oversight harm investors?
+
+How might this situation have been different if a single angel investor had been involved?
+
+Suggested Resources
+
+Small Business Administration lending program: https://www.sba.gov/funding-programs/loans
+
+“The Top Twenty Venture Capitalists Worldwide,” New York Times (March 27, 2017): https://www.nytimes.com/interactive/2017/03/27/technology/Top-20-Venture-Capitalists.html?_r=0
+
+National Public Radio “How I Built This” podcast series (example episodes: Instagram, Airbnb, Spanx): https://www.npr.org/podcasts/510313/how-i-built-this
+
+TED Radio Hour (example episodes: Big Data Revolution, Disruptive Leadership): https://www.npr.org/programs/ted-radio-hour/?showDate=2019-07-05
+
+angel investor 
+wealthy, private individual seeking investment options with a greater potential return than is generally available with traditional publicly traded stocks 
+
+collateral 
+something of value pledged to secure a loan 
+
+debt financing 
+borrowing funds that must be repaid, usually with interest 
+
+early stage 
+company lifecycle stage in which the product or service has begun development 
+
+equity financing 
+funds provided in exchange for a share of ownership in a business 
+
+financing 
+raising money to fund the startup and operation of a business 
+
+fixed assets 
+major purchases with a long life, such as buildings, land, and so on 
+
+funds 
+financial resources for acquiring assets 
+
+initial public offering (IPO) 
+process by which a company lists its ownership shares on a public stock exchange 
+
+mature stage 
+company lifecycle stage in which the business has reached commercial viability 
+
+seed stage 
+company lifecycle stage in which the business is largely still an idea 
+
+valuation 
+estimate of a company’s worth 
+
+venture capitalist 
+individual or investment firm that specializes in funding startup companies 
+
+working capital 
+funds available for day-to-day operations

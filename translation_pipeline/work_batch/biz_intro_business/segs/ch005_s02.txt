@@ -1,0 +1,75 @@
+There are two types of inflation. Demand-pull inflation occurs when the demand for goods and services is greater than the supply. Would-be buyers have more money to spend than the amount needed to buy available goods and services. Their demand, which exceeds the supply, tends to pull prices up. This situation is sometimes described as “too much money chasing too few goods.” The higher prices lead to greater supply, eventually creating a balance between demand and supply.
+
+Cost-push inflation is triggered by increases in production costs, such as expenses for materials and wages. These increases push up the prices of final goods and services. Wage increases are a major cause of cost-push inflation, creating a “wage-price spiral.” For example, assume the UAW (United Automobile, Aerospace, and Agricultural Implement Workers of America International Union—labor union advocating for employees in those industries) negotiates a three-year labor agreement that raises wages 3 percent per year and increases overtime pay. Carmakers will then raise car prices to cover their higher labor costs. Also, the higher wages will give autoworkers more money to buy goods and services, and this increased demand may pull up other prices. Workers in other industries will demand higher wages to keep up with the increased prices, and the cycle will push prices even higher.
+
+How Inflation Is Measured
+
+The rate of inflation is most commonly measured by looking at changes in the consumer price index (CPI) , an index of the prices of a “market basket” of goods and services purchased by typical urban consumers. It is published monthly by the Department of Labor . Major components of the CPI, which are weighted by importance, are food and beverages, clothing, transportation, housing, medical care, recreation, and education. There are special indexes for food and energy. The Department of Labor collects about 100,000 retail price quotes and 8,000 housing rent figures to calculate the CPI.
+
+The CPI sets prices in a base period at 100. The base period, which now is 1982–1984, is chosen for its price stability. Current prices are then expressed as a percentage of prices in the base period. A rise in the CPI means prices are increasing. For example, the CPI was 324.8 in September 2025, meaning that prices have more than tripled since the base period.
+
+Changes in wholesale prices are another important indicator of inflation. The producer price index (PPI) measures the prices paid by producers and wholesalers for various commodities, such as raw materials, partially finished goods, and finished products. The PPI, which uses 1982 as its base year, is actually a family of indexes for many different product categories, including crude goods (raw materials), intermediate goods (which become part of finished goods), and finished goods. For example, the PPI for finished goods is currently 266.01, which represents an annual growth rate of approximately 3 percent. The PPI for chemicals is 350.83, with an annual growth rate of nearly 3.5 percent. Examples of other PPI indexes include processed foods, lumber, containers, fuels and lubricants, metals, and construction. Because the PPI measures prices paid by producers for raw materials, energy, and other commodities, it may foreshadow subsequent price changes for businesses and consumers.
+
+The Impact of Inflation
+
+Inflation has several negative effects on people and businesses. For one thing, inflation penalizes people who live on fixed incomes. Let’s say that a couple receives $2,000 a month retirement income beginning in 2026. If inflation is 10 percent in 2027, then the couple can buy only about 91 percent (100 ÷ 110) of what they could purchase in 2018. Similarly, inflation hurts savers. As prices rise, the real value, or purchasing power, of a nest egg of savings deteriorates.
+
+What is a business cycle? How do businesses adapt to periods of contraction and expansion?
+
+Why is full employment usually defined as a target percentage below 100 percent?
+
+What is the difference between demand-pull and cost-push inflation?
+
+Summary of Learning Outcomes
+
+How do economic growth, full employment, price stability, and inflation indicate a nation’s economic health?
+
+A nation’s economy is growing when the level of business activity, as measured by gross domestic product (GDP) is rising. GDP is the total value of all goods and services produced in a year. The goal of full employment is to have a job for all who can and want to work. How well a nation is meeting its employment goals is measured by the unemployment rate. There are four types of unemployment: frictional, structural, cyclical, and seasonal. With price stability, the overall prices of goods and services are not moving very much either up or down. Inflation is the general upward movement of prices. When prices rise, purchasing power falls. The rate of inflation is measured by changes in the consumer price index (CPI) and the producer price index (PPI). There are two main causes of inflation. If the demand for goods and services exceeds the supply, prices will rise. This is called demand-pull inflation. With cost-push inflation, higher production costs, such as expenses for materials and wages, increase the final prices of goods and services.
+
+business cycles 
+Upward and downward changes in the level of economic activity.
+
+consumer price index (CPI) 
+An index of the prices of a “market basket” of goods and services purchased by typical urban consumers.
+
+cost-push inflation 
+Inflation that occurs when increases in production costs push up the prices of final goods and services.
+
+cyclical unemployment 
+Unemployment that occurs when a downturn in the business cycle reduces the demand for labor throughout the economy.
+
+demand-pull inflation 
+Inflation that occurs when the demand for goods and services is greater than the supply.
+
+economic growth 
+An increase in a nation’s output of goods and services.
+
+frictional unemployment 
+Short-term unemployment that is not related to the business cycle.
+
+full employment 
+The condition when all people who want to work and can work have jobs.
+
+gross domestic product (GDP) 
+The total market value of all final goods and services produced within a nation’s borders each year.
+
+inflation 
+The situation in which the average of all prices of goods and services is rising.
+
+producer price index (PPI) 
+An index of the prices paid by producers and wholesalers for various commodities, such as raw materials, partially finished goods, and finished products.
+
+purchasing power 
+The value of what money can buy.
+
+recession 
+A decline in GDP that lasts for at least two consecutive quarters.
+
+seasonal unemployment 
+Unemployment that occurs during specific seasons in certain industries.
+
+structural unemployment 
+Unemployment that is caused by a mismatch between available jobs and the skills of available workers in an industry or region; not related to the business cycle.
+
+unemployment rate 
+The percentage of the total labor force that is not working but is actively looking for work .

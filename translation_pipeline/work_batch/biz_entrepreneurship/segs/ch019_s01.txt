@@ -1,0 +1,61 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Define entrepreneurial opportunity
+
+Discuss Joseph Schumpeter’s theories of opportunity
+
+Identify key drivers of opportunity
+
+Aspiring entrepreneurs can come up with ideas all day long, but not every idea is necessarily a good idea. For an idea to be worth pursuing, we must first determine whether the idea translates into an entrepreneurial opportunity . Entrepreneurial opportunity is the point at which identifiable consumer demand meets the feasibility of satisfying the requested product or service. In the field of entrepreneurship, specific criteria need to be met to move from an idea into an opportunity. It begins with developing the right mindset—a mindset where the aspiring entrepreneur sharpens their senses to consumer needs and wants, and conducts research to determine whether the idea can become a successful new venture.
+
+In some cases, opportunities are found through a deliberate search, especially when developing new technologies. In other instances, opportunities emerge serendipitously, through chance. But in most cases, an entrepreneurial opportunity comes about from recognizing a problem and making a deliberate attempt to solve that problem. The problem may be difficult and complex, such as landing a person on Mars, or it may be a much less complicated problem such as making a less expensive and more comfortable mattress, as companies like Casper and Purple did.
+
+Theories of Opportunity
+
+In the twentieth century, economist Joseph Schumpeter , as shown in , stated that entrepreneurs create value “by exploiting a new invention or, more generally, an untried technological possibility for producing a new commodity or producing an old one in a new way, by opening up a new source of supply of materials or a new outlet for products, by reorganizing an industry” or similar means. Joseph Schumpeter. Capitalism, Socialism, and Democracy , 3rd ed. (New York: Harper Torchbooks, Harper and Row Publishers, 1950), 132–134. 
+
+According to Schumpeter, entrepreneurial innovation is the disruptive force that creates and sustains economic growth, though in the process, it can also destroy established companies, reshape industries, and disrupt employment. He termed this force creative destruction . Schumpeter described business processes, including the concept of downsizing, as designed to increase company efficiency. The dynamics of businesses advances the economy and improves our lifestyle, but the changes (sometimes through technology) can make other industries or products obsolete. For instance, Schumpeter provided the example of the railroad changing the way companies could ship agricultural products quickly across the country by rail and using ice “cold cars,” while at the same time, destroying the old way of life for many ranchers who wrangled cattle from one location to their intended commercial destination.
+
+Today, we might think of the displacement of taxi drivers by ride-sharing services such as Uber and Lyft as a modern-day example of this concept. To own and operate a New York City cab, for instance, one must buy what is called a taxi medallion, which is basically the right to own and operate a cab. Drivers take out loans to buy these medallions, which cost hundreds of thousands of dollars. But now, ride-sharing services have eaten in to the taxi industry, all but destroying the value of the medallions, and the ability of taxi drivers to make the same money they were before the popular services existed. This change has left many taxi drivers in financial ruin. Winnie Hu. “Taxi Medallions, Once a Safe Investment, Now Drag Owners Into Debt.” The New York Times . September 10, 2017. https://www.nytimes.com/2017/09/10/nyregion/new-york-taxi-medallions-uber.html Schumpeter argued that this cyclic destruction and creation was natural in a capitalist system, and that the entrepreneur was a prime mover of economic growth. To him, the goal was to progress, and progression starts with finding new ideas. He identified these methods for finding new business opportunities:
+
+Develop a new market for an existing product.
+
+Find a new supply of resources that would enable the entrepreneur to produce the product for less money.
+
+Use existing technology to produce an old product in a new way.
+
+Use an existing technology to produce a new product.
+
+Finally, use new technology to produce a new product.
+
+We can understand theories of opportunity as related to supply or demand, or as approaches to innovations in the use of technology. The first situation is a demand opportunity, whereas the remaining situations are supply situations. The final three incorporate technological innovations. Supply and demand are economic terms relating to the production of goods.
+
+Supply is the amount of a product or service produced. Demand is the consumer or user desire for the outputs, the products, or services produced. We can use the ideas from Schumpeter to identify new opportunities. Our focus is on identifying where the current or future supply and the current or future demand are not being met or are not aligned, or where technological innovation can solve a problem.
+
+More recent research has expanded on the concept of technological entrepreneurial opportunities, identifying several areas: creating new technology, utilizing technology that has not yet been exploited, identifying and adapting technology to satisfy the needs of a new market, or applying technology to create a new venture. Jamalia Behrooz, Reza MohammadKazemi, Jahangir Yadollahi Farsi, and Ali Mobini Dehkordi. “Theories of Opportunity Creation and Effective Entrepreneurial Actions in Opportunity Creation Context.” Decision Science Letters 7, no. 4 (2018): 443–454. 
+
+Regardless of which of Schumpeter’s paths entrepreneurs pursue, before investing time and money, the business landscape requires a thorough investigation to see whether there is an entrepreneurial opportunity. Remember, entrepreneurial opportunity is the point at which identifiable consumer demand meets the feasibility of satisfying the requested product or service . “Feasibility” in this definition includes identifying a sizable target market interested in the product or service that has sufficient profitability for the venture’s financial success.
+
+Chester Carlson
+
+Chester Carlson , a physicist, inventor, and patent attorney, spent ten years searching for a company to develop and manufacture a new photographic machine for office use to make copies faster and for less money. Carlson went on to found the XEROX Corporation , the company that made the first photocopy machines. Can you imagine a school or office today without a photocopy machine? The companies that Carlson approached with his invention missed the opportunity to invest. For Carlson, it was the beginning of a technology product development company that has been granted more than 50,000 patents worldwide.
+
+Today, Xerox continues to innovate. Visit the innovation section of its website (https://www.xerox.com/en-us/innovation) and consider how one of the inventions it’s developing now could spur creative destruction in an industry, according to Schumpeter’s theory.
+
+Identifying Opportunity
+
+A good place to begin your entrepreneurial quest is to read as much as you can, especially with new technology developments, even outside the field you work in. Remember that as technologies start to emerge, we often do not yet understand their commercial potential. For example, microwave technology was first applied in radars to track military submarines. But, thanks to a curious man named Percy Spencer and the accidental melting of a peanut bar in his pocket one day while tinkering with the technology, the microwave was born. It would take a few decades for it to be produced at a price the mass market could afford. Matt Blitz. “The Amazing True Story of How the Microwave Was Invented by Accident.” Popular Mechanics . February 24, 2016. https://www.popularmechanics.com/technology/gadgets/a19567/how-the-microwave-was-invented-by-accident/ 
+
+Think of drones, too. When they were invented, the multiple uses for this technology were not yet identified. Now, drone technology is being used by real estate firms, package delivery services, agriculture, underwater search and scientific research, security, surveillance, and more. Being tuned in to new experiences and information can lead to identifying opportunities. Entrepreneur Fred Smith found a system to solve the problem of overnight package delivery in founding Federal Express . “Success Story – Fred Smith | Federal Express.” Daily10Minutes . n.d. http://www.dailytenminutes.com/2017/09/success-story-fred-smith-federal-express.html As a college student, he wrote a paper for an economics class where he discussed his business idea. He earned only a C on his paper, by the way. He received his bachelor’s degree in 1966 and went on to found Federal Express a few years later, which, in 2019, generated almost $70 billion in revenue. “FedEx Corp. Reports Fourth Quarter and Full-Year Earnings.” Federal Express . June 25, 2019. http://investors.fedex.com/news-and-events/investor-news/news-release-details/2019/FedEx-Corp-Reports-Fourth-Quarter-and-Full-Year-Earnings/default.aspx Prior to starting Federal Express, Smith was in the US Marine Corps serving in Vietnam where he observed the military’s logistics systems. Vance H. Trimble. Inventing FedEx: The Cruel Ordeal (2012). Vance Trimble. Overnight Success: Federal Express and Frederick Smith, Its Renegade Creator (1993). This is where he honed his interest in shipping products while in the military. Many entrepreneurs start their business after working for someone else and seeing a better way to operate that business, and then start their own competing business.
+
+Note that entrepreneurs need to be careful about starting competing businesses. See Telling Your Entrepreneurial Story and Pitching the Idea and Business Structure Options: Legal, Tax, and Risk Issues for information on noncompete clauses and agreements. Indeed, some entrepreneurs, like Smith, conduct research as an idea percolates, paying attention to new experiences and information to further advance their idea into an entrepreneurial opportunity. However, they must ensure that the existing product, service, or business process is not covered by any active and protected intellectual property (patent, trademark, copyright, or trade secret), as discussed in Creativity, Innovation, and Invention and Fundamentals of Resource Planning .
+
+Identifying consumer needs may be as simple as listening to customer comments such as “I wish my virtual orders could be delivered more quickly.” or “I can never seem to find a comfortable pillow that helps me sleep better.” You can also observe customer behavior to gather new ideas. If you are already in business, customer feedback can be a simple form of market research.
+
+When purchasing an existing business or franchise, the process is a bit different. The first step will usually be searching for a business that suits your experience, personal preferences, and interests. You will still want to conduct research to understand the industry, the local market, and the business itself. Then, you will begin to examine all available company financial data. If purchasing a franchise, you may want to contact other franchise owners and discuss their experience in working with the franchisor.
+
+How Spanx Founder Developed Resilience and Persistence Teri Evans. “Sara Blakely on Resilience.” Entrepreneur . March 21, 2011. https://www.entrepreneur.com/article/219367 
+
+Another entrepreneur, Sara Blakely ( ), admits that for the seven years she spent selling fax machines in the 1990s, many times, she became so frightened of approaching sales prospects that she would burst into tears and then have to drive around the block to collect herself before she could complete the next sales call.

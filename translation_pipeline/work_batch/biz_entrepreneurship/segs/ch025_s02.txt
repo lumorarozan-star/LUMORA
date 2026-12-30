@@ -1,0 +1,45 @@
+At age twenty-two, Ishita Anand created India’s first live social crowdfunding platform that enabled artists, engineers, and creators to collaborate and raise funds for special causes by verifying causes and how the funds would be used, while charging a small percentage of the funds raised as a fee. Within five years of its inception, her social enterprise, called BitGiving , has led efforts to address problems through social change. The firm has contributed to various social campaigns related to children, women, education, health, and disaster among others. The firm partnered with charities and other organizations to raise funds for India’s National Ice Hockey team to compete in Kuwait at the World Cup and for the victims of the 2015 Nepal earthquake through the crowdfunding platform and other social media platforms such as Twitter . “BitGiving.” Crunchbase. n.d. https://www.crunchbase.com/organization/bitgiving#section-overview 
+
+As India’s first social crowdfunding platform, BitGiving literally aimed to solve problems through social change. Describe some design thinking activities that would have been useful to Anand at BitGiving’s inception.
+
+As of September 2018, the company closed its website abruptly and reportedly shut down. While the exact reason for its failure is unknown, some reasons the venture could have failed were insufficient capital, regulation, management problems or strategic misalignment, or even poor timing. Failure is common in entrepreneurship, and conferences dedicated to failure are even conducted around the globe (FailCon is sort of the TED Talk of failure).
+
+How could the design thinking process have helped BitGiving from the outset?
+
+Summary
+
+Design thinking in business and entrepreneurship was made prevalent by David Kelley, founder of Stanford University’s Design School and cofounder of design company IDEO. Design thinking, which espouses an HCD approach, can be applied beyond product and graphic design to include the design of social policy, business strategy, services, and digital interactions. The five stages as espoused in Stanford’s design thinking model are empathizing, defining, ideating, prototyping, and testing. There are numerous design thinking tools that help develop and carry out these processes from various organizations and companies, ranging from IDEO to Google.
+
+Review Questions
+
+What are the differences between the design thinking process and the problem-solving process and why are they important?
+
+What are the steps in human-centered design thinking? Briefly describe each.
+
+What is human-centered design?
+
+Discussion Questions
+
+Why is empathy needed in defining problems?
+
+Why is it important to continuously ask for feedback and improve the current design?
+
+Case Questions
+
+Based on input from his second-grade students, New York teacher Michael Schurr was able to redesign his classroom to better serve the students’ needs. In the book Design Thinking for Educators , he redesigned the cubby space to make the room semi-private and lowered the boards so that students could see the content. He made all of these changes after asking the students for input. What are some ways you could improve your classroom if your instructor asked your opinion, using design thinking tools?
+
+Suggested Resources
+
+Google Ventures Design sprint: https://www.gv.com/sprint/
+
+IDEO Design Kit: http://www.designkit.org
+
+Stanford Design Thinking Mix Tapes: https://dschool.stanford.edu/resources/chart-a-new-course-put-design-thinking-to-work
+
+Stanford Design Thinking Process Diagram: https://dschool.stanford.edu/executive-education/dbootcamp
+
+design thinking 
+method to focus the design and development decisions of a product on the needs of the customer, typically involving an empathy-driven process to define complex problems and create solutions that address those problems 
+
+human-centered design 
+focuses on people during design and development

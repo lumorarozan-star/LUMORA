@@ -1,0 +1,95 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Identify funding strategies used by charitable organizations
+
+Describe financing opportunities available to startups
+
+Define bootstrapping
+
+Describe the advantages and disadvantages of bootstrapping
+
+It’s important to recognize that not all startups are Silicon Valley tech companies. These companies create high-profile products, such as applications and websites, which can take years to become profitable or even generate revenue. Much more common are the small businesses founded every day by entrepreneurs seeking to create value in their local communities. Moreover, not all startups are founded with a profit motive in mind.
+
+Charitable organizations , or certain nonprofit companies, are often founded for altruistic purposes, such as advancing the arts, education, and science; protecting the natural environment; providing disaster relief; and defending human rights ( ).
+
+Charitable Missions and Example Organizations
+
+Mission
+
+Examples
+
+Advance education
+
+Teach for America, Khan Academy
+
+Protect the natural environment
+
+Sierra Club, Wildlife Conservation Society
+
+Defend human rights
+
+Amnesty International, Human Rights Watch
+
+Provide disaster relief
+
+American Red Cross
+
+Support the arts
+
+Metropolitan Museum of Art, Americans for the Arts
+
+These goals supersede the profit motive that a traditional company would have. As a result, the funding strategies of these enterprises often differ quite dramatically from those of standard for-profit businesses. Without the emphasis on profit, it can be difficult to provide for the cost of ongoing operations. Thus, these organizations must develop a sustainable strategy —one that can maintain the organization’s financial stability.
+
+In the United States, such organizations can qualify for tax-exempt status , meaning that if there is a profit from operations, it is not typically subject to taxes. Organizations seeking this exemption must apply to the Internal Revenue Service for tax-exempt status and provide information about what kind of mission the organization carries out—charitable, scientific, educational, and so on.
+
+Consider a museum. What is its purpose? Traditional companies provide a product or service to their customers in exchange for payment, and typically fill a need their customers have. A grocery store sells food because human beings need to eat food to survive. Although viewing paintings and sculptures is not a physical requirement for life, this experience arguably enriches our lives and helps educate and shape our society. That is why museums are founded. Consider the original mission statement of the Metropolitan Museum of Art (commonly known as the “Met”) in New York City ( ). Charter of The Metropolitan Museum of Art, State of New York, Laws of 1870, Chapter 197, passed April 13, 1870, and amended L.1898, Ch. 34; L. 1908, Ch. 219. https://www.metmuseum.org/about-the-met 
+
+This is a different goal than that of most small businesses (providing a product or service in exchange for a profit) and, as a result, requires different financing strategies, such as a combination of program services, donations, and grants.
+
+Go to the Internal Revenue Service’s website and look at the most recently updated Pub 334 Tax Guide for Small Business to learn more about the rules for income tax preparation for a small business.
+
+Program Services
+
+Program services are the basic offerings that a nonprofit organization provides that result in revenue, although not typically enough to cover the overall cost of running the organization. These services most closely resemble the customer interactions of a traditional business. The organization provides a product or service in exchange for a customer’s money.
+
+In our museum example, program services could take a few different forms. First, the museum likely charges a fee for admission to view the artwork and artifacts. The individual ticket price multiplied by the number of museum visitors equals the museum’s ticket revenue. An established museum will have a good sense of how many visitors it has on average and can use these data to create a budget.
+
+Another source of program service revenue for a museum could take the form of hands-on educational activities or events with guest speakers or presenters. Often museums will host local artists, or their own employees might conduct art classes or special-topic tours. These events and activities typically have a charge (revenue) beyond the regular admission cost.
+
+Despite these revenue-generating activities, nonprofit organizations still face many funding challenges in covering all the operating costs of a normal business, such as employee wages, facility costs, and advertising. Thus, they need many different sources of income. To illustrate, the Met’s 2018 program service income only made up 2.3 percent of its total revenue for the year. Calculated from the 2018 IRS Form 990 available on the Met’s website. https://www.metmuseum.org/-/media/files/about-the-met/990-forms/2017-irs-form-990-for-fy2018.pdf 
+
+Donations
+
+One benefit to a business with a charitable mission is inherent public support, which can foster community involvement above and beyond patronage. For nonprofits, this can translate into a willingness to donate money to the organization. A donation is a financial gift with no expectation of repayment or receiving anything in return. A traditional business must provide something valuable to create a customer exchange: Their customers demand value in exchange for their hard-earned money.
+
+The benefactors of a charitable organization want to help further the mission of the organization. This type of entity—whether it’s a museum, a hospital, or the Red Cross —relies on the goodwill of community supporters. For the Met, with such a low percentage of revenue generated by program services, it’s clear that donations and charitable gifts are vital to the organization’s financial viability .
+
+Grants
+
+Another source of funding for nonprofit organizations is grants. A grant is a financial gift given for a specific purpose by a government agency or a charitable organization such as the Bill and Melinda Gates Foundation . Like a donation, a grant does not have to be repaid. Unlike with donations, both nonprofit and for-profit organizations can compete for grants. Whereas donations are typically given without restriction to offset the general operating expenses of the organization, grants often specify how the funds are to be used. Most grant-providing entities have an agenda or purpose behind their funding. For example, the National Institutes of Health (NIH) provides grants “to support the advancement of the NIH mission to enhance health, extend healthy lives, and reduce the burdens of illness and disability.” National Institutes of Health. “Grant Basics.” February 21, 2017. https://grants.nih.gov/grants/grant_basics.htm This federal organization invests over $32 billion annually for medical research.
+
+Grants can be very competitive, requiring a rigorous application process. Usually, multiple organizations apply for the same grant; the organization issuing the grant reviews the many competing applications to make its selection. Grantees generally must submit audited financial statements and are required to update the grantor subsequent to the grant award to ensure proper intended use. The NIH awards almost 50,000 grants annually, most of which are competitive. Although that is an enormous number of projects to fund, only 20 percent of applications submitted to the NIH in 2018 actually were accepted. National Institutes of Health. “Annual Snapshot.” n.d. https://nexus.od.nih.gov/all/2019/03/13/nih-annual-snapshot-fy-2018-by-the-numbers/ In other words, the NIH rejected four out of every five applications. For entrepreneurs, this means that when you identify a grant that is specific to your organization’s mission, you should weigh your chances of being awarded the grant when considering it as part of your funding strategy.
+
+To understand grants in practice, let’s further examine the NIH. The NIH Small Grant Program provides funds for activities such as the development of new research technology. This specific grant can be awarded for up to a two-year period, with funds of up to $50,000 in direct costs per year. A grant like this could provide vital support to a nonprofit startup.
+
+Some business ventures fall somewhere between organizations completely committed to charitable work and traditional small businesses with entrepreneurs focused on social entrepreneurship. Social entrepreneurs develop products and services as solutions to societal problems. For example, the TOMS shoe company was able to create a business model through which the company gives one pair of shoes to children in need in foreign countries for every pair of shoes that a customer purchases. This practice pioneered what they refer to as “One for One.” TOMS. “One for One.” n.d. https://www.toms.com/improving-lives 
+
+The company’s website describes the origins of both the company and this model, which are based on the experiences of its founder, Blake Mycoskie ( ). TOMS. “Blake Mycoskie.” n.d. http://www.toms.com/blakes-bio 
+
+Social entrepreneurship offers the ability to effect positive change in the world without simply relying on donations. It pairs a profitable, sustainable business model with a good cause. This combination often creates positive word of mouth. It gives potential customers a good feeling about the product beyond just its style or function.
+
+Social Entrepreneurship
+
+Like the founder of TOMS, sometimes in our everyday life, we are presented with an opportunity to help people. We may even find out that we’re not alone in this desire to help. What opportunities to help—individuals, society, or environment—do you see in your own community? What are some ways that you could raise awareness around this issue?
+
+No-Loan Finance Strategies
+
+As you’ve learned, many startups come into being through the extensive use of debt. Although borrowing is a legitimate source of funding, it can be risky, especially if the entrepreneur is personally responsible for repayment. In practice, some entrepreneurs max out credit cards, take out home-equity loans against their primary residences, or secure other high-interest personal loans. If the entrepreneur fails to repay the loans, the result can be repossession of equipment, home foreclosure, and other legal action.
+
+We now examine funding strategies attractive to many startups that do not require going into debt or exchanging ownership of the business for financial support (debt and equity financing). The financing methods described here are more creative funding strategies, including crowdfunding, bartering, and other methods.
+
+Crowdfunding
+
+Recall the story of iBackPack . This venture was originally funded by contributions through Indiegogo and Kickstarter. These websites are a form of crowdfunding , which involves collecting small sums of money from a large number of people. The people who contribute money are typically referred to as backers because they are backing the project or supporting the business idea.

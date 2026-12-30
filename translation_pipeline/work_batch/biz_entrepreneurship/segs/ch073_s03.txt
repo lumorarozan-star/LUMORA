@@ -1,0 +1,87 @@
+Before launching a venture, the entrepreneurial team should ensure its members agree on the vision and then develop a founder’s agreement. The company culture should be defined, and a code of conduct developed. The team should identify all operational tasks needed to launch the venture and their associated time requirements and dependencies. Staying openminded and flexible at launch can help support the venture’s success.
+
+Review Questions
+
+A nondisclosure agreement protects the venture by ________.
+
+outlining confidential information or knowledge that the parties do not want to share with outside, or third, parties and is considered a legally binding contract
+
+sharing information that is not confidential
+
+identifying key people who can access confidential information
+
+identifying disclosed information for outsider use
+
+Which of the following documents should be discussed and agreed upon prior to the start of the venture?
+
+nondisclosure and noncompete agreements
+
+nondisclosure and founder’s agreements
+
+founder’s agreement and a code of conduct
+
+founder's, nondisclosure, noncompete agreements, and code of conduct
+
+The founder’s agreement includes which of the following content items?
+
+non-disclosure clause
+
+personnel plan
+
+buyback clause
+
+marketing plan
+
+Discussion Questions
+
+Why should the entrepreneurial team begin with the end in mind?
+
+How can a Gantt chart help in the preparation for starting the new venture?
+
+Why would an angel investor stress to the startup team the importance of not getting too attached to the venture?
+
+Should employees who are not part of the startup team receive an equity position in the venture? What are the benefits and drawbacks that inform this decision?
+
+Case Questions
+
+Review the information on YouTube in this section of the chapter and conduct your own research. What evidence is there that beginning with the end in mind was part of YouTube’s founders original plan?
+
+Review the LuminAid story. Why did Sreshta and Stork focus on light as their business idea instead of a focus on other areas needed by survivors of a natural disaster?
+
+Suggested Resources
+
+R. Nanda, L. Kind, K. Laws, & J. Lum. "Case Study: Is a Start-up's Strength Becoming Its Weakness?" Harvard Business Review 93, no. 11 (2015): 145.
+
+Ablebit’s instructions for making a Gantt chart in Microsoft Excel: https://www.ablebits.com/office-addins-blog/2014/05/23/make-gantt-chart-excel/
+
+Smartsheet’s step-by-step instructions for making a Gantt chart in Microsoft Excel: https://www.smartsheet.com/blog/gantt-chart-excel
+
+Project Manager’s Ultimate Guide to Gantt Charts: https://www.projectmanager.com/gantt-chart
+
+The Startup Checklist by David Rose, founder of NY Angels and GUST.com
+
+Shortcut: How Analogies Reveal Connections, Spark Innovation, and Sell Our Greatest Ideas by John Pollock discusses using analogies to think about unmet needs and innovative solutions.
+
+buyback clause 
+legal agreement regarding an exit by a founding team member prior to the harvesting of the venture 
+
+code of conduct 
+formal statement that provides guidance on how ethical conduct is demonstrated 
+
+company culture 
+shared beliefs, values and assumptions held by people regarding how to behave or conduct themselves within the context of fitting into an organization 
+
+founders’ agreement 
+written document that addresses contractual topics such as division of equity, compensation, contributions to the venture, and commitments to the venture with timelines included 
+
+Gannt chart 
+bar chart used to organize and plan sequential steps in a process 
+
+lifestyle business 
+business that provides incomes similar to other forms of employment 
+
+noncompete agreement 
+formal agreement that the person signing the document will not work for another organization that is a direct competitor of their current employer during employment and usually for a specified length of time after employment ends 
+
+nondisclosure agreement 
+formal agreement that the person signing the document will not sharing proprietary information with outside sources

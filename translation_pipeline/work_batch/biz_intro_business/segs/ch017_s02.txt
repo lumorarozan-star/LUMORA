@@ -1,0 +1,60 @@
+Another measure of international trade is called the balance of payments , which is a summary of a country’s international financial transactions showing the difference between the country’s total payments to and its total receipts from other countries. The balance of payments includes imports and exports (balance of trade), long-term investments in overseas plants and equipment, government loans to and from other countries, gifts and foreign aid, military expenditures made in other countries, and money transfers in and out of foreign banks.
+
+From 1900 until 1970, the United States had a trade surplus, but in the other areas that make up the balance of payments, U.S. payments exceeded receipts, largely due to the large U.S. military presence abroad. Hence, almost every year since 1950, the United States has had an unfavorable balance of payments. And since 1970, both the balance of payments and the balance of trade have been unfavorable. What can a nation do to reduce an unfavorable balance of payments? It can foster exports, reduce its dependence on imports, decrease its military presence abroad, or reduce foreign investment. The U.S. balance of payments deficit was approximately $200 billion in 2025.
+
+"International Transactions," https://www.bea.gov, accessed March 10, 2026.
+
+The Changing Value of Currencies
+
+The exchange rate is the price of one country’s currency in terms of another country’s currency. If a country’s currency appreciates , less of that country’s currency is needed to buy another country’s currency. If a country’s currency depreciates , more of that currency will be needed to buy another country’s currency.
+
+How do appreciation and depreciation affect the prices of a country’s goods? If, say, the U.S. dollar depreciates relative to the Japanese yen, U.S. residents have to pay more dollars to buy Japanese goods. To illustrate, suppose the dollar price of a yen is $0.0065 and that a Toyota is priced at 2 million yen. At this exchange rate, a U.S. resident pays just under $13,000 for a Toyota ($0.0065 × 2 million yen = $12,909). If the dollar depreciates to $0.012 to one yen, then the U.S. resident will have to pay $24,000 for a Toyota .
+
+As the dollar depreciates, the prices of Japanese goods rise for U.S. residents, so they buy fewer Japanese goods—thus, U.S. imports decline. At the same time, as the dollar depreciates relative to the yen, the yen appreciates relative to the dollar. This means prices of U.S. goods fall for the Japanese, so they buy more U.S. goods—and U.S. exports rise.
+
+Currency markets operate under a system called floating exchange rates . Prices of currencies “float” up and down based upon the demand for and supply of each currency. Global currency traders create the supply of and demand for a particular currency based on that currency’s investment, trade potential, and economic strength. If a country decides that its currency is not properly valued in international currency markets, the government may step in and adjust the currency’s value. In a devaluation , a nation lowers the value of its currency relative to other currencies. This makes that country’s exports cheaper and should, in turn, help the balance of payments.
+
+In other cases, a country’s currency may be undervalued, giving its exports an unfair competitive advantage. Many people believe that China’s huge trade surplus with the United States is partially because China’s currency was undervalued. Countries can impact their exchange rate through fiscal policies and through buying and selling large amounts of its currency. This prompts the country's currency to be undervalued, giving exports an unfair competitive advantage. Countries such as China, Japan, and Switzerland have been accused of manipulating their currencies to increase the attractiveness of their exports.
+
+“Fact Sheet: Commerce Finds Dumping and Countervailable Subsidies of Imports of Stainless Steel Sheet and Strip from the People’s Republic of China,” https://enforcement.trade.gov, accessed June 26, 2017; "Currency Manipulation: How Countries Influence Exchange Rates and Global Markets," Bookmap , https://bookmap.com, May 2, 2025; Dan Buckley, "What Makes a Currency Overvalued or Undervalued?" DayTrading.com , https://www.daytrading.com, March 1, 2026.
+
+What is global vision, and why is it important?
+
+What impact does international trade have on the U.S. economy?
+
+Explain the impact of a currency devaluation.
+
+Summary of Learning Outcomes
+
+Why is global trade important to the United States, and how is it measured?
+
+International trade improves relations with friends and allies, eases tensions among nations, helps bolster economies, raises people’s standard of living, and improves the quality of life. The United States remains a top importer and exporter in the world market. We export a majority of our industrial production and about 20 percent of our farm crops.
+
+Two concepts important to global trade are the balance of trade (the difference in value between a country’s exports and its imports over some period) and the balance of payments (the difference between a country’s total payments to other countries and its total receipts from other countries). The United States has both a negative balance of trade and a negative balance of payments. Another important concept is the exchange rate, which is the price of one country’s currency in terms of another country’s currency. Currencies float up and down based upon the supply of and demand for each currency. Sometimes a government steps in and devalues its currency relative to the currencies of other countries.
+
+balance of payments 
+A summary of a country’s international financial transactions showing the difference between the country’s total payments to and its total receipts from other countries.
+
+balance of trade 
+The difference between the value of a country’s exports and the value of its imports during a specific time.
+
+devaluation 
+A lowering of the value of a nation’s currency relative to other currencies.
+
+exports 
+Goods and services produced in one country and sold to other countries.
+
+floating exchange rates 
+A system in which prices of currencies move up and down based upon the demand for and supply of the various currencies.
+
+global vision 
+The ability to recognize and react to international business opportunities, be aware of threats from foreign competition, and effectively use international distribution networks to obtain raw materials and move finished products to customers.
+
+imports 
+Goods and services that are bought from other countries.
+
+trade deficit 
+An unfavorable balance of trade that occurs when a country imports more than it exports.
+
+trade surplus 
+A favorable balance of trade that occurs when a country exports more than it imports.

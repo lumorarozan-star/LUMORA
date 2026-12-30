@@ -1,0 +1,98 @@
+Amazon ’s Mechanical Turk is an online crowdsourcing platform that allows individuals to post tasks for workers to complete. In many instances, these tasks are compensated, but the payment can be less than one dollar per item completed. Mechanical Turk is one of the largest and most well-known crowdsourcing platforms, but there are a number of other more niche ones as well that would apply to smaller markets. In the case of innovation contests and outsourced tasks from corporations, those tasks may be hosted internally by the corporation.
+
+Brainstorming
+
+Brainstorming is the generation of ideas in an environment free of judgment or dissension with the goal of creating solutions. See Creativity, Innovation, and Invention to refresh yourself on this technique. Brainstorming is meant to stimulate participants into thinking about problem solving in a new way. Using a multifunctional group, meaning participants come from different departments and with different skill sets, gives entrepreneurs and support teams a genuine chance to suggest and actualize ideas. The group works together to refine and prototype potential solutions to a problem.
+
+Brainstorming is a highly researched and often practiced technique for the development of innovative solutions. One of the more successful proponents of brainstorming is the United Nations Children’s Fund (UNICEF) . UNICEF faces unique problems of solving resource problems for mothers and children in underdeveloped nations. See how UNICEF practices brainstorming to solve problems including child survival, gender inclusion, refugee crises, education, and others.
+
+The setting for a brainstorming session should remain as informal and relaxed as possible. The group needs to avoid standard solutions. All ideas are welcome and listed and considered with no censorship and with no regard to administrative restrictions. All team members have an equal voice. The focus of brainstorming is on quantity of ideas rather than on the ideal solution provided in every suggestion. A classic entrepreneurial brainstorming activity, as popularized by business software developer Strategyzer , is known as the “silly cow” exercise. Teams come up with ideas for new business models pertaining to a cow, with the results often outrageous, ranging from sponsored cows to stroking cows for therapeutic release. Participants are asked to identify some aspect of a cow and develop three business models around that concept in a short time period, typically two minutes or fewer. The activity is designed to get creative juices flowing.
+
+Watch this video from ABC’s Nightline that shows how IDEO designed a new shopping cart for an example of a design process that involves brainstorming.
+
+Storyboarding
+
+Storyboarding is the process of presenting an idea in a step-by-step graphic format, as shows. This tool is useful when the entrepreneur is attempting to visualize a solution to a problem. The steps to the solution of a problem are sketched and hung in graphic format. Once the original graphic is placed, images of steps working toward a solution are added, subtracted, and rearranged on a continual basis, until the ultimate solution emerges in the ultimate graphic format. For many years, entrepreneurs have used this process to create a pre-visual for various media sequences.
+
+Team Creativity
+
+Team creativity is the process whereby an entrepreneur works with a team to create an unexpected solution for an issue or challenge. Teams progress through the same creative problem-solving process described already: clarify, ideate, develop, implement, and evaluate. The main advantage of team creativity is the collaboration and support members receive from one another. Great teams trust in other team members, have diverse members with diverse points of view, are cohesive, and have chemistry.
+
+Team members should work in a stress-free and relaxing environment. Reinforcement and expansion of ideas in the team environment motivates the team to continually expand horizons toward problem solution. A small idea in a team may spark the imagination of a team member to an original idea. Mark Zuckerberg , cofounder of Facebook , once said, “The most important thing for you as an entrepreneur trying to build something is, you need to build a really good team. And that’s what I spend all my time on.” “Three Tips for Entrepreneurs Creating the Perfect Team.” Virgin . n.d. https://www.virgin.com/entrepreneur/three-tips-entrepreneurs-creating-perfect-team 
+
+Taaluma Totes “Backpacks That Carry a Country.” Taaluma Totes. n.d. https://www.carryacountry.com/pages/about 
+
+Young entrepreneurs Jack DuFour and Alley Heffern began to notice the beautiful fabrics that came from the different countries they visited. The entrepreneurs thought about what could be done with the fabrics to create employment opportunities both in the country from which the fabric originated and in their home base of Virginia. They decided to test producing totes from the fabrics they found and formed Taaluma Totes ( ). DuFour and Heffern also wanted to promote the production of these fabrics and help underserved populations in countries where the fabric originated maintain a living or follow a dream.
+
+The team continued to test the process and gathered original fabrics, which they sent to Virginia to create totes. They trained individuals with disabilities in Virginia to manufacture the totes, thus serving populations in the United States. The entrepreneurs then decided to take 20 percent of their profits and make microloans to farmers and small business owners in the countries where the fabric originated to create jobs there. Microloans are small loans, below $50,000, which certain lenders offer to enterprising startups. These startups, for various reasons (they are in poor nations, at poverty level), can’t afford a traditional loan from a major bank. The lenders offer business support to the borrower, which in turn helps the borrower repay the microloan. The microloans from Taaluma are repaid when the borrower is able. Repayments are used to buy more fabric, completing Taaluma’s desire to serve dual populations. If the process proved unsuccessful, the co-owners would revise the process to meet the plan’s requirements.
+
+DuFour and Heffern now have fabrics from dozens of countries from Thailand to Ecuador. The totes are specialized with features to meet individual needs. The product line is innovated regularly and Taaluma Totes serves a dual purpose of employing persons with disabilities in Virginia and creating employment for underserved populations in other countries.
+
+Summary
+
+The creative problem-solving process is a logical process. The steps to the creative problem-solving process are clarify, ideate, develop, implement, and evaluate. Each step is an aid to creating a solution. The steps are repeated cyclically until the entrepreneur develops an innovative solution. When entrepreneurs experience creativity block, tools to alleviate the block are available. These tools include crowdsourcing, brainstorming, and storyboarding. Each of these tools assist the entrepreneur in innovative thinking.
+
+Review Questions
+
+List and describe the steps an entrepreneur uses in the specific and logical process of creativity?
+
+What are the key aspects of the brainstorming process?
+
+What is the main advantage of using teams to create a solution?
+
+Discuss the advantages of storyboarding.
+
+Discussion Questions
+
+How does the fishbone process aid entrepreneurs in finding the root cause to problems worth solving?
+
+Discuss the different methodologies an entrepreneur might use when experiencing creativity block.
+
+Discuss the crowdsourcing process, including how contributors to the solution are rewarded and how different platforms fit with different types of businesses.
+
+Case Questions
+
+Tamika, a young entrepreneur, has been purpose-driven toward social change in their rural community. They have created solutions for pesticide runoff, erosion problems, and toxic well water. Tamika has decided to focus more on energy conservation and local air quality. Their first client is interested in wind as a power source. Tamika is unfamiliar with wind power and needs to learn about innovative solutions for residential application. How might Tamika use creative problem solving methods to develop solutions for the client’s request?
+
+Suggested Resources
+
+https://www.nngroup.com/articles/storyboards-visualize-ideas/
+
+https://www.studiobinder.com/blog/downloads/storyboard-template/
+
+https://www.mturk.com/
+
+https://www.mindtools.com
+
+brainstorming 
+generation of ideas in an environment free of judgment or dissension with the goal of creating solutions 
+
+clarify 
+first step of the creative process, which involves recognizing the existence of a gap between the current state and a desired state 
+
+creativity 
+development of original ideas 
+
+crowdsourcing 
+teams of amateurs and non-experts working together to form a solution to a problem 
+
+develop 
+stage in which the entrepreneur takes the list of ideas generated and tests each solution for feasibility 
+
+evaluate 
+stage in which the final solution is assessed 
+
+ideate 
+stage of the creative problem-solving process leading to the detailing and formation of idea generation by the entrepreneur 
+
+implement 
+means to enact the plan and test for success 
+
+need awareness 
+occurs when the entrepreneur notes a gap between societal or customer needs and actual circumstances 
+
+storyboarding 
+process of presenting an idea in a step-by-step graphic format 
+
+team creativity 
+process of a team creating an unexpected solution for an issue or challenge

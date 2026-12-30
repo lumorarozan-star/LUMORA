@@ -1,0 +1,89 @@
+Slide 8: This slide shows how Airbnb has already beaten its competition to own the market for certain events and create partnerships.
+
+Slide 9: Here, investors get the full picture of the competition.
+
+Slide 10: The financial expectations are pretty well established by this point and were explained verbally. What this shows are the barriers to competition expected to help preserve Airbnb’s position, future earnings, and growth expectations.
+
+Consider what was involved in creating this Airbnb slide deck. The deck is not particularly complicated. AirBed&Breakfast, as it was called at the time, was a market leader in a niche that other companies had previously tried to exploit. The company’s rapid growth was not a guarantee, but this offer was too good for investors to pass up, although at the seed funding stage, some investors did not see the potential in a service that helps people sleep in others’ private residences. Alice Truong. “The Investors Who Passed on Airbnb’s Seed Funding Had Their Reasons.” Quartz . July 13, 2015. https://qz.com/452384/the-investors-who-passed-on-airbnbs-seed-funding-had-their-reasons/ By the point this deck was in use, the company had gotten past initial concerns about safety and viability, and was ready to grow quite quickly. A 2018 check shows Airbnb has secured funding through six rounds from a variety of major investors. “Airbnb Investors.” Crunchbase . n.d. https://www.crunchbase.com/organization/airbnb/investors/investors_list#section-investors 
+
+As we have seen, pitch decks and pitches are developed and delivered for various reasons, to various audiences, with varying content. For example, you may prepare pitches to pursue different long-term visions for your product. Or, if you do not secure seed funding, you might scale back your idea, adjust your vision, and rework your pitch. What remains the same is the need to convey how you will bring value to users or customers, and demonstrate the core pitch elements, adjusted for each altered outlook.
+
+Elevator Pitches
+
+After looking at an exemplary pitch deck adapted by a niche market leader between seed funding and the venture capital quest, it may seem difficult to inspire investors via a one- or two-minute elevator speech for a project under development, but preparing for this type of pitch is essential. An elevator pitch is an abbreviated pitch, a memorized talk that can get you in the door to put your full pitch deck on display. The elevator pitch should touch on the key elements of problem-solution, value proposition, product-market fit, and team, and not much else.
+
+Giving an elevator pitch is an art. The elevator pitch can be memorized and should be. It might be delivered informally at networking events or at dinner parties or other social engagements. You never know when you might need to give an elevator speech. You might find yourself talking to someone who’d be interested in your venture, and it might be at a golf outing, on the ski slopes, on the street, in a store, or, yes, in a giant investment firm’s lobby as a courtesy, as in The Big Short . And of course, in elevators. That’s why it should be memorized and up to date.
+
+The classic example of a good elevator pitch is the one job candidates give that lands them an entry level job in a company for they have always dreamed of working. Adapted from an article in Forbes , Nancy Collamer. “The Perfect Elevator Pitch to Land a Job.” Forbes. February 4, 2013. https://www.forbes.com/sites/nextavenue/2013/02/04/the-perfect-elevator-pitch-to-land-a-job/#7843035b1b1d there are six elements of a good job-seeking elevator pitch. First, the pitch must be targeted. It cannot sound as though just any job will do. You need to pitch yourself for the specific role the employer is trying to fill. It helps, second, to write your pitch down in order to edit it and perfect it. Third, it should be correctly formatted and, fourth, focused on the company where you hope to work rather than on yourself . Explain how you understand what they are hiring for and let that be the setup to a story that ends with you being the best person to fit their needs. Fifth, clear away the buzzwords and corporate-speak, and, finally, practice performing your pitch aloud. Elevator speeches, after all, are given in person.
+
+NPR’s podcast How I Built This is a compelling collection of first-person accounts by entrepreneurs on all kinds of issues relating to their startups. This episode of “How I Built This” is about Sara Blakely and her elevator pitch for Spanx that turned into a bathroom pitch, and how she seized the moment for success.
+
+However, a personal pitch is a relatively simple and straightforward task. If you’re asked to write an elevator pitch for your proposed venture, start with about three sentences, or a 280-character Tweet. Write it first as a set of talking points so that you don’t get hung up on trying to present the exact words in the exact order. Make your elevator speech broad enough that any member of your team could deliver it and any potential investor could comprehend it in passing. Delivering an elevator speech is a linear process, meaning a person can’t be expected to read back or probe for more information the way they might with a written presentation or in a formal pitch presentation with time for follow-up questions. Be sure to bring business cards and keep your smartphone charged and ready for the exchange of contact information, a sign that you have succeeded in this first step.
+
+Developing and Practicing an Elevator Pitch
+
+Part of the idea of an elevator pitch is that you never know when opportunity will strike: when might you have thirty seconds on an elevator with someone interested in supporting your business idea? That’s why thinking through the pitch—including practicing it and getting feedback—can be so valuable.
+
+Gather a group of 2–3 classmates or entrepreneurially minded friends.
+
+Have each person spend a few minutes planning a 30-second elevator pitch.
+
+Take turns pitching your ideas. Take notes on others’ presentations.
+
+Take turns providing feedback on the pitches. Feedback should focus less on the business idea and more on the presentation of the idea.
+
+Summary
+
+A pitch is a request for support, either financial investment or some kind of support. A great pitch takes into account the intended audience and the goal of the talk, and prioritizes information accordingly. In other words, it answers the questions Who? (Who are we pitching?), What? (What are we pitching to them?), and Why? (Why are we pitching: What is the “ask”?). Once you establish these elements, you need to develop a professional pitch deck and include engaging materials that share your passion and communicate your vision. Your pitch should paint a picture of a successful product or service delivering strong returns for investors or for those who choose to work for you or do business with you.
+
+This section offered an outline of elements for a professional pitch deck and provided a few details about what ought to be included. Pitches may vary in length and should take into consideration the demands of contest rules and the quirks of potential investors. That said, there are elements that almost every pitch needs to include, and they are presented in the approximate order in which they might appear in your pitch deck. In general, you should cover all elements of the pitch as outlined here, but the level of detail may vary based on the audience. The entrepreneur should ask the key contact what specific area(s) she should cover so as to make the best impact.
+
+We also discussed crafting different pitches with different senses of vision in mind, which can be particularly helpful post-pivot when an organization has a product but needs to adjust it to target new markets. Finally, we looked at the elevator pitch, which is miniature version of your more complete professional pitch and an introduction to your vision. The pitch before the pitch, if you will, should be clear, concise, and catchy—enough to get an investor’s attention without driving them to hop off the elevator.
+
+Review Questions
+
+Pitches have different purposes, depending on the target audience. The constant in every pitch is that it ________.
+
+must be short
+
+makes a request for support
+
+includes six elements and about ten slides
+
+is derived from a corporate narrative
+
+An abbreviated pitch that you memorize is called an elevator pitch. Meant to be given in person, it should be ________.
+
+brief
+
+memorized
+
+connected to a request for more time to make a more complete pitch
+
+All of these options are correct.
+
+A graphic worksheet that sets forth the value proposition of any startup and allows you to identify stakeholders, and key inputs and outputs is the ________.
+
+business model generator
+
+business model canvas
+
+business mobility canvas
+
+business meditation and creativity matrix
+
+Discussion Questions
+
+What would it take to rework a pitch deck created for a campus competition and present it to an individual angel investor?
+
+In what ways is an elevator pitch an abbreviation of a longer professional pitch? In what ways does it differ?
+
+Reflect on the Airbnb pitch deck. What would the elevator pitch version of that presentation sound like? What would the ask be for the new elevator pitch?
+
+Case Questions
+
+Design plays a major role in how investors and other audiences respond to your pitch deck, but for one startup, achieving near perfection in their slide design did not create a pathway to success. Wattage Inc. was pitched as a modular electronics company that would allow users to design their own electronic equipment from modular parts, add art and other customized pieces, and have it shipped directly to them. To take a massive market—consumer electronics—and add a customization element was incredibly ambitious. The deck made for an aesthetically pleasing failure. Jeremy Bell. “Well, We Failed.” Medium . May 5, 2017. https://medium.com/inside-wattage/well-we-failed-77e795e16ecf Potential investors would not open their checkbooks, but would smile and suggest that these guys could always go into business making pitch decks for other startups. Taylor Lorenz. “Everybody Kept Telling This Startup That Its Pitch Deck Was Beautiful—But They Didn’t Invest.” Business Insider. May 12, 2015. http://www.businessinsider.com/wattage-pitch-deck-couldnt-save-startup-from-failure-2015-5 The innovation that promised to make us all inventors failed, at least for now, but it can teach us many lessons about developing pitches. View Wattage’s pitch deck to learn more.
+
+Can great design hurt a pitch presentation? How, or if no, why not?
+
+What do you think was missing if investors loved the pitch deck, appreciated the tactile prototypes, and yet decided not to invest?

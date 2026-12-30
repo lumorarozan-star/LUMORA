@@ -1,0 +1,6 @@
+{
+  "name": "LUMORA",
+  "description": "Illuminate Your Mind — A free, international digital educational library with offline reading and open-access books across 10 disciplines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

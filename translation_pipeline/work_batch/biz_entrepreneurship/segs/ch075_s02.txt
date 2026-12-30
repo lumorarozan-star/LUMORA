@@ -1,0 +1,65 @@
+Once you have advice from a variety of sources, how do you decide which recommendations to pursue, which to consider, and which to rule out? One approach is to identify what information is qualitative versus quantitative, and evaluate one type first. Qualitative information is conceptual—about ideas—whereas quantitative information is statistical or numerical. In both qualitative and quantitative areas, the entrepreneur can create visualizations to clarify the information and support analysis and decision making. The brainstorming and mindmaps discussed earlier, and illustrated in , highlight the different types of data you can work with.
+
+Two other tools for sorting through advice are the Delphi method and the Nominal Group technique. Both provide a structured methodology that can be applied to evaluate ideas. In the Delphi method , broad open-ended questions related to the decision being addressed are put into a questionnaire sent out to participants. For example, you might solicit input from your advisory group or another group closely connected to the topic. As responses come in, the questions are updated to align better with the first set of responses. The process repeats until there is a clear understanding of the participants’ responses. Next, you create a list of possible options and request each participant to rank the options. Depending on these results, you either fine tune the list by dropping off low-ranked items, or, if the results are satisfactory, the options are narrowed to two or three top choices.
+
+The Nominal Group technique occurs in a group setting. Participants are presented with a question or topic and write their thoughts in response on a card. The participants do not share their comments. Once everyone has submitted the cards, the facilitator shares all feedback so that everyone can see all participants’ input. The participants discuss all of the ideas. Next, the participants again write down their responses on a new set of cards. The comments are again recorded and shared so that everyone can see the results. The process continues until there is agreement on a final filtered, or narrowed, list or set of options. At this point, the participants vote or rank the remaining set of options with the goal of accepting one option.
+
+Although these techniques and tools take time, the process of thinking through each decision and possible action helps your mind pause to reflect and to be alerted to the importance of the decision. Taking a break at this point allows you to process the information, perhaps while taking a walk or having a lunch break. At some point, you might suddenly have a feeling of knowing the right answer— the decision to make. Sometimes, this experience is attributed to a “gut” feeling or intuition that tells you what you need to do. Resources like Gary Klein’s The Power of Intuition: How to Use Your Gut Feelings to Make Better Decisions at Work explains how this process works in the human brain. Sometimes, this moment of recognition of the chosen decision results in a decision that wasn’t produced through our processes but that offers a new and creative solution.
+
+Taking the time to evaluate and deeply think about the problem, the advice, and possible solutions is an important part of decision making. Just as important are pausing and taking time to select a decision that is not reactive and that you feel comfortable with, keeping in mind that the decision you make might be unique, and the actual decision might not be within the advice provided to you by your support group. As the lead entrepreneur whose goal is the success of the venture, you are ultimately responsible for the decision. If the advice provided doesn’t feel right, make the decision that does feel right and make sure you communicate that decision with your team.
+
+Summary
+
+Entrepreneurs should recognize the wisdom in seeking help and support as they plan, launch, and grow their ventures. Sources of advice include the entrepreneur’s own network, the connections of the start-up team, and angel investors and their resources. Tools to assist in decision making include the Delphi method and the Nominal Group technique.
+
+Review Questions
+
+The Nominal Group technique ________.
+
+is only used in complex decisions
+
+has multiple uses for gaining feedback from participants
+
+can be used with only one participant
+
+restricts participant participation
+
+The Delphi technique ________.
+
+requires participants to be in one location
+
+requires participants to come prepared to the activity by researching the problem
+
+requires time and commitment
+
+requires collaboration in answering the questionnaire
+
+Discussion Questions
+
+What are three methods you could use to find support for your new venture?
+
+Why is it important to analyze and discuss decisions?
+
+Why is it important to feel comfortable with a decision?
+
+Case Questions
+
+Everlane started as an online clothing store focused on ethical business practices. Part of their commitment to ethical practices includes regular visits to their factories to ensure people receive fair wages and work reasonable hours, addressing environmental concerns, and being transparent in decisions and transactions, such as disclosing the cost to produce an article of clothing. With $100 million in revenue in 2016 and over 44,000 people on the waiting list for a new line of denim available this September 2018, Everlane is shaking up the fashion industry. If your new venture faced this type of competition, what actions would you take? Consider if you would adopt this same transparency strategy, become more involved in the supply chain to determine how clothing factory workers were treated at your offshore factories owned by other entities, increase brand name marketing to support the profit markup on your clothing, or some other action? What process would you use to make these decisions?
+
+Suggested Resources
+
+Service Corps of Retired Executives (SCORE): https://www.score.org/
+
+Small Business Administration: https://www.sba.gov/
+
+Y Combinator: http://www.ycombinator.com/
+
+Techstars: www.techstars.org
+
+G. Klein. The Power of Intuition: How to Use Your Gut Feelings to Make Better Decisions at Work . (New York: Doubleday, 2004)
+
+Delphi method 
+group decision-making process that includes a diverse group of people who are located at different locations and willing to respond to a series of questionnaires to assist in providing ideas, information or solutions to a defined question or problem 
+
+Nominal Group technique 
+group decision-making process that requests multiple rounds of responses and discussions of response

@@ -1,0 +1,93 @@
+For example, in the late 1990s, Bill McBean and his business partner Billy Sterett had an opportunity to buy an underperforming auto dealership that would make their company the dominant one in the market. Neither wanting to take cash from other ventures nor wanting to borrow more money and tie themselves to more debt, the entrepreneurs were resourceful by finding another path forward to obtaining the money necessary for the acquisition they both coveted. They changed banks and renegotiated their banking payback requirements, lowering their interest payments, reducing fees, and lowering their monthly payments, ultimately freeing up a significant amount of cash that allowed them to buy the new company. “Resourcefulness Is More Important Than Resources.” The Ecommerce Mindset: How Successful Store Owners Think. n.d. https://www.oberlo.com/ebooks/mindset/resourceful-entrepreneur 
+
+Types of Problem Solvers
+
+Entrepreneurs have an insatiable appetite for problem solving. This drive motivates them to find a resolution when a gap in a product or service occurs. They recognize opportunities and take advantage of them. There are several types of entrepreneurial problem solvers, including self-regulators, theorists, and petitioners.
+
+Self-Regulating Problem Solvers
+
+Self-regulating problem solvers are autonomous and work on their own without external influence. They have the ability to see a problem, visualize a possible solution to the problem, and seek to devise a solution, as illustrates. The solution may be a risk, but a self-regulating problem solver will recognize, evaluate, and mitigate the risk. For example, an entrepreneur has programmed a computerized process for a client, but in testing it, finds the program continually falls into a loop, meaning it gets stuck in a cycle and doesn’t progress. Rather than wait for the client to find the problem, the entrepreneur searches the code for the error causing the loop, immediately edits it, and delivers the corrected program to the customer. There is immediate analysis, immediate correction, and immediate implementation. The self-regulating problem solvers’ biggest competitive advantage is the speed with which they recognize and provide solutions to problems.
+
+Theorist Problem Solvers
+
+Theorist problem solvers see a problem and begin to consider a path toward solving the problem using a theory. Theorist problem solvers are process oriented and systematic. While managers may start with a problem and focus on an outcome with little consideration of a means to an end, entrepreneurs may see a problem and begin to build a path with what is known, a theory, toward an outcome. That is, the entrepreneur proceeds through the steps to solve the problem and then builds on the successes, rejects the failures, and works toward the outcome by experimenting and building on known results. At this point, the problem solver may not know the outcome, but a solution will arise as experiments toward a solution occur. shows this process.
+
+For example, if we consider Marie Curie as an entrepreneur, Curie worked toward the isolation of an element. As different approaches to isolating the element failed, Curie recorded the failures and attempted other possible solutions. Curie’s failed theories eventually revealed the outcome for the isolation of radium. Like Curie, theorists use considered analysis, considered corrective action, and a considered implementation process. When time is of the essence, entrepreneurs should understand continual experimentation slows the problem-solving process.
+
+Petitioner Problem Solvers
+
+Petitioner problem solvers ( ) see a problem and ask others for solution ideas. This entrepreneur likes to consult a person who has “been there and done that.” The petitioner might also prefer to solve the problem in a team environment. Petitioning the entrepreneurial team for input ensures that the entrepreneur is on a consensus-driven path. This type of problem solving takes the longest to complete because the entrepreneur must engage in a democratic process that allows all members on the team to have input. The process involves exploration of alternatives for the ultimate solution. In organizational decision-making, for example, comprehensiveness is a measure of the extent a firm attempts to be inclusive or exhaustive in its decision-making. Comprehensiveness can be gauged by the number of scheduled meetings, the process by which information is sought, the process by which input is obtained from external sources, the number of employees involved, the use of specialized consultants and the functional expertise of the people involved, the years of historical data review, and the assignment of primary responsibility, among other factors. Comprehensive decision-making would be an example of a petitioner problem-solving style, as it seeks input from a vast number of team members.
+
+A charette —a meeting to resolve conflicts and identify solutions—is another example that employs a petitioner problem-solving approach. Often times, a developer of a new project might hold a community charette to aid in the design of a project, hoping to gain approval from elected officials. In the building example, this could consist of the developer and his team of architects, project designers, and people with expertise in the project working alongside community members, business executives, elected officials, or representatives like staff members or citizen-appointed boards like a planning board. Such an activity is representative of a petitioner problem-solving approach, as opposed to a developer representative designing the project with no input from anyone else.
+
+In summary, there is no right or wrong style of problem solving; each problem solver must rely on the instincts that best drive innovation. Further, they must remember that not all problem-solving methods work in every situation. They must be willing to adapt their own preference to the situation to maximize efficiency and ensure they find an effective solution. Attempting to force a problem-solving style may prevent an organization from finding the best solution. While general entrepreneurial problem-solving skills such as critical thinking, decisiveness, communication, and the ability to analyze data will likely be used on a regular basis in your life and entrepreneurial journey, other problem-solving skills and the approach you take will depend on the problem as it arises.
+
+There are a number of resources online that can help analyze your problem-solving abilities. Mindtools.com is one such resource. These are useful to learn your general problem-solving tendencies before being called upon to apply them in a real-world setting. One of the problem-solving techniques available from mindtools.com offers that problems can be addressed from six different perspectives. Called CATWOE , the approach is an acronym for Customers, Actors (people within the organization), Transformative, Worldwide, Owner, and Environment (organizational).
+
+Learn more about the CATWOE technique for problem solving.
+
+Summary
+
+Problem solving involves more than making decisions. Problem solving is a necessary component of entrepreneurial genesis, used to manage your business and helpful in addressing everyday personal situations. Entrepreneurs must know their personal strengths and capitalize on applicable problem-solving methods to create innovative products. Moving a startup ahead of the competition requires the entrepreneur to use all problem-solving sources and skills in the entrepreneur’s tool box. Problem-solving models can be adaptive or innovative, the latter being more common among entrepreneurs. Problem-solving skills include critical thinking, communication, decisiveness, resourcefulness, business and industry awareness, and an ability to analyze data. There are various types of problem solvers, including self-regulating, theorist, and petitioner problem solvers.
+
+Review Questions
+
+What is the relationship between entrepreneurial thinking and problem solving?
+
+What are the key aspects of the two types of problem-solving methods the entrepreneur uses to problem solve?
+
+What are the key skills entrepreneurs need to arrive at innovative solutions?
+
+What are the differences in the three major types of entrepreneurs?
+
+Discussion Questions
+
+Which method do you think applies more to entrepreneurship, the innovative or adaptive problem-solving method? Do you see yourself as using one method more than the other in your entrepreneurial endeavors? If so, which one and why?
+
+Do you think it is important for the entrepreneur to understand and develop all the problem-solving skills to manage a successful startup? Why or why not?
+
+Which of the three types of entrepreneurs relies more on the innate skill of the entrepreneur?
+
+Case Questions
+
+The team at AMD, the manufacturer of a chip processor, has a good grasp on how software giants build products around its processors. The teams at AMD design processors to feature attractive capabilities to the software giants by seeking input from researchers and designers on the AMD team who possess knowledge of current and upcoming trends. New processors will incorporate these trends in design. After identifying what type of problem-solving style this would be an example of, incorporate the key skills entrepreneurs must have according to the chapter and apply them in terms of the AMD team.
+
+Suggested Resources
+
+Tony Robbins’ tips on decisiveness: https://www.tonyrobbins.com/stories/unleash-the-power/be-decisive/
+
+adaptive model 
+method of entrepreneurial problem solving that seeks solutions in ways that are tested and known to be effective 
+
+communication skills 
+skills entrepreneurs use to pool resources for the purposes of investigating solutions leading to innovative problem solving and competitive advantage 
+
+critical thinking 
+complex analysis of a problem or issue with the goal of solving the problem or making a decision 
+
+data analysis 
+process of analyzing data and modeling the data into a structure that leads to innovative conclusions 
+
+decisiveness 
+ability to make a quick, effective decision, not letting too much time go by in the process 
+
+entrepreneurial problem solving 
+process of using innovation and creative solutions to close the opportunity gap by resolving complex societal, business, or technological problems 
+
+hackathon 
+event, usually hosted by a tech company or organization, which brings together programmers and workers with other degrees of specialization within the company, community, or organization to collaborate on a project over a short period of time 
+
+innovative model 
+method of entrepreneurial problem solving that uses techniques unknown to the market and that bring competitive advantage to an organization 
+
+petitioner problem solvers 
+problem solvers who see a problem and ask others for solution ideas 
+
+resourcefulness 
+ability to discover clever solutions to obstacles 
+
+self-regulating problem solvers 
+problem solvers who are autonomous and work on their own, without external influence; they have the ability to see a problem, immediately visualize a possible solution to the problem, and seek to devise a solution 
+
+theorist problem solvers 
+problem solvers who see a problem and begin to consider a path toward solving the problem using a theory

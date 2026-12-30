@@ -1,0 +1,143 @@
+The boards of large corporations typically include both corporate executives and outside directors (not employed by the organization) chosen for their professional and personal expertise. Outside directors often bring a fresh view to the corporation’s activities because they are independent of the firm.
+
+Hired by the board, the officers of a corporation are its top management and the CEO (chief executive officer), the chief financial officer (CFO), and the lead operations officer, who are responsible for achieving corporate goals and policies. Officers may also be board members and stockholders.
+
+Advantages of Corporations
+
+The corporate structure allows companies to merge financial and human resources into enterprises with great potential for growth and profits:
+
+Limited liability. A key advantage of corporations is that they are separate legal entities that exist apart from their owners. Owners’ (stockholders’) liability for the obligations of the firm is limited to the amount of the stock they own. If the corporation goes bankrupt, creditors can look only to the assets of the corporation for payment.
+
+Ease of transferring ownership. Stockholders of public corporations can sell their shares at any time without affecting the status of the corporation.
+
+Unlimited life. The life of a corporation is unlimited. Although corporate charters specify a life term, they also include rules for renewal. Because the corporation is an entity separate from its owners, the death or withdrawal of an owner does not affect its existence, unlike a sole proprietorship or partnership.
+
+Tax deductions. Corporations are allowed certain tax deductions, such as operating expenses, which reduces their taxable income.
+
+Ability to attract financing. Corporations can raise money by selling new shares of stock. Dividing ownership into smaller units makes it affordable to more investors, who can purchase shares of stock which represent portions of ownership in the company. The large size and stability of corporations also helps them get bank financing. All these financial resources allow corporations to invest in facilities and human resources and expand beyond the scope of sole proprietorships or partnerships. Sole proprietorships and partnerships do not have access to the same level of financing as corporations. As such, it can be challenging for these entities to obtain the capital necessary for large-scale operations.
+
+Disadvantages of Corporations
+
+Although corporations offer companies many benefits, they have some disadvantages:
+
+Double taxation of profits. Corporations must pay federal and state income taxes on their profits. In addition, any profits (dividends) paid to stockholders are taxed as personal income, although at a somewhat reduced rate.
+
+Cost and complexity of formation. As outlined earlier, forming a corporation involves several steps, and costs can vary based on the location and complexity of the corporation but could be several thousand dollars, including state filing, registration, and license fees, as well as the cost of attorneys and accountants.
+
+More government restrictions. Unlike sole proprietorships and partnerships, corporations are subject to many regulations and reporting requirements. For example, corporations must register in each state where they do business and must also register with the Securities and Exchange Commission (SEC) before selling stock to the public. Unless it is closely held (owned by a small group of stockholders), a firm must publish financial reports on a regular basis and file other special reports with the SEC and state and federal agencies. These reporting requirements can impose substantial costs, and published information on corporate operations may also give competitors an advantage.
+
+Types of Corporations
+
+Three types of corporate business organization provide limited liability. The C corporation is the conventional or basic form of corporate organization. Small businesses may achieve liability protection through S corporations or limited liability companies (LLCs). An S corporation is a hybrid entity, allowing smaller corporations to avoid double taxation of corporate profits as long as they meet certain size and ownership requirements. Organized like a corporation with stockholders, directors, and officers, an S corporation is taxed like a partnership. Income and losses flow through to the stockholders and are taxed as personal income. S corporations are allowed a maximum of 100 qualifying shareholders and one class of stock. The owners of an S corporation are not personally liable for the debts of the corporation.
+
+A newer type of business entity, the limited liability company (LLC) , is also a hybrid organization. Like S corporations, they appeal to small businesses because they are easy to set up and not subject to many restrictions. LLCs offer the same liability protection as corporations as well as the option of being taxed as a partnership or a corporation. LLCs are most often taxed as pass-through entities wherein the LLC itself does not pay taxes; instead, the income is passed to the members of the LLC who then report the income on their individual tax returns much like a sole proprietorship. First authorized in Wyoming in 1977, LLCs became popular after a 1988 tax ruling that treats them like partnerships for tax purposes. Today all states allow the formation of LLCs.
+
+summarizes the advantages and disadvantages of each form of business ownership.
+
+Advantages and Disadvantages of Major Types of Business Organization
+
+Organization Type
+
+Advantages
+
+Disadvantages
+
+Sole Proprietorship
+
+Owner receives all profits.
+
+Low organizational costs.
+
+Income taxed as personal income of proprietor.
+
+Independence.
+
+Maintain control of trade secrets and intellectual property.
+
+Ease of dissolution.
+
+Owner receives all losses.
+
+Owner has unlimited liability; total wealth can be taken to satisfy business debts.
+
+Limited fundraising ability can inhibit growth.
+
+Proprietor may have limited skills and management expertise.
+
+Few long-range opportunities and benefits for employees.
+
+Lacks continuity when owner dies.
+
+Partnership
+
+More expertise and managerial skills available.
+
+Relatively low organizational costs.
+
+Income taxed as personal income of partners.
+
+Fundraising ability is enhanced by more owners.
+
+Owners have unlimited liability; may have to cover debts of other, less financially sound partners.
+
+Dissolves or must reorganize when partner dies.
+
+Difficult to liquidate or terminate.
+
+Potential for conflicts between partners.
+
+Difficult to achieve large-scale operations.
+
+Corporation
+
+Limited liability protects owners from losing more than they invest.
+
+Can achieve large size due to marketability of stock (ownership).
+
+Receives certain tax advantages.
+
+Greater access to financial resources allows growth.
+
+Can attract employees with specialized skills.
+
+Ownership is readily transferable.
+
+Long life of firm (not affected by death of owners).
+
+More expensive and complex to form.
+
+Subject to more government regulation.
+
+Financial reporting requirements make operations public.
+
+Double taxation because both corporate profits and dividends paid to owners are taxed, although the dividends are taxed at a reduced rate.
+
+What is a corporation? Describe how corporations are formed and structured.
+
+Summarize the advantages and disadvantages of corporations. Which features contribute to the dominance of corporations in the business world?
+
+Why do S corporations and limited liability companies (LLCs) appeal to small businesses?
+
+Summary of Learning Outcomes
+
+How does the corporate structure provide advantages and disadvantages to a company, and what are the major types of corporations?
+
+A corporation is a legal entity chartered by a state. Its organizational structure includes stockholders who own the corporation, a board of directors elected by the stockholders to govern the firm, and officers who carry out the goals and policies set by the board. Stockholders can sell or transfer their shares at any time and are entitled to receive profits in the form of dividends. Advantages of corporations include limited liability, ease of transferring ownership, unlimited life tax deductions, and the ability to attract financing. Disadvantages include double taxation of profits, the cost and complexity of formation, and government restrictions.
+
+board of directors 
+A group of people elected by the stockholders to handle the overall management of a corporation, such as setting major corporate goals and policies, hiring corporate officers, and overseeing the firm’s operations and finances.
+
+corporation 
+A legal entity with an existence and life separate from its owners, who are not personally liable for the entity’s debts. A corporation is chartered by the state in which it is formed and can own property, enter into contracts, sue and be sued, and engage in business operations under the terms of its charter.
+
+C corporation 
+A conventional or basic form of corporate organization.
+
+limited liability company (LLC) 
+A hybrid organization that offers the same liability protection as a corporation but may be taxed as either a partnership or a corporation.
+
+S corporation 
+A hybrid entity that is organized like a corporation, with stockholders, directors, and officers, but taxed like a partnership, with income and losses flowing through to the stockholders and taxed as their personal income.
+
+stockholders (or shareholders) 
+The owners of a corporation who hold shares of stock that carry certain rights.

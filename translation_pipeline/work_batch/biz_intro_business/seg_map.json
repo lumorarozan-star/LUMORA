@@ -1,0 +1,1675 @@
+[
+  {
+    "idx": 0,
+    "seg": 1,
+    "file": "ch000_s01.txt",
+    "paras": 41,
+    "words": 1790
+  },
+  {
+    "idx": 0,
+    "seg": 2,
+    "file": "ch000_s02.txt",
+    "paras": 27,
+    "words": 1665
+  },
+  {
+    "idx": 1,
+    "seg": 1,
+    "file": "ch001_s01.txt",
+    "paras": 26,
+    "words": 1214
+  },
+  {
+    "idx": 2,
+    "seg": 1,
+    "file": "ch002_s01.txt",
+    "paras": 24,
+    "words": 1772
+  },
+  {
+    "idx": 2,
+    "seg": 2,
+    "file": "ch002_s02.txt",
+    "paras": 34,
+    "words": 1097
+  },
+  {
+    "idx": 3,
+    "seg": 1,
+    "file": "ch003_s01.txt",
+    "paras": 34,
+    "words": 1770
+  },
+  {
+    "idx": 3,
+    "seg": 2,
+    "file": "ch003_s02.txt",
+    "paras": 19,
+    "words": 877
+  },
+  {
+    "idx": 4,
+    "seg": 1,
+    "file": "ch004_s01.txt",
+    "paras": 61,
+    "words": 1774
+  },
+  {
+    "idx": 4,
+    "seg": 2,
+    "file": "ch004_s02.txt",
+    "paras": 27,
+    "words": 1083
+  },
+  {
+    "idx": 5,
+    "seg": 1,
+    "file": "ch005_s01.txt",
+    "paras": 33,
+    "words": 1800
+  },
+  {
+    "idx": 5,
+    "seg": 2,
+    "file": "ch005_s02.txt",
+    "paras": 30,
+    "words": 1121
+  },
+  {
+    "idx": 6,
+    "seg": 1,
+    "file": "ch006_s01.txt",
+    "paras": 36,
+    "words": 1789
+  },
+  {
+    "idx": 6,
+    "seg": 2,
+    "file": "ch006_s02.txt",
+    "paras": 4,
+    "words": 54
+  },
+  {
+    "idx": 7,
+    "seg": 1,
+    "file": "ch007_s01.txt",
+    "paras": 64,
+    "words": 1787
+  },
+  {
+    "idx": 7,
+    "seg": 2,
+    "file": "ch007_s02.txt",
+    "paras": 13,
+    "words": 352
+  },
+  {
+    "idx": 8,
+    "seg": 1,
+    "file": "ch008_s01.txt",
+    "paras": 69,
+    "words": 1208
+  },
+  {
+    "idx": 9,
+    "seg": 1,
+    "file": "ch009_s01.txt",
+    "paras": 28,
+    "words": 1770
+  },
+  {
+    "idx": 9,
+    "seg": 2,
+    "file": "ch009_s02.txt",
+    "paras": 36,
+    "words": 1762
+  },
+  {
+    "idx": 9,
+    "seg": 3,
+    "file": "ch009_s03.txt",
+    "paras": 20,
+    "words": 974
+  },
+  {
+    "idx": 10,
+    "seg": 1,
+    "file": "ch010_s01.txt",
+    "paras": 20,
+    "words": 776
+  },
+  {
+    "idx": 11,
+    "seg": 1,
+    "file": "ch011_s01.txt",
+    "paras": 29,
+    "words": 1652
+  },
+  {
+    "idx": 11,
+    "seg": 2,
+    "file": "ch011_s02.txt",
+    "paras": 12,
+    "words": 413
+  },
+  {
+    "idx": 12,
+    "seg": 1,
+    "file": "ch012_s01.txt",
+    "paras": 55,
+    "words": 1758
+  },
+  {
+    "idx": 12,
+    "seg": 2,
+    "file": "ch012_s02.txt",
+    "paras": 7,
+    "words": 175
+  },
+  {
+    "idx": 13,
+    "seg": 1,
+    "file": "ch013_s01.txt",
+    "paras": 36,
+    "words": 1668
+  },
+  {
+    "idx": 14,
+    "seg": 1,
+    "file": "ch014_s01.txt",
+    "paras": 38,
+    "words": 1791
+  },
+  {
+    "idx": 14,
+    "seg": 2,
+    "file": "ch014_s02.txt",
+    "paras": 11,
+    "words": 466
+  },
+  {
+    "idx": 15,
+    "seg": 1,
+    "file": "ch015_s01.txt",
+    "paras": 39,
+    "words": 1759
+  },
+  {
+    "idx": 15,
+    "seg": 2,
+    "file": "ch015_s02.txt",
+    "paras": 29,
+    "words": 1403
+  },
+  {
+    "idx": 16,
+    "seg": 1,
+    "file": "ch016_s01.txt",
+    "paras": 20,
+    "words": 888
+  },
+  {
+    "idx": 17,
+    "seg": 1,
+    "file": "ch017_s01.txt",
+    "paras": 41,
+    "words": 1740
+  },
+  {
+    "idx": 17,
+    "seg": 2,
+    "file": "ch017_s02.txt",
+    "paras": 26,
+    "words": 1062
+  },
+  {
+    "idx": 18,
+    "seg": 1,
+    "file": "ch018_s01.txt",
+    "paras": 39,
+    "words": 1395
+  },
+  {
+    "idx": 19,
+    "seg": 1,
+    "file": "ch019_s01.txt",
+    "paras": 34,
+    "words": 1131
+  },
+  {
+    "idx": 20,
+    "seg": 1,
+    "file": "ch020_s01.txt",
+    "paras": 32,
+    "words": 1486
+  },
+  {
+    "idx": 21,
+    "seg": 1,
+    "file": "ch021_s01.txt",
+    "paras": 73,
+    "words": 1777
+  },
+  {
+    "idx": 21,
+    "seg": 2,
+    "file": "ch021_s02.txt",
+    "paras": 4,
+    "words": 77
+  },
+  {
+    "idx": 22,
+    "seg": 1,
+    "file": "ch022_s01.txt",
+    "paras": 30,
+    "words": 1779
+  },
+  {
+    "idx": 22,
+    "seg": 2,
+    "file": "ch022_s02.txt",
+    "paras": 27,
+    "words": 1106
+  },
+  {
+    "idx": 23,
+    "seg": 1,
+    "file": "ch023_s01.txt",
+    "paras": 100,
+    "words": 1494
+  },
+  {
+    "idx": 24,
+    "seg": 1,
+    "file": "ch024_s01.txt",
+    "paras": 76,
+    "words": 1703
+  },
+  {
+    "idx": 25,
+    "seg": 1,
+    "file": "ch025_s01.txt",
+    "paras": 50,
+    "words": 1800
+  },
+  {
+    "idx": 25,
+    "seg": 2,
+    "file": "ch025_s02.txt",
+    "paras": 38,
+    "words": 1351
+  },
+  {
+    "idx": 26,
+    "seg": 1,
+    "file": "ch026_s01.txt",
+    "paras": 24,
+    "words": 1003
+  },
+  {
+    "idx": 27,
+    "seg": 1,
+    "file": "ch027_s01.txt",
+    "paras": 38,
+    "words": 1443
+  },
+  {
+    "idx": 28,
+    "seg": 1,
+    "file": "ch028_s01.txt",
+    "paras": 44,
+    "words": 1705
+  },
+  {
+    "idx": 29,
+    "seg": 1,
+    "file": "ch029_s01.txt",
+    "paras": 42,
+    "words": 1763
+  },
+  {
+    "idx": 29,
+    "seg": 2,
+    "file": "ch029_s02.txt",
+    "paras": 69,
+    "words": 1418
+  },
+  {
+    "idx": 30,
+    "seg": 1,
+    "file": "ch030_s01.txt",
+    "paras": 26,
+    "words": 1221
+  },
+  {
+    "idx": 31,
+    "seg": 1,
+    "file": "ch031_s01.txt",
+    "paras": 175,
+    "words": 1798
+  },
+  {
+    "idx": 31,
+    "seg": 2,
+    "file": "ch031_s02.txt",
+    "paras": 25,
+    "words": 1248
+  },
+  {
+    "idx": 32,
+    "seg": 1,
+    "file": "ch032_s01.txt",
+    "paras": 42,
+    "words": 1786
+  },
+  {
+    "idx": 32,
+    "seg": 2,
+    "file": "ch032_s02.txt",
+    "paras": 8,
+    "words": 291
+  },
+  {
+    "idx": 33,
+    "seg": 1,
+    "file": "ch033_s01.txt",
+    "paras": 41,
+    "words": 1724
+  },
+  {
+    "idx": 33,
+    "seg": 2,
+    "file": "ch033_s02.txt",
+    "paras": 29,
+    "words": 1713
+  },
+  {
+    "idx": 33,
+    "seg": 3,
+    "file": "ch033_s03.txt",
+    "paras": 7,
+    "words": 247
+  },
+  {
+    "idx": 34,
+    "seg": 1,
+    "file": "ch034_s01.txt",
+    "paras": 23,
+    "words": 962
+  },
+  {
+    "idx": 35,
+    "seg": 1,
+    "file": "ch035_s01.txt",
+    "paras": 59,
+    "words": 1799
+  },
+  {
+    "idx": 35,
+    "seg": 2,
+    "file": "ch035_s02.txt",
+    "paras": 27,
+    "words": 1292
+  },
+  {
+    "idx": 36,
+    "seg": 1,
+    "file": "ch036_s01.txt",
+    "paras": 37,
+    "words": 1551
+  },
+  {
+    "idx": 37,
+    "seg": 1,
+    "file": "ch037_s01.txt",
+    "paras": 49,
+    "words": 1175
+  },
+  {
+    "idx": 38,
+    "seg": 1,
+    "file": "ch038_s01.txt",
+    "paras": 47,
+    "words": 1721
+  },
+  {
+    "idx": 38,
+    "seg": 2,
+    "file": "ch038_s02.txt",
+    "paras": 37,
+    "words": 1779
+  },
+  {
+    "idx": 38,
+    "seg": 3,
+    "file": "ch038_s03.txt",
+    "paras": 15,
+    "words": 644
+  },
+  {
+    "idx": 39,
+    "seg": 1,
+    "file": "ch039_s01.txt",
+    "paras": 31,
+    "words": 1737
+  },
+  {
+    "idx": 40,
+    "seg": 1,
+    "file": "ch040_s01.txt",
+    "paras": 23,
+    "words": 1036
+  },
+  {
+    "idx": 41,
+    "seg": 1,
+    "file": "ch041_s01.txt",
+    "paras": 21,
+    "words": 747
+  },
+  {
+    "idx": 42,
+    "seg": 1,
+    "file": "ch042_s01.txt",
+    "paras": 42,
+    "words": 1796
+  },
+  {
+    "idx": 42,
+    "seg": 2,
+    "file": "ch042_s02.txt",
+    "paras": 46,
+    "words": 1773
+  },
+  {
+    "idx": 42,
+    "seg": 3,
+    "file": "ch042_s03.txt",
+    "paras": 2,
+    "words": 51
+  },
+  {
+    "idx": 43,
+    "seg": 1,
+    "file": "ch043_s01.txt",
+    "paras": 21,
+    "words": 826
+  },
+  {
+    "idx": 44,
+    "seg": 1,
+    "file": "ch044_s01.txt",
+    "paras": 41,
+    "words": 827
+  },
+  {
+    "idx": 45,
+    "seg": 1,
+    "file": "ch045_s01.txt",
+    "paras": 69,
+    "words": 1763
+  },
+  {
+    "idx": 45,
+    "seg": 2,
+    "file": "ch045_s02.txt",
+    "paras": 27,
+    "words": 1206
+  },
+  {
+    "idx": 46,
+    "seg": 1,
+    "file": "ch046_s01.txt",
+    "paras": 17,
+    "words": 626
+  },
+  {
+    "idx": 47,
+    "seg": 1,
+    "file": "ch047_s01.txt",
+    "paras": 46,
+    "words": 1799
+  },
+  {
+    "idx": 47,
+    "seg": 2,
+    "file": "ch047_s02.txt",
+    "paras": 39,
+    "words": 1177
+  },
+  {
+    "idx": 48,
+    "seg": 1,
+    "file": "ch048_s01.txt",
+    "paras": 11,
+    "words": 457
+  },
+  {
+    "idx": 49,
+    "seg": 1,
+    "file": "ch049_s01.txt",
+    "paras": 61,
+    "words": 1068
+  },
+  {
+    "idx": 50,
+    "seg": 1,
+    "file": "ch050_s01.txt",
+    "paras": 16,
+    "words": 517
+  },
+  {
+    "idx": 51,
+    "seg": 1,
+    "file": "ch051_s01.txt",
+    "paras": 46,
+    "words": 1779
+  },
+  {
+    "idx": 51,
+    "seg": 2,
+    "file": "ch051_s02.txt",
+    "paras": 37,
+    "words": 1799
+  },
+  {
+    "idx": 51,
+    "seg": 3,
+    "file": "ch051_s03.txt",
+    "paras": 3,
+    "words": 67
+  },
+  {
+    "idx": 52,
+    "seg": 1,
+    "file": "ch052_s01.txt",
+    "paras": 22,
+    "words": 866
+  },
+  {
+    "idx": 53,
+    "seg": 1,
+    "file": "ch053_s01.txt",
+    "paras": 37,
+    "words": 1789
+  },
+  {
+    "idx": 53,
+    "seg": 2,
+    "file": "ch053_s02.txt",
+    "paras": 26,
+    "words": 583
+  },
+  {
+    "idx": 54,
+    "seg": 1,
+    "file": "ch054_s01.txt",
+    "paras": 29,
+    "words": 930
+  },
+  {
+    "idx": 55,
+    "seg": 1,
+    "file": "ch055_s01.txt",
+    "paras": 40,
+    "words": 1771
+  },
+  {
+    "idx": 55,
+    "seg": 2,
+    "file": "ch055_s02.txt",
+    "paras": 16,
+    "words": 527
+  },
+  {
+    "idx": 56,
+    "seg": 1,
+    "file": "ch056_s01.txt",
+    "paras": 45,
+    "words": 1357
+  },
+  {
+    "idx": 57,
+    "seg": 1,
+    "file": "ch057_s01.txt",
+    "paras": 25,
+    "words": 640
+  },
+  {
+    "idx": 58,
+    "seg": 1,
+    "file": "ch058_s01.txt",
+    "paras": 53,
+    "words": 1777
+  },
+  {
+    "idx": 59,
+    "seg": 1,
+    "file": "ch059_s01.txt",
+    "paras": 16,
+    "words": 675
+  },
+  {
+    "idx": 60,
+    "seg": 1,
+    "file": "ch060_s01.txt",
+    "paras": 44,
+    "words": 1757
+  },
+  {
+    "idx": 60,
+    "seg": 2,
+    "file": "ch060_s02.txt",
+    "paras": 32,
+    "words": 1738
+  },
+  {
+    "idx": 60,
+    "seg": 3,
+    "file": "ch060_s03.txt",
+    "paras": 14,
+    "words": 392
+  },
+  {
+    "idx": 61,
+    "seg": 1,
+    "file": "ch061_s01.txt",
+    "paras": 31,
+    "words": 1030
+  },
+  {
+    "idx": 62,
+    "seg": 1,
+    "file": "ch062_s01.txt",
+    "paras": 61,
+    "words": 1320
+  },
+  {
+    "idx": 63,
+    "seg": 1,
+    "file": "ch063_s01.txt",
+    "paras": 30,
+    "words": 1094
+  },
+  {
+    "idx": 64,
+    "seg": 1,
+    "file": "ch064_s01.txt",
+    "paras": 49,
+    "words": 1630
+  },
+  {
+    "idx": 65,
+    "seg": 1,
+    "file": "ch065_s01.txt",
+    "paras": 47,
+    "words": 1588
+  },
+  {
+    "idx": 66,
+    "seg": 1,
+    "file": "ch066_s01.txt",
+    "paras": 44,
+    "words": 663
+  },
+  {
+    "idx": 67,
+    "seg": 1,
+    "file": "ch067_s01.txt",
+    "paras": 47,
+    "words": 1793
+  },
+  {
+    "idx": 67,
+    "seg": 2,
+    "file": "ch067_s02.txt",
+    "paras": 7,
+    "words": 129
+  },
+  {
+    "idx": 68,
+    "seg": 1,
+    "file": "ch068_s01.txt",
+    "paras": 41,
+    "words": 1682
+  },
+  {
+    "idx": 68,
+    "seg": 2,
+    "file": "ch068_s02.txt",
+    "paras": 25,
+    "words": 862
+  },
+  {
+    "idx": 69,
+    "seg": 1,
+    "file": "ch069_s01.txt",
+    "paras": 39,
+    "words": 941
+  },
+  {
+    "idx": 70,
+    "seg": 1,
+    "file": "ch070_s01.txt",
+    "paras": 70,
+    "words": 1753
+  },
+  {
+    "idx": 70,
+    "seg": 2,
+    "file": "ch070_s02.txt",
+    "paras": 8,
+    "words": 321
+  },
+  {
+    "idx": 71,
+    "seg": 1,
+    "file": "ch071_s01.txt",
+    "paras": 44,
+    "words": 1777
+  },
+  {
+    "idx": 71,
+    "seg": 2,
+    "file": "ch071_s02.txt",
+    "paras": 43,
+    "words": 1790
+  },
+  {
+    "idx": 71,
+    "seg": 3,
+    "file": "ch071_s03.txt",
+    "paras": 11,
+    "words": 314
+  },
+  {
+    "idx": 72,
+    "seg": 1,
+    "file": "ch072_s01.txt",
+    "paras": 22,
+    "words": 880
+  },
+  {
+    "idx": 73,
+    "seg": 1,
+    "file": "ch073_s01.txt",
+    "paras": 26,
+    "words": 921
+  },
+  {
+    "idx": 74,
+    "seg": 1,
+    "file": "ch074_s01.txt",
+    "paras": 10,
+    "words": 484
+  },
+  {
+    "idx": 75,
+    "seg": 1,
+    "file": "ch075_s01.txt",
+    "paras": 18,
+    "words": 1209
+  },
+  {
+    "idx": 76,
+    "seg": 1,
+    "file": "ch076_s01.txt",
+    "paras": 59,
+    "words": 1481
+  },
+  {
+    "idx": 77,
+    "seg": 1,
+    "file": "ch077_s01.txt",
+    "paras": 27,
+    "words": 642
+  },
+  {
+    "idx": 78,
+    "seg": 1,
+    "file": "ch078_s01.txt",
+    "paras": 45,
+    "words": 1791
+  },
+  {
+    "idx": 78,
+    "seg": 2,
+    "file": "ch078_s02.txt",
+    "paras": 7,
+    "words": 226
+  },
+  {
+    "idx": 79,
+    "seg": 1,
+    "file": "ch079_s01.txt",
+    "paras": 26,
+    "words": 1755
+  },
+  {
+    "idx": 79,
+    "seg": 2,
+    "file": "ch079_s02.txt",
+    "paras": 28,
+    "words": 1779
+  },
+  {
+    "idx": 80,
+    "seg": 1,
+    "file": "ch080_s01.txt",
+    "paras": 28,
+    "words": 1797
+  },
+  {
+    "idx": 80,
+    "seg": 2,
+    "file": "ch080_s02.txt",
+    "paras": 25,
+    "words": 1715
+  },
+  {
+    "idx": 80,
+    "seg": 3,
+    "file": "ch080_s03.txt",
+    "paras": 36,
+    "words": 1785
+  },
+  {
+    "idx": 80,
+    "seg": 4,
+    "file": "ch080_s04.txt",
+    "paras": 28,
+    "words": 813
+  },
+  {
+    "idx": 81,
+    "seg": 1,
+    "file": "ch081_s01.txt",
+    "paras": 24,
+    "words": 1081
+  },
+  {
+    "idx": 82,
+    "seg": 1,
+    "file": "ch082_s01.txt",
+    "paras": 22,
+    "words": 832
+  },
+  {
+    "idx": 83,
+    "seg": 1,
+    "file": "ch083_s01.txt",
+    "paras": 57,
+    "words": 1427
+  },
+  {
+    "idx": 84,
+    "seg": 1,
+    "file": "ch084_s01.txt",
+    "paras": 39,
+    "words": 1669
+  },
+  {
+    "idx": 85,
+    "seg": 1,
+    "file": "ch085_s01.txt",
+    "paras": 28,
+    "words": 1732
+  },
+  {
+    "idx": 85,
+    "seg": 2,
+    "file": "ch085_s02.txt",
+    "paras": 34,
+    "words": 1384
+  },
+  {
+    "idx": 86,
+    "seg": 1,
+    "file": "ch086_s01.txt",
+    "paras": 33,
+    "words": 1385
+  },
+  {
+    "idx": 87,
+    "seg": 1,
+    "file": "ch087_s01.txt",
+    "paras": 37,
+    "words": 1540
+  },
+  {
+    "idx": 88,
+    "seg": 1,
+    "file": "ch088_s01.txt",
+    "paras": 27,
+    "words": 1779
+  },
+  {
+    "idx": 88,
+    "seg": 2,
+    "file": "ch088_s02.txt",
+    "paras": 16,
+    "words": 514
+  },
+  {
+    "idx": 89,
+    "seg": 1,
+    "file": "ch089_s01.txt",
+    "paras": 34,
+    "words": 1781
+  },
+  {
+    "idx": 89,
+    "seg": 2,
+    "file": "ch089_s02.txt",
+    "paras": 33,
+    "words": 1770
+  },
+  {
+    "idx": 89,
+    "seg": 3,
+    "file": "ch089_s03.txt",
+    "paras": 14,
+    "words": 303
+  },
+  {
+    "idx": 90,
+    "seg": 1,
+    "file": "ch090_s01.txt",
+    "paras": 21,
+    "words": 686
+  },
+  {
+    "idx": 91,
+    "seg": 1,
+    "file": "ch091_s01.txt",
+    "paras": 30,
+    "words": 1657
+  },
+  {
+    "idx": 92,
+    "seg": 1,
+    "file": "ch092_s01.txt",
+    "paras": 56,
+    "words": 1650
+  },
+  {
+    "idx": 92,
+    "seg": 2,
+    "file": "ch092_s02.txt",
+    "paras": 16,
+    "words": 702
+  },
+  {
+    "idx": 93,
+    "seg": 1,
+    "file": "ch093_s01.txt",
+    "paras": 24,
+    "words": 1797
+  },
+  {
+    "idx": 93,
+    "seg": 2,
+    "file": "ch093_s02.txt",
+    "paras": 3,
+    "words": 76
+  },
+  {
+    "idx": 94,
+    "seg": 1,
+    "file": "ch094_s01.txt",
+    "paras": 33,
+    "words": 1711
+  },
+  {
+    "idx": 94,
+    "seg": 2,
+    "file": "ch094_s02.txt",
+    "paras": 5,
+    "words": 184
+  },
+  {
+    "idx": 95,
+    "seg": 1,
+    "file": "ch095_s01.txt",
+    "paras": 58,
+    "words": 1715
+  },
+  {
+    "idx": 95,
+    "seg": 2,
+    "file": "ch095_s02.txt",
+    "paras": 23,
+    "words": 671
+  },
+  {
+    "idx": 96,
+    "seg": 1,
+    "file": "ch096_s01.txt",
+    "paras": 68,
+    "words": 1786
+  },
+  {
+    "idx": 96,
+    "seg": 2,
+    "file": "ch096_s02.txt",
+    "paras": 5,
+    "words": 114
+  },
+  {
+    "idx": 97,
+    "seg": 1,
+    "file": "ch097_s01.txt",
+    "paras": 34,
+    "words": 1590
+  },
+  {
+    "idx": 98,
+    "seg": 1,
+    "file": "ch098_s01.txt",
+    "paras": 51,
+    "words": 921
+  },
+  {
+    "idx": 99,
+    "seg": 1,
+    "file": "ch099_s01.txt",
+    "paras": 31,
+    "words": 1742
+  },
+  {
+    "idx": 99,
+    "seg": 2,
+    "file": "ch099_s02.txt",
+    "paras": 21,
+    "words": 741
+  },
+  {
+    "idx": 100,
+    "seg": 1,
+    "file": "ch100_s01.txt",
+    "paras": 41,
+    "words": 1795
+  },
+  {
+    "idx": 100,
+    "seg": 2,
+    "file": "ch100_s02.txt",
+    "paras": 31,
+    "words": 1268
+  },
+  {
+    "idx": 101,
+    "seg": 1,
+    "file": "ch101_s01.txt",
+    "paras": 25,
+    "words": 892
+  },
+  {
+    "idx": 102,
+    "seg": 1,
+    "file": "ch102_s01.txt",
+    "paras": 41,
+    "words": 1397
+  },
+  {
+    "idx": 103,
+    "seg": 1,
+    "file": "ch103_s01.txt",
+    "paras": 20,
+    "words": 511
+  },
+  {
+    "idx": 104,
+    "seg": 1,
+    "file": "ch104_s01.txt",
+    "paras": 62,
+    "words": 1665
+  },
+  {
+    "idx": 105,
+    "seg": 1,
+    "file": "ch105_s01.txt",
+    "paras": 12,
+    "words": 618
+  },
+  {
+    "idx": 106,
+    "seg": 1,
+    "file": "ch106_s01.txt",
+    "paras": 27,
+    "words": 1764
+  },
+  {
+    "idx": 106,
+    "seg": 2,
+    "file": "ch106_s02.txt",
+    "paras": 14,
+    "words": 475
+  },
+  {
+    "idx": 107,
+    "seg": 1,
+    "file": "ch107_s01.txt",
+    "paras": 31,
+    "words": 1231
+  },
+  {
+    "idx": 108,
+    "seg": 1,
+    "file": "ch108_s01.txt",
+    "paras": 32,
+    "words": 1466
+  },
+  {
+    "idx": 109,
+    "seg": 1,
+    "file": "ch109_s01.txt",
+    "paras": 40,
+    "words": 1675
+  },
+  {
+    "idx": 109,
+    "seg": 2,
+    "file": "ch109_s02.txt",
+    "paras": 12,
+    "words": 509
+  },
+  {
+    "idx": 110,
+    "seg": 1,
+    "file": "ch110_s01.txt",
+    "paras": 28,
+    "words": 574
+  },
+  {
+    "idx": 111,
+    "seg": 1,
+    "file": "ch111_s01.txt",
+    "paras": 23,
+    "words": 1354
+  },
+  {
+    "idx": 112,
+    "seg": 1,
+    "file": "ch112_s01.txt",
+    "paras": 38,
+    "words": 1696
+  },
+  {
+    "idx": 112,
+    "seg": 2,
+    "file": "ch112_s02.txt",
+    "paras": 27,
+    "words": 1201
+  },
+  {
+    "idx": 113,
+    "seg": 1,
+    "file": "ch113_s01.txt",
+    "paras": 16,
+    "words": 436
+  },
+  {
+    "idx": 114,
+    "seg": 1,
+    "file": "ch114_s01.txt",
+    "paras": 69,
+    "words": 1776
+  },
+  {
+    "idx": 114,
+    "seg": 2,
+    "file": "ch114_s02.txt",
+    "paras": 15,
+    "words": 638
+  },
+  {
+    "idx": 115,
+    "seg": 1,
+    "file": "ch115_s01.txt",
+    "paras": 26,
+    "words": 1704
+  },
+  {
+    "idx": 115,
+    "seg": 2,
+    "file": "ch115_s02.txt",
+    "paras": 49,
+    "words": 1735
+  },
+  {
+    "idx": 116,
+    "seg": 1,
+    "file": "ch116_s01.txt",
+    "paras": 34,
+    "words": 1768
+  },
+  {
+    "idx": 116,
+    "seg": 2,
+    "file": "ch116_s02.txt",
+    "paras": 4,
+    "words": 121
+  },
+  {
+    "idx": 117,
+    "seg": 1,
+    "file": "ch117_s01.txt",
+    "paras": 34,
+    "words": 1298
+  },
+  {
+    "idx": 118,
+    "seg": 1,
+    "file": "ch118_s01.txt",
+    "paras": 42,
+    "words": 1784
+  },
+  {
+    "idx": 118,
+    "seg": 2,
+    "file": "ch118_s02.txt",
+    "paras": 29,
+    "words": 867
+  },
+  {
+    "idx": 119,
+    "seg": 1,
+    "file": "ch119_s01.txt",
+    "paras": 32,
+    "words": 1626
+  },
+  {
+    "idx": 119,
+    "seg": 2,
+    "file": "ch119_s02.txt",
+    "paras": 35,
+    "words": 1784
+  },
+  {
+    "idx": 119,
+    "seg": 3,
+    "file": "ch119_s03.txt",
+    "paras": 16,
+    "words": 466
+  },
+  {
+    "idx": 120,
+    "seg": 1,
+    "file": "ch120_s01.txt",
+    "paras": 21,
+    "words": 827
+  },
+  {
+    "idx": 121,
+    "seg": 1,
+    "file": "ch121_s01.txt",
+    "paras": 26,
+    "words": 1783
+  },
+  {
+    "idx": 121,
+    "seg": 2,
+    "file": "ch121_s02.txt",
+    "paras": 19,
+    "words": 522
+  },
+  {
+    "idx": 122,
+    "seg": 1,
+    "file": "ch122_s01.txt",
+    "paras": 41,
+    "words": 1751
+  },
+  {
+    "idx": 122,
+    "seg": 2,
+    "file": "ch122_s02.txt",
+    "paras": 14,
+    "words": 556
+  },
+  {
+    "idx": 123,
+    "seg": 1,
+    "file": "ch123_s01.txt",
+    "paras": 72,
+    "words": 1416
+  },
+  {
+    "idx": 124,
+    "seg": 1,
+    "file": "ch124_s01.txt",
+    "paras": 70,
+    "words": 1391
+  },
+  {
+    "idx": 125,
+    "seg": 1,
+    "file": "ch125_s01.txt",
+    "paras": 89,
+    "words": 1258
+  },
+  {
+    "idx": 126,
+    "seg": 1,
+    "file": "ch126_s01.txt",
+    "paras": 46,
+    "words": 473
+  },
+  {
+    "idx": 127,
+    "seg": 1,
+    "file": "ch127_s01.txt",
+    "paras": 89,
+    "words": 1766
+  },
+  {
+    "idx": 127,
+    "seg": 2,
+    "file": "ch127_s02.txt",
+    "paras": 14,
+    "words": 370
+  },
+  {
+    "idx": 128,
+    "seg": 1,
+    "file": "ch128_s01.txt",
+    "paras": 31,
+    "words": 1686
+  },
+  {
+    "idx": 128,
+    "seg": 2,
+    "file": "ch128_s02.txt",
+    "paras": 111,
+    "words": 1793
+  },
+  {
+    "idx": 128,
+    "seg": 3,
+    "file": "ch128_s03.txt",
+    "paras": 13,
+    "words": 466
+  },
+  {
+    "idx": 129,
+    "seg": 1,
+    "file": "ch129_s01.txt",
+    "paras": 19,
+    "words": 1025
+  },
+  {
+    "idx": 130,
+    "seg": 1,
+    "file": "ch130_s01.txt",
+    "paras": 61,
+    "words": 1528
+  },
+  {
+    "idx": 131,
+    "seg": 1,
+    "file": "ch131_s01.txt",
+    "paras": 48,
+    "words": 1724
+  },
+  {
+    "idx": 131,
+    "seg": 2,
+    "file": "ch131_s02.txt",
+    "paras": 17,
+    "words": 698
+  },
+  {
+    "idx": 132,
+    "seg": 1,
+    "file": "ch132_s01.txt",
+    "paras": 63,
+    "words": 1751
+  },
+  {
+    "idx": 132,
+    "seg": 2,
+    "file": "ch132_s02.txt",
+    "paras": 64,
+    "words": 1187
+  },
+  {
+    "idx": 133,
+    "seg": 1,
+    "file": "ch133_s01.txt",
+    "paras": 20,
+    "words": 815
+  },
+  {
+    "idx": 134,
+    "seg": 1,
+    "file": "ch134_s01.txt",
+    "paras": 27,
+    "words": 696
+  },
+  {
+    "idx": 135,
+    "seg": 1,
+    "file": "ch135_s01.txt",
+    "paras": 32,
+    "words": 1743
+  },
+  {
+    "idx": 135,
+    "seg": 2,
+    "file": "ch135_s02.txt",
+    "paras": 35,
+    "words": 1779
+  },
+  {
+    "idx": 136,
+    "seg": 1,
+    "file": "ch136_s01.txt",
+    "paras": 22,
+    "words": 1020
+  },
+  {
+    "idx": 137,
+    "seg": 1,
+    "file": "ch137_s01.txt",
+    "paras": 31,
+    "words": 1399
+  },
+  {
+    "idx": 138,
+    "seg": 1,
+    "file": "ch138_s01.txt",
+    "paras": 33,
+    "words": 1762
+  },
+  {
+    "idx": 138,
+    "seg": 2,
+    "file": "ch138_s02.txt",
+    "paras": 7,
+    "words": 190
+  },
+  {
+    "idx": 139,
+    "seg": 1,
+    "file": "ch139_s01.txt",
+    "paras": 27,
+    "words": 932
+  },
+  {
+    "idx": 140,
+    "seg": 1,
+    "file": "ch140_s01.txt",
+    "paras": 38,
+    "words": 1117
+  },
+  {
+    "idx": 141,
+    "seg": 1,
+    "file": "ch141_s01.txt",
+    "paras": 35,
+    "words": 1576
+  },
+  {
+    "idx": 142,
+    "seg": 1,
+    "file": "ch142_s01.txt",
+    "paras": 34,
+    "words": 1780
+  },
+  {
+    "idx": 142,
+    "seg": 2,
+    "file": "ch142_s02.txt",
+    "paras": 59,
+    "words": 1788
+  },
+  {
+    "idx": 142,
+    "seg": 3,
+    "file": "ch142_s03.txt",
+    "paras": 1,
+    "words": 22
+  },
+  {
+    "idx": 143,
+    "seg": 1,
+    "file": "ch143_s01.txt",
+    "paras": 44,
+    "words": 1763
+  },
+  {
+    "idx": 143,
+    "seg": 2,
+    "file": "ch143_s02.txt",
+    "paras": 34,
+    "words": 1656
+  },
+  {
+    "idx": 144,
+    "seg": 1,
+    "file": "ch144_s01.txt",
+    "paras": 34,
+    "words": 1777
+  },
+  {
+    "idx": 144,
+    "seg": 2,
+    "file": "ch144_s02.txt",
+    "paras": 26,
+    "words": 1229
+  },
+  {
+    "idx": 145,
+    "seg": 1,
+    "file": "ch145_s01.txt",
+    "paras": 15,
+    "words": 412
+  },
+  {
+    "idx": 146,
+    "seg": 1,
+    "file": "ch146_s01.txt",
+    "paras": 3,
+    "words": 250
+  },
+  {
+    "idx": 147,
+    "seg": 1,
+    "file": "ch147_s01.txt",
+    "paras": 45,
+    "words": 1785
+  },
+  {
+    "idx": 147,
+    "seg": 2,
+    "file": "ch147_s02.txt",
+    "paras": 45,
+    "words": 885
+  },
+  {
+    "idx": 148,
+    "seg": 1,
+    "file": "ch148_s01.txt",
+    "paras": 45,
+    "words": 1400
+  },
+  {
+    "idx": 149,
+    "seg": 1,
+    "file": "ch149_s01.txt",
+    "paras": 61,
+    "words": 1716
+  },
+  {
+    "idx": 149,
+    "seg": 2,
+    "file": "ch149_s02.txt",
+    "paras": 65,
+    "words": 1632
+  },
+  {
+    "idx": 150,
+    "seg": 1,
+    "file": "ch150_s01.txt",
+    "paras": 79,
+    "words": 1672
+  },
+  {
+    "idx": 150,
+    "seg": 2,
+    "file": "ch150_s02.txt",
+    "paras": 47,
+    "words": 1731
+  },
+  {
+    "idx": 150,
+    "seg": 3,
+    "file": "ch150_s03.txt",
+    "paras": 53,
+    "words": 1796
+  },
+  {
+    "idx": 150,
+    "seg": 4,
+    "file": "ch150_s04.txt",
+    "paras": 14,
+    "words": 331
+  },
+  {
+    "idx": 151,
+    "seg": 1,
+    "file": "ch151_s01.txt",
+    "paras": 127,
+    "words": 1061
+  },
+  {
+    "idx": 152,
+    "seg": 1,
+    "file": "ch152_s01.txt",
+    "paras": 53,
+    "words": 1745
+  },
+  {
+    "idx": 152,
+    "seg": 2,
+    "file": "ch152_s02.txt",
+    "paras": 28,
+    "words": 1709
+  },
+  {
+    "idx": 152,
+    "seg": 3,
+    "file": "ch152_s03.txt",
+    "paras": 56,
+    "words": 1797
+  },
+  {
+    "idx": 152,
+    "seg": 4,
+    "file": "ch152_s04.txt",
+    "paras": 43,
+    "words": 1371
+  }
+]

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">LUMORA</string>
+    <string name="app_tagline">Illuminate Your Mind.</string>
+    <string name="app_subtitle">A Universe of Knowledge</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+    <string name="settings_title">Settings &amp; About</string>
+    <string name="about_app_title">About App</string>
+    <string name="developer_credit">This application is developed by ROZAN</string>
+    <string name="contact_heading">Get in Touch</string>
+    <string name="contact_description">Have a question, suggestion, feedback or need assistance? We\'d love to hear from you.</string>
+    <string name="contact_email">lumora.rozan@gmail.com</string>
+    <string name="contact_button_label">Contact LUMORA</string>
+    <string name="contact_email_subject">LUMORA — Question, Feedback or Support</string>
+    <string name="contact_no_email_app">No email app found. Reach us at lumora.rozan@gmail.com</string>
+</resources>

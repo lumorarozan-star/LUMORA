@@ -1,0 +1,67 @@
+Pretend you are an entrepreneur who would like to create a new, educational toy for toddlers to develop their motor skills that uses figures, shapes, or blocks. While in college, you worked in the children’s section at a well-known retailer. From this experience, you learned that there might be a need for educational toys within the market that isn’t being addressed, but you aren’t exactly sure how to exploit it.
+
+Using the market research process, develop a research plan that will help you determine the viability of your idea.
+
+Market Opportunity Recognition and Validation
+
+One common goal of market research, which has been mentioned earlier in other chapters, especially the Identifying Entrepreneurial Opportunity chapter, is the identification of a market opportunity , or an unmet need within a target demographic that might be fulfilled by an existing or new product. Looking for gaps or unmet needs within a marketplace is one way to identify market opportunities for both goods and services. For new products, this entails looking at the needs of a demographic, identifying which of those are not being met, and determining what kind of product could fulfill it. Based on our earlier discussion on secondary research, there are many places where data can be found online or offline to determine these needs.
+
+Similarly, you might identify common local, national, or global problems through observation and directly interacting with potential customers, and try to create services that would solve them. Social, economic, technological, and regulatory changes all have the potential to create market opportunities.
+
+When inventor David Dodgen saw the suffering that Hurricane Katrina had left behind, he saw an unmet need that this event had created. By witnessing the disasters, he realized that when hurricanes or other disastrous events strike, they can contaminate the water supply in a region or city, or prevent access to clean water. As a result, he created the AquaPodkit , a plastic container that can temporarily store fresh water for weeks at a time in the event of an emergency. The Federal Emergency Management Agency (FEMA) recommends that people fill their tub if they feel that there may be a chance that water will be scarce. Oftentimes, tubs can be dirty, and people may not have the time to clean them. With this in mind, Dodgen developed a plastic lining, or bathtub bladder, which is manufactured in the United States and is safe to drink from, together with a pump that helps seal and open the plastic when the water is needed. This kit can hold up to 100 gallons of fresh water in the tub and has proven successful; it has also been featured by CNBC, Entrepreneur , and the New York Times .
+
+View this video about the AquaPodkit to learn more. Dodgen also created smaller bags and pumps that can be stored anywhere, not just in the tub.
+
+Climate Change
+
+Background: Earth’s climate change is a topic of discussion with great importance these days. For many hundreds of thousands of years, Earth’s temperature changes were attributed to tilts on its axis that allowed for more or less energy to enter our atmosphere. Recently, Earth’s climate has experienced a dramatic increase in temperature, and most scientists around the world agree that it is attributed to human activities that emit carbon dioxide into the atmosphere.
+
+Greenhouse emissions have increased the temperature of Earth to the point that glaciers in Antarctica and Greenland are now disappearing ten times faster than on a normal ice age recovery session, not to mention the many weather catastrophes that are seen around the world. National Atmospheric and Space Agency (NASA). “Climate Change: How Do We Know?” n.d. https://climate.nasa.gov/evidence/ These changes in temperature have caused ice sheets to melt, snow caps to retreat, oceans to warm and become more acidic, water levels to rise, and severe weather to increase.
+
+As harmful as it sounds, there is still time to change the negative effects of global warming. This can present some opportunities for social entrepreneurs who care about Earth’s environment and business.
+
+Your task: As a social entrepreneur, determine one or two opportunities for a business you could develop and test for market validity.
+
+What kind of opportunities are there to create positive change?
+
+How can you validate your assumptions?
+
+How would you test unmet needs?
+
+What kind of research would you conduct? Why?
+
+Sometimes unmet needs are not uncovered immediately. One way to better understand a market’s opportunities is to conduct a market analysis , which is an analysis of the overall interest in the product or service within the industry by its target market to determine its viability and profit potential. Validation , not to be confused with validity , is the act of verifying that a specific product is needed in a target market. This can be done by conducting formal or informal interviews or surveys with potential customers to gather their feedback. Dropbox is an example of a company that conducted validation over and over until they created a product that could work with a mainstream audience (see Launching the Imperfect Business: Lean Startup ).
+
+In addition to identifying competition and determining growth and profit potential, a good market analysis will identify the total available market (TAM) for a specific product, which is the total perceived demand for a product or service within the marketplace. It will also identify the serviceable available market (SAM) , which is the portion of the market that your business can serve based on your products, services, and location ( ).
+
+To calculate this, let’s go to our water bottle example. Let’s say that you are trying to figure out what your target market is based on this concept. To calculate the TAM, you would look at the whole industry and determine the total number of customers available for water bottles or total revenue available. To find the number, you can look up the industry numbers for the category on databases such as IBISWorld , mentioned earlier, or any other data available through the World Bank or World Factbook to see the potential number of customers or revenue. This is called the top-down approach , as you are looking at macroeconomic factors to determine an industry’s potential.
+
+Another way to calculate the TAM would be by using the bottom-up approach , which involves counting local market sizes and figuring out the competitors’ number of customers. After collecting this information, then all the local markets would be added up and multiplied by the average amount they spend on the product per year. Since your company cannot service all markets, the next step is to figure out the SAM. You could estimate the number of customers you can service by splitting the market into those you can service given your product characteristics and geographic, demographic, and cultural factors, among others.
+
+Finally, considering the constraints of the company and strength of the competition, you would determine your focused target market to avoid wasting valuable resources marketing to people who are generally not interested in buying your product.
+
+As an entrepreneur, you want to segment the market and figure out if there are possible pockets of people that you can serve. Segmenting, targeting, and positioning (STP) will help you figure out who is your best customer and will allow you to allocate your resources so that you can more effectively serve that customer. Let’s look at these processes now.
+
+Segmenting means that you separate the total population by homogeneous groups of people that have similar tastes, backgrounds, lifestyles, demographics, and even culture. You may segment along lines such as age ranges, gender, ethnicity, line of work, earnings, or activities. There are many ways to separate these groups to choose the right one for your business.
+
+The next step is targeting . You select a target based on their ability and willingness to buy. As stated earlier, a target market serves to specify which group of the total market you will serve and how you will position yourself to distinguish your company or product from your competitor.
+
+Positioning ( value proposition ) is a statement of how you want the customer to perceive your company, good, or service. For example, ModCloth is an online indie retailer that sells vintage, or vintage-looking, trendy, fun clothing that appeals to the global consumer who wants to be stylish. Another example is Wag! which positions itself as the app that lets the pet owner look for a walker on demand. Kind of like the Uber for dogs who want a walk when their owners can’t take them!
+
+Wag! Dog-Walking App
+
+As a dog owner, Wag! CEO and co-founder Joshua Viner struggled to find the time to walk his beloved dog after a long day at work. He knew it was unfair to keep her cooped up all day. He even considered finding her a new home. This canine conundrum led him to create Wag! in 2015 as a way to help people like him who loved their dogs but didn’t always have the time to make sure they were properly exercised.
+
+To start, Viner got together with Jason Meltzer , who, like himself, had experience creating consumer tech companies. Meltzer was the founder of pet services company Surfdog LA , which already had a proven track record of success. Together, they developed an app and website with the goal of making dog ownership easy and guilt free. Wag! gave customers access to trusted, prescreened walkers who could take their dogs out on short notice without them having to be present. Customers could even see their dog being walked via the app.
+
+Since its inception, Wag! has been growing and entering new markets at a steady pace. After launching its service in Los Angeles and San Francisco in 2015, it continues to add cities across the United States.
+
+Because the app’s dog-walkers have access to their client’s houses, one of the challenges Wag! faced was making sure customers trusted them and their dog walkers ( ). Another challenge was the safety of the dog itself. What happens if a dog gets hurt or lost? It wouldn’t take much for issues like these to turn into major problems.
+
+Describe the target market for this service.
+
+Are there other potential customers who can be a good target for this service?
+
+How can Viner position his business to assure pet owners that their dogs will be well taken care of?
+
+Summary

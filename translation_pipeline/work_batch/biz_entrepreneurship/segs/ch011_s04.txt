@@ -1,0 +1,163 @@
+Prohibits attempts to monopolize
+
+Clayton Act (1914)
+
+Prohibits price fixing, related practices
+
+Federal Trade Commission Act (1914)
+
+Prohibits unfair business practices
+
+Bayh-Dole Act (1980)
+
+Encourages development of inventions
+
+An example of illegal competition would be the competition and patent war between Intel Corporation and American Micro Devices (AMD). In 2009, AMD filed a suit against Intel claiming that the company had used “leveraging dominance” to exclude AMD from effectively competing in the marketplace through exclusionary pricing, discounts, and similar practices. This claim was later settled by the two firms and resulted in Intel paying AMD $1.25 billion in damages.
+
+Conflict of Interest
+
+A conflict of interest occurs when an individual (or company) has interests in multiple areas (financial investments, work obligations, personal relationships), and the interests may conflict with each other. Employees, for example, have an interest in producing expected work for their employer. A conscious or deliberate attempt to avoid, ignore, or marginalize that which is rightfully due an employer by addressing other interests would be a conflict of interest. This could be as simple as using company time or resources to work on a personal project that has not been sanctioned and will not add value to the company. It could also mean using the tangible and intellectual resources of a company on something that will benefit your private interests instead of your employer’s. This action is unethical since you are not giving the employer what they are due, which are your time, talents, and services in exchange for agreed-upon compensation. Consider the example of Mike Arrington , a Silicon Valley lawyer and entrepreneur who created a blog called TechCrunch . Arrington became the go-to source for tech enthusiasts and investors. His coverage of Silicon Valley-based startup companies could help ensure the successful launch of a new business or product. However, he was criticized for routinely covering stories about the companies he invested in and consulted for. Although he provided full disclosures of his interests, rival critics challenged his conflicts of interest. How could he simultaneously be both an investor and an independent journalist blogging about the very companies in which he had a financial interest? He was in a classic conflict of interest position. Ira Basen. “Why Transparency Is Not Enough: The Case of Mr. Mike.” Center for Journalism Ethics . University of Wisconsin–Madison. June 21, 2011. https://ethics.journalism.wisc.edu/2011/06/21/why-transparency-is-not-enough-the-case-of-mr-mike/ Similar cases involving business reporters and potential conflicts of interest include The Wall Street Journal , Business Week , Time magazine, and the L.A. Herald Examiner .
+
+Another situation in which potential conflicts arise is in the area of professional services, which attracts many young potential business owners. Perhaps you want to start your own CPA accounting firm, or CFP financial advisory firm, or IT consulting firm. A professional must be very cautious about conflicts of interest, especially in areas in which you owe a fiduciary duty to your clients. This requires a very high duty of conduct and full disclosure, one that prohibits being involved in both sides of a transaction. For example, as an IT consultant, do you recommend to a client that they buy a software product, when unknown to them, you own stock in that company? Or as a financial advisor, are you getting commissions on both ends of a transaction?
+
+Fraud: Truthfulness and Full Disclosure
+
+Ethical entrepreneurs consistently strive to apply ethics-based concepts in practice, including truthfulness and full disclosure. These two concepts are not only part of an ethical approach to doing business but are also underlying requirements of several areas of law including fraud. A business that makes/sells a product or service has responsibility for fully disclosing the truth about its products/services.
+
+The underlying facts, reality, and evidence behind something are the truthfulness of a matter. An individual who is being truthful is exercising the capability of being factual about a subject matter, dealing with reality, and aware of evidence. Truthful individuals earn a level of credibility and reliability over time because what they say and what they do are in alignment. A corollary of truthfulness is fairness, which means to be impartial, unbiased, and in compliance with rules and standards of right and wrong behavior. Fairness deals with doing what is right, just, and equitable. From the standpoint of application, the quality of being truthful forms the foundation for fairness.
+
+Disclosure describes sharing the needed facts and details about a subject in a transparent and truthful way. This information should be adequate, timely, and relevant to allow the recipient to understand the purpose and intent behind a product/service and to make a good decision about the value of that product/service. Any deliberate attempt to hide, change, or bend the truth is an unethical and irresponsible action subject to criminal investigation.
+
+One example of a firm that has repeatedly run into several serious, embarrassing, and costly legal issues is Eli Lilly . In one instance, this company admitted in court that they had illegally marketed Zyprexa, which was primarily intended and approved by the US Food and Drug Administration office (FDA) to treat depression, to be used for off-label (not cleared by FDA to market and advertise) ailments such as sleep disorders, Alzheimer’s disease, and dementia. As a result, in 2009, Eli Lilly was fined $1.4 billion by the office of criminal investigation of the US Department of Justice. Food and Drug Administration. Office of Criminal Investigations of the US Department of Justice. www.usdoj.gov/usao/pae 
+
+Summary
+
+The first section of this chapter explores the relationship between entrepreneurship, ethics, social responsibility, and the law. At times, ethical conduct and legal conduct may seem intertwined; in other circumstances, they are quite different. This section discusses how ethical considerations can provide a moral compass for entrepreneurs seeking to find a balance between making money and doing the right thing. Keep in mind, however, that unlike legal mandates, following ethical business practices is more often a voluntary matter for business owners and operators. On the other hand, laws are important to follow, or you and your business might well be held legally liable (civilly or criminally). Sometimes, making a mistake is only an ethical lapse; other times, the mistake also constitutes a violation of the law (e.g., the Equifax case discussed).
+
+Review Questions
+
+Full and truthful disclosure ________.
+
+is often required under tort law
+
+is a matter of ethics, not a legal requirement
+
+is a risky business practice because it helps the competition
+
+is a strictly personal choice
+
+Common IP law-mandated periods of protection are ________.
+
+copyrights are protected for twenty years
+
+patents are protected for fifty years
+
+trademarks are protected for renewable ten-year periods
+
+trade secrets are protected for fifteen years
+
+Acting ethically includes acting with which of the following?
+
+integrity
+
+disclosure
+
+transparency
+
+All of these options are correct.
+
+Antitrust law:
+
+may help small entrepreneurs by ensuring big companies do not have monopolies
+
+may hurt small entrepreneur by requiring them to disclose trade secrets
+
+only applies to businesses with over 500 employees
+
+None of these options are correct.
+
+Patents ________.
+
+are similar to trade secrets under IP law
+
+allow a temporary monopoly for an invention
+
+are protected under IP law for a period of ninety-nine years
+
+None of these options are correct.
+
+Discussion Questions
+
+How can ethics-based concepts such as truthfulness and fairness be integrated into the fabric of the organization?
+
+How can we nurture an environment where each member of the organization develops and internalizes a moral compass?
+
+Evaluate how an entrepreneurial business startup might benefit from the enforcement of antitrust laws against a large competitor.
+
+Discuss ways in which intellectual property, such as trademarks, can add value to a small business. How would you protect your ability to monetize intellectual property?
+
+In this section of the chapter, there is an example of a customer data breach via computer hacking. Discuss the biggest risks of storing customer or company information online. What are some of the steps you would take to prevent a data breach?
+
+Case Questions
+
+In 2017, it became apparent that Wells Fargo had created over 2 million falsified customer accounts without the customers’ consent, approval, or knowledge. John Stumpf , Wells Fargo CEO, who resigned amid this scandal, denied any leadership involvement and wrongdoing. He blamed his employees and fired over 5,300 employees over this scandal. Research this case and answer the following questions.
+
+What organizational and company-culture factors convinced employees to create false accounts?
+
+Why did the employees not question leadership?
+
+In 2017, the US Environmental Protection Agency found that Volkswagen had installed a “defeat device”—software in the vehicle that detects that an emissions test is in progress, controls the engine, reduces emissions, and enables the vehicle to pass the test for US emissions standards. Martin Winterkorn , CEO of Volkswagen, denied any wrongdoing, was later forced to resign, and admitted they had cheated. Research this case and answer the following questions.
+
+What organizational and cultural factors convinced Volkswagen employees to cheat?
+
+Why did the workforce not question leadership?
+
+Suggested Resources
+
+SBREFA Small Business Resource Center. This is a great site for help with understanding legal requirements and regulatory compliance.
+
+https://www.dol.gov/agencies/oasam/business-operations-center/osdbu/compliance-assistance
+
+US Department of Labor, Office of the Assistant Secretary for Administration & Management.
+
+antitrust laws 
+prevent companies from abusing position or power in the market through exclusion or limitation of competitor access to the market 
+
+business ethics 
+conduct by which companies and their agents abide by the law and respect the rights of their stakeholders, particularly their customers, clients, employees, and the surrounding community and environment 
+
+conflict of interest 
+when an individual or organization has interests in multiple areas that come into conflict with each other 
+
+copyright 
+grants the creator of a work the exclusive right to reproduce the work, typically for a specified period of time 
+
+design patent 
+protects product design 
+
+disclosure 
+sharing the needed facts and details about a subject in a transparent and truthful way 
+
+ethics 
+standards of behavior to which we hold ourselves in our personal and professional lives 
+
+fairness 
+impartial, unbiased compliance with rules and standards of what is right, just, and equitable 
+
+integrity 
+adherence to a code of moral values implying trustworthiness and incorruptibility because there is unity between what we say and what we do 
+
+intellectual property 
+legally protected result of creative work to turn a unique idea into a product or service 
+
+trademark 
+registration that provides the owner the ability to use a name, symbol, jingle, or character in conjunction with a specific product or service, and prevents others from using those same symbols to sell their products 
+
+trade secret 
+proprietary information, processes, or other internal knowledge that contribute to an organization’s competitive edge in a market 
+
+truthfulness 
+underlying facts, reality, and evidence on a matter 
+
+utility patent 
+protects product ideas

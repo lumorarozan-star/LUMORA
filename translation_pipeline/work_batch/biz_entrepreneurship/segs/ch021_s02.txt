@@ -1,0 +1,105 @@
+The offering refers to the product or service you will be selling, the value proposition, and how you will reach and communicate with your target customers. The customer value proposition includes a detailed description of the products and services you will offer to customers, and what benefits (value) the customer will derive from using your product or service. The customer benefit could be the ability to do something more easily, more quickly, or at a lower cost than customers could before. The benefit could also solve a problem no one else has solved.
+
+Writing a Customer Value Proposition
+
+It is helpful to write out your customer value proposition. Then you have a draft to review and tweak as your ideas develop. Here is a general structure you can follow: Modified from Lindsay Kolowich. “How to Write a Great Value Proposition [Infographic].” HubSpot/Marketing. June 5, 2018. https://blog.hubspot.com/marketing/write-value-proposition 
+
+Start with a headline-style statement that describes how your offering benefits the customer.
+
+Provide a few sentences or a brief paragraph that explains the offering in more detail. Be sure to make clear what the offering is, who the customer is, and why you are offering it.
+
+Consider including a bulleted list or checklist highlighting 3–5 features of the product or benefits the customer will receive.
+
+If possible, add a graphic that engages interest or reinforces the idea.
+
+Customers are the people you will be serving, including potential customers from one or more market segments, or subsections of the market categorized by similar interests or needs. Products seldom appeal to everyone, so the entrepreneur needs to determine, through high-level segmentation and targeting analysis, which segments of the market would make the most sense for the business, and the market environment and dynamics. Some products might appeal to market segments based on age or income, whereas other products might appeal to customers based on their lifestyle. A sign of a potential market opportunity is when a certain market is experiencing rapid growth. This could be a city with a fast-growing population, or it could be a style or consumer trend that is really taking off. The chapter on Entrepreneurial Marketing and Sales goes into more detail about these topics.
+
+Infrastructure refers to all the resources the entrepreneur will need to launch and sustain the business venture. These include people, products, facilities, technology, suppliers, partners, and finances, all of which the entrepreneur must have to fulfill the customer value proposition.
+
+Financial viability relates to the long-term financial sustainability of an organization to fulfill its mission. This goes back to our definition of an entrepreneurial opportunity. Knowing that the venture solves a sizable and significant problem that the target market is willing to purchase is a key piece in determining financial viability. This category also addresses how the venture will create profits.
+
+For example, would a subscription-based business model fit the target market and venture’s success? Currently, we see a significant growth in startups offering subscription services. What are the benefits to this sales method? For the venture, this model increases upfront cash to support the growth of the venture, especially when customers pay a year in advance for products that will be delivered over the subsequent twelve months. Receiving the payment prior to completing the sales provides the venture with operating cash to support current and future growth. The benefit to the customer in this situation is fewer transactions. The customer knows that the payment covers the next twelve months’ worth of benefits (the received product or service) with no further purchases until the subscription runs out.
+
+Another choice involves deciding whether to have a physical location, a virtual location, or both. Financial viability means exploring the benefits and drawbacks of various methods in creating your business model.
+
+Researching Target Markets with Census Data
+
+Practice conducting research by going to www.census.gov and two other sources to identify a specific target market for a product that interests you. Include the target market’s:
+
+Disposable income. You might ask whether the target market has sufficient disposable income to purchase this product.
+
+Demographics
+
+Psychographics (the combination of buying personality behaviors and demographics)
+
+How you as the entrepreneur could reach this target market.
+
+When you have a business idea that you have been researching and find that there is a large enough market that has a need that your idea meets, that this target market has the willingness and ability to satisfy the need through purchasing the provided solution, that you have access to the necessary resources to build an infrastructure for your business, that you have the right mix of products and services with a sound value proposition, and that you can secure funding, you have a real opportunity. This chapter has introduced you to all of these concepts. Further chapters delve into them in more depth.
+
+Summary
+
+A competitive analysis helps determine the viability of your idea by considering how feasible it is within a specific competitive landscape. Tools such as a competitive analysis grid, a SWOT analysis, a PEST analysis, and the three circles approach can help you further examine issues and refine your plans.
+
+Review Questions
+
+How can using a PEST analysis contribute to discovering new patterns of trends for recognizing entrepreneurial opportunities?
+
+What is a SWOT analysis and how is it useful?
+
+What is a unique selling proposition?
+
+What is a business model?
+
+Discussion Questions
+
+What are some of the reasons for business failures? If you were starting a business, what are some actions you could take to increase your potential for success?
+
+Many entrepreneurs like Chris Johnson, who invented the ramen noodle cooker and Palms Barber had ordinary problems they were trying to solve. What are some examples of ordinary problems you could solve if you could invent a product?
+
+How do social enterprises like Bee Love help the community? What problem was Palms Barber trying to solve? What problems did the company end up solving?
+
+Case Questions
+
+Research the eyeglass company Warby Parker .
+
+What is Warby Parker’s business model?
+
+What is the value proposition offered by Warby Parker?
+
+Describe Warby Parker’s target market? What resources did you use to identify their target market?
+
+If Warby Parker did not exist and you decided that you wanted to open a direct to consumer eyeglass company, what would be the top five factors you would research to determine if your idea was truly an entrepreneurial opportunity?
+
+Travis and Katelyn loved backpacking and had hiked the Appalachian Trail twice. Although they had been backpacking for several years, each time they went out on the trail, they learned something new. Almost every backpacker they met was quick to offer a good tip on the best clothing or equipment for the trail. Travis and Katelyn decided to start a backpacker’s blog and sell advertising space to manufacturers and retailers of backpacking gear.
+
+If you were launching a company to help back packers trek through the wilderness, what products would you provide and what would be their unique selling propositions?
+
+What benefit would you build into your website that would attract backpackers to your website? Consider how you would distinguish your website from competitor websites.
+
+Using PEST around your knowledge of backpacking and interest in starting a business related to backpacking, identify one fact for each of the PEST categories that could be useful in identifying new information or patterns to support this business.
+
+How would you change your business model based on your answers to the previous question?
+
+business model 
+plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process 
+
+competitive advantage 
+describes your venture’s unique benefits that poise it for growth 
+
+customers 
+people the business will be serving, including potential customers from one or more market segments 
+
+financial viability 
+long-term financial sustainability of an organization to fulfill its mission 
+
+infrastructure 
+all resources the entrepreneur will need in order to launch and sustain a business venture 
+
+offering 
+actual product or service, its value proposition, and how you will reach and communicate with your target customers 
+
+SWOT analysis 
+strategic analytical tool used to help a potential venture or existing company identify its strengths, weaknesses, opportunities, and threats related to business competition 
+
+unique selling proposition 
+marketer’s rationale as to why a product or service is different/better than the competitor’s products

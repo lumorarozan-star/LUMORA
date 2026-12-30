@@ -1,0 +1,105 @@
+Once variable and fixed costs are determined, this information can be used to produce a break-even analysis. Calculating the break-even point is simply a matter of dividing the total fixed costs by the contribution margin. To illustrate, let’s assume that Hometown Pizzeria still sells pizzas with a contribution margin of $8 each. Let’s also assume that the only fixed cost is the rent of $2,000 per month. If we wanted to know how many pizzas the owner needs to sell each month to pay the rent, we divide $2,000 by $8. This results in a break-even point of 250 pizzas. Now we know that if the pizzeria sells 250 pizzas a month, its rent is completely paid. Any additional pizzas sold add to the company’s profit. If the business sells fewer than 250 pizzas, it will not generate enough income to cover the rent and will incur a loss. Whenever a business incurs a loss, the owners will need to contribute more of their own personal savings or potentially go into debt ( ).
+
+Understanding the break-even point for a business provides a great deal of insight. At the most basic level, it demonstrates how many units of a product must be sold to cover the expenses of the business and not incur a loss. It may also help business owners understand when costs are too high and decide how many units need to be sold to break even. Realizing this up front can help entrepreneurs avoid starting a business that will result only in losses.
+
+Calculating Break-Even Analysis
+
+Consider the break-even analysis tool. Using the same contribution margin provided ($8/pizza), calculate the break-even point if we chose a more expensive city. How many pizzas would we need to sell each month to break even if our fixed costs were $5,000 a month? What if they were $10,000 a month?
+
+Summary
+
+Entrepreneurs can use financial information for multiple purposes. These projections can help plan a new business. By forecasting the income and expenses of the first year, an entrepreneur can have a reasonable idea of the level of financing that may be required. Second, these projections can also show potential investors what the business will look like in the future and how long it might take them to get a return on their investment. Break-even points help illustrate a minimum amount of sales to cover expenses.
+
+Review Questions
+
+What are the basic financial statements? What information do they provide?
+
+What are projections used for?
+
+What is a break-even point?
+
+Discussion Questions
+
+How do companies use financial statements in communicating with potential investors?
+
+How can an entrepreneur use preliminary financial information in planning a new business?
+
+Case Questions
+
+While thinking about or visiting the coffee shop in your area, look around (or visualize) and identify items or activities that are the expenses of the coffee shop. Remember, expenses for the coffee shop are related to resources consumed while generating revenue from selling coffee and related items. Do not forget about any expenses that might not be so obvious—as a general rule, every activity in a business has an associated cost.
+
+Suggested Resources
+
+U.S. Small Business Administration: https://www.sba.gov/blogs/3-essential-financial-statements-your-small-business
+
+U.S. Securities and Exchange Commission: https://www.sec.gov/reportspubs/investor-publications/investorpubsbegfinstmtguidehtm.html
+
+Forbes , 5 Financial Reports You Should Be Running: https://www.forbes.com/sites/sageworks/2018/03/26/here-are-5-financial-reports-you-should-be-running/#183ae98d6548
+
+Medium , 3 Phases of Financial Indicators for Startups: https://medium.com/@DanielleMorrill/3-phases-of-financial-indicators-in-startups-b18ddb97f5f0
+
+accounts payable 
+account that includes vendors that the company owes money to 
+
+accounts receivable 
+account that includes customers that owe the business money 
+
+balance sheet 
+financial statement that summarizes a company’s financial condition according to the accounting equation 
+
+breakeven point 
+level of operations that results in exactly enough revenue to cover costs 
+
+burn rate 
+rate at which cash outflow exceeds cash inflow 
+
+contribution margin 
+gross profit from a single item sold 
+
+cost of goods sold 
+cost required to produce the product or service 
+
+expenses 
+costs incurred in the normal course of business operations 
+
+financial statement 
+output of an accounting system that is used to make financial decisions 
+
+financing activities 
+section of the statement of cash flows that shows where new infusions of cash are coming from 
+
+fixed costs 
+costs that do not change, regardless of the amount of sales 
+
+gross profit 
+selling price of a product or service minus its direct costs 
+
+income (profit-and-loss) statement 
+financial statement that describes how much a company earned while the business was operating and what costs were incurred to generate those revenues 
+
+investing activities 
+section of the statement of cash flows that shows major purchases of equipment or facilities 
+
+net income 
+revenue minus expenses 
+
+operating activities 
+section of the statement of cash flows that shows day-to-day activities of the business, such as purchasing supplies, paying rent, and receiving cash from customers 
+
+profit margin 
+amount by which revenue exceeds costs, typically described as a percent 
+
+projection 
+forecast of the future operations of a business 
+
+revenue 
+amount a business earns through product sales or providing a service 
+
+run rate 
+cost of running a business over a specified period of time 
+
+statement of cash flows 
+financial statement that explains the sources and uses of the company’s cash 
+
+variable costs 
+costs that fluctuate with the level of revenue

@@ -1,0 +1,39 @@
+Could a viable business be created around this problem?
+
+In recent years, the entrepreneurial educator and author Steve Blank began applying lean startup principles to various US governmental agencies. Through a Hacking for Diplomacy course, students at Stanford University began tackling problems for the Department of State. A former US ambassador to the United Nations, a State Department representative to Silicon Valley and senior advisor for technology and innovation, a retired US Army colonel, and other entrepreneurial educators joined Blank in applying lean startup methods to State Department issues. Then-Secretary of State John Kerry even visited the Stanford students and said he was looking forward to the solutions students develop during the ten weeks. One project that emerged was from a group calling themselves Team Space Evaders. The team was tasked with working on the problem of satellite collision. Members charted satellite positioning data and explored how information about potential collision was shared by commercial operators and governmental entities ranging from the Federal Aviation Administration to the Department of Defense.
+
+Apply the lean startup methodology to identify potential customer segments and problems and solutions that students such as yourself could identify for the State Department on the issue of satellite collision.
+
+What would a unique value proposition for a State Department solution to this issue be? How could a high-level concept pitch work when selling the concept within the State Department?
+
+Incorporated in 2003, Tesla declared in its mission statement that its goal is “to accelerate the world’s transition to sustainable transport,” In 2016, it was changed from “sustainable transport” to “sustainable energy.” https://www.tesla.com/about and it has proven itself a leader in green technology in the automotive sector. In its initial business plan, by co-founder Martin Eberhard , the electric sports car company promised to provide the value of a high-end sports car at a lower cost to the customer and a lower environmental cost to the planet. Electric vehicles were seen as inferior to standard vehicles prior to Tesla’s innovations in creating powerful cars that piqued consumer desire. The generic automotive manufacturing business model relies on collaborative manufacturing with industry partners and a distribution model dependent on third parties. Standard cars are aimed at people and businesses with individual transportation needs. This model is commercially viable because of custom-equipped add-on features to the per-vehicle prices.
+
+Tesla’s business model is different. Identify at least three ways in which the Tesla model differs from the traditional automotive business model.
+
+Suggested Resources
+
+Business model canvas and resources: Strategyzer.com
+
+Lean canvas and associated resources: Leanstack.com
+
+Social business model canvas and related resources: Socialbusinessmodelcanvas.com
+
+Christopher Steiner and Brett Nelson. “The 20 Most Important Questions in Business.” Forbes . June 17, 2010: https://www.forbes.com/2010/06/17/most-important-questions-in-business-entrepreneurs-management-small-business.html#7975585a3e93
+
+business model 
+plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process 
+
+business model canvas 
+developed by Osterwalder and Pigneur, used to develop a business model for a venture, including nine blocks that are mapped out to address customer segments, customer relationships, channels, revenue streams, value propositions, key partners, key activities, key resources, and cost structure 
+
+customer empathy map 
+portrayal of a target customer, the most promising candidate from a business’ customer segments, which explores the understanding of that person’s condition from their perspective to understand their problems and needs 
+
+lean model canvas 
+developed by Ash Maurya as a derivation of the original business model canvas; this canvas differs by addressing unfair advantages, problems, solutions, and key metrics rather than customer relationships, key partners, key activities, and key resources 
+
+social business model canvas 
+modification of the business model canvas, designed for social entrepreneurship venues; new areas address impact measures around social impacts and its measurement, surplus, beneficiary segments and social and customer value propositions 
+
+value proposition canvas 
+one of the nine blocks on the business model canvas, this additional tool developed by Osterwalder and Pigneur is designed to illustrate a deeper dive into customer understanding and value creation of a business

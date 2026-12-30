@@ -1,0 +1,30 @@
+Since Katrina and with other significant events, such as the pandemic, U.S. gas prices have fluctuated dramatically, with the cost of a gallon of regular gasoline peaking mid-year 2022 at nearly $5.00 and dropping as low as less than $2.00. Research reveals that around half of what is saved from lower gas prices ends up being spent by consumers, which helps the overall economy.
+
+“18-Month Average Retail Price Chart (2015–2017),” https://www.gasbuddy.com, accessed May 23, 2017; JPMorgan Chase Institute, “How Falling Gas Prices Fuel the Consumer,” https://www.jpmorganchase, accessed May 23, 2017; U.S. Department of Agriculture, "Grain Transportation Report," https://www.ams.usda.gov, March 5, 2026; "Monthly U.S. Gasoline Prices (1976-2026)," https://www.macrotrends.net, accessed March 5, 2026.
+
+What is the relationship between prices and demand for a product?
+
+How is market equilibrium achieved? Describe the circumstances under which the price for gasoline would have returned to equilibrium in the United States after Hurricane Katrina.
+
+Draw a graph that shows an equilibrium point for supply and demand.
+
+Summary of Learning Outcomes
+
+What are the basic microeconomic concepts of demand and supply, and how do they establish prices?
+
+Demand is the quantity of a good or service that people will buy at a given price. Supply is the quantity of a good or service that firms will make available at a given price. When the price increases, the quantity demanded falls, but the quantity supplied rises. A price decrease leads to increased demand but a lower supply. At the point where the quantity demanded equals the quantity supplied, demand and supply are in balance. This equilibrium point is achieved by market adjustments of quantity and price.
+
+demand 
+The quantity of a good or service that people are willing to buy at various prices.
+
+demand curve 
+A graph showing the quantity of a good or service that people are willing to buy at various prices.
+
+equilibrium 
+The point at which quantity demanded equals quantity supplied.
+
+supply 
+The quantity of a good or service that businesses will make available at various prices.
+
+supply curve 
+A graph showing the quantity of a good or service that businesses will make available at various prices.

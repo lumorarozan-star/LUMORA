@@ -1,0 +1,89 @@
+Portions of the material in this section are based on original work by Geoffrey Graybeal and produced with support from the Rebus Community. The original is freely available under the terms of the CC BY 4.0 license at https://press.rebus.community/media-innovation-and-entrepreneurship/.
+
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Define a business model and its purpose
+
+Describe a business model canvas
+
+Describe a lean model canvas
+
+Describe a social business model canvas
+
+According to Alexander Osterwalder and Yves Pigneur , the authors of Business Model Generation , a business model “describes the rationale of how an organization creates, delivers and captures value.” Nevertheless, there is no single definition of this term, and usage varies widely. Alexander Osterwalder and Yves Pigneur. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken, NJ: Wiley, 2010. 
+
+In standard business usage, a business model is a plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process. The business model refers more to the design of the business, whereas a business plan is a planning document used for operations.
+
+Each business model is unique to the company it describes. A typical business model addresses the desirability, feasibility, and viability of a company, product, or service. At a bare minimum, a business model needs to address revenue streams (e.g., a revenue model), a value proposition, and customer segments. In non-jargon English, this means you want to address what your idea is, who will use it, why they will use it, and how you will make money off it.
+
+A canvas is a display that would-be entrepreneurs commonly use to map out and plan different components of their business models. There are several different types of canvases, with the business model canvas and the lean canvas being the most commonly used. There are hard-copy canvases modeled after an art canvas as well as digital versions. The original physical canvases are meant to serve as visual tools, used with sticky notes and sketches.
+
+As developed by Osterwalder and Pigneur, the business model canvas has nine components, as shown in .
+
+Visit this site to see examples of completed Business Model Canvases for a variety of industries for a deeper understanding of how the different categories are filled in.
+
+Osterwalder and Pigneur wrote Value Proposition Design as a sequel to Business Model Generation . Their value proposition canvas is a plug-in that complements the business model canvas, going in depth on activities such as encouraging entrepreneurs to address and tackle customer pains, gains, and jobs-to-be-done trigger questions, and designing pain relievers and gains. The complementary and accompanying activities and resources can be useful for a deeper dive into and understanding of customer value creation in the form of value proposition, although there are other approaches to conceptualizing your value proposition. For Christensen, the originator of the disruptive innovation and jobs-to-be-done theories, a value proposition is a product that helps customers do a job they’ve been trying to do more effectively, conveniently, and affordably.
+
+Finding the intersection of your customers’ problems and your solutions is how you create a unique value proposition, according to the entrepreneur Ash Maurya , the author of Scaling Lean and Running Lean . In Running Lean , Maurya offers the following formula for creating an initial value proposition in the canvas, as shown in .
+
+Maurya deviated from the standard business model canvas to create the lean canvas. It overlaps the business model canvas in five of the nine components: customer segments, value proposition, revenue streams, channels, and cost structure ( ]. Rather than addressing key partners, key activities, and key resources, the lean canvas helps you tackle problems, solutions, and key metrics instead.
+
+Visit this site to see examples of completed Lean Model Canvases from some major companies for a deeper understanding of how the canvas can be applied.
+
+While the business model canvas and the lean canvas are similar in format, there are differences in how they are used. It is generally accepted that the lean canvas model is a better fit for startups, whereas the business model canvas works well for already established businesses. The lean canvas is simpler; the business model canvas provides a more complete picture of a mature business.
+
+Watch this Railsware video that demonstrates how the lean canvas model might be applied to startups to learn more. In the case example in the video, the lean canvas model is applied to the successful P2P ride-sharing app Uber, as if it were a startup.
+
+Both the business model canvas and the lean canvas are designed for constant iterations, allowing for multiple versions and changes throughout the entrepreneurial process. Part of that process involves customer discovery; thus, the canvases invoke customer-focused design. The target customer is integrated into the canvas from the start through the use of a customer empathy map and a number of design-thinking ideation activities. Charlene Perrin. “Create A Customer Empathy Map in 6 Easy Steps!” Conceptboard . March 28, 2019. https://conceptboard.com/blog/create-a-customer-empathy-map-in-6-easy-steps/ The customer empathy map is a portrayal of a target customer —the most promising candidate from a business’s customer segments—that explores the understanding of that person’s problems and needs ( ). Osterwalder and Pigneur used a customer empathy map as part of the design ideation phase of developing a business model canvas. There are differing versions of customer empathy maps, but most seek to answer common questions pertaining to the customer, such as:
+
+With whom are we empathizing?
+
+What do they need to do?
+
+What do they see?
+
+What do they say?
+
+What do they do?
+
+What do they hear?
+
+What do they think?
+
+Phillips, Proctor & Gamble, Microsoft, and Yeti are examples of well-known companies that make use of customer empathy mapping because, according to the journal Entrepreneur , every transaction can be turned into a meaningful and valuable customer interaction. Vineet Arya. “How to Infuse Empathy in Your Marketing?” Entrepreneur . June 28, 2019. https://www.entrepreneur.com/article/335987 Once a company analyzes the results of customer mapping exercises, it may very well lead to new products that serve customer needs and/or wants.
+
+For example, Philips used empathy mapping to detect a high level of fear in young patients immediately before an MRI medical procedure, so it invented a miniature version of the CAT scan equipment used in the procedure called the “kitten scanner” along with toy animal characters that were used to dispel the fear of MRIs among children. Proctor & Gamble created a new advertisement that was released for the 2012 Olympics visualizing the trials and tribulations of mothers raising young athletes, demonstrating Proctor and Gamble’s awareness that some of its customers wanted or needed empathy for the sacrifices they had made to help their children succeed. Likewise, Microsoft has attempted to demonstrate empathy with customers’ privacy concerns by developing an interactive website that explains not only how data is stolen but also how we can better protect our own data. Vineet Arya. “How to Infuse Empathy in Your Marketing?” Entrepreneur . June 28, 2019. https://www.entrepreneur.com/article/335987 
+
+On their company website, the now-famous Yeti cooler company publicly extols the value of empathy mapping, explaining that it leads to better products. Yeti doesn’t just create one on its own, it actually asks its clients to work with the company to create an empathy map. Mike Godlewski. “The Secret to Knowing What a Client Is Thinking? Empathy Maps.” Yeti. February 8, 2016. https://yeti.co/blog/the-secret-to-knowing-what-your-client-is-thinking-empathy-maps/ Thus, empathy mapping for Yeti is part of its product development process.
+
+Customer empathy maps also strive to address customer pains (in this case, fears, frustrations, and anxieties) and gains (wants, needs, hopes, and dreams). Germán Coppola. “What Is an Empathy Map, and Why Is It Valuable for Your Business?” Medium . November 28, 2017. https://medium.com/swlh/what-is-an-empathy-map-and-why-is-it-valuable-for-your-business-14236be4fdf4 
+
+Strategyzer offers six videos outlining the business model canvas that total about 12 minutes; specifically they cover the prototyping journey from ideation to visualization of conceptualization.
+
+Business Model Canvas This material is based on original work by Geoffrey Graybeal and produced with support from the Rebus Community. The original is freely available under the terms of the CC BY 4.0 license at https://press.rebus.community/media-innovation-and-entrepreneurship/. 
+
+As Osterwalder and Pigneur describe it, according to Media Innovation and Entrepreneurship , their business model canvas blocks include revenue streams, customer segments, value propositions, cost structures, channels, key activities, key partners, key resources, and customer relationships.
+
+Early on, your greatest focus should be on the right side of the canvas because:
+
+These are, in many ways, the most critical aspects of starting a new venture (customer segments, value propositions, channels, and revenue streams).
+
+The most fluid (revenue streams, channels, and value propositions will likely differ for the differing customer segments and, as you iterate and adapt throughout the customer discovery process, could likely change).
+
+These follow a logical temporal order (there’s no need to focus on the costs of building a company if you won’t have customers).
+
+In a follow-up to business model generation, the Strategyzer team created a second canvas, the value proposition canvas: https://www.strategyzer.com/canvas/value-proposition-canvas. The value proposition canvas is a new tool that pulls out the customer segment and value proposition blocks of the business model canvas, and encourages more in-depth exploration of those blocks to achieve a good fit between the two. The value proposition canvas tool looks at customer pains, gains and jobs to be done on the customer side and painkillers, gain creators, and products and services on the value proposition side. Michelle Ferrier and Elizabeth Mays. Media Innovation and Entrepreneurship . The Rebus Foundation, 2017. https://press.rebus.community/media-innovation-and-entrepreneurship/. 
+
+Read this blog that provides a walk-through of how to fill in a value proposition canvas to learn more.
+
+When you peel away the language used to describe business models, the early startup planning stages come down to a series of questions. When it comes to formulating a business model for a startup concept, another popular framework used in entrepreneurial circles is that of desirability-feasibility-viability ). This framework forces the entrepreneur to address broad questions about the startup concept:
+
+Desirability: How desirable is the product? Who will use it and why?
+
+Feasibility: How feasible is this idea? What are the costs of making it? How practical is the concept?
+
+Viability: Will this idea remain viable? How will it make money? How will it be sustained over time?
+
+These questions then begin to connect to form a narrative about where the startup concept came from, whom it serves, why it’s needed, how it will make money, and how it will be sustained in the future.

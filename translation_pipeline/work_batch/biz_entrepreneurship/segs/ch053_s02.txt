@@ -1,0 +1,109 @@
+The value propositions, customer relationships, customer segments, and channels address the assumptions that will create customer value (desirability). The cost structure and revenue stream blocks are aimed at viability, or overcoming flawed business models. The key partners, key activities, and key resources are about execution and address feasibility. The risk of poor execution can undermine your assumptions that you chose the right infrastructure to execute your business model (feasibility). The risk of solving an irrelevant customer job (sometimes derisively labeled “a solution in search of a problem”) undercuts desirability in your business. The risk of a flawed business model would hamper the financial assumption that your business will earn more money than you spend (viability). Adaptability is about the assumption that you chose the right business model within the context of external factors such as technology change, competition, and regulation.
+
+The business model canvas is not an exhaustive planning tool by any means. Jennifer van der Meer. "Do You Suffer from Value Proposition Confusion?" Linkedin . October 19, 2016. https://www.linkedin.com/pulse/do-you-suffer-from-value-proposition-confusion-jennifer-van-der-meer/ , “The Value Proposition Canvas.” Strategyzer . n.d. https://strategyzer.com/canvas/value-proposition-canvas The risk of such external threats is not specifically addressed on the canvas blocks. The external threats not specifically covered by the canvas blocks can be designed for adaptability, that is, the business model canvas is a necessary but insufficient component of determining the viability of the business idea/concept. There are many elements not included in the canvas that entrepreneurs must address. Industry analysis, including a competitive analysis, for example, falls “off canvas” but is important nonetheless.
+
+The Lean Model Canvas
+
+The lean model canvas is Ash Maurya ’s adaptation of the original business model canvas. As we noted earlier, gone are the customer relationships, key activities, key partners, and key resources blocks. Instead, a problem block is added, because as Maurya explains, “Most startups fail, not because they fail to build what they set out to build, but because they waste time, money and effort building the wrong product. I attribute a significant contributor to this failure to a lack of proper ‘problem understanding’ from the start.” Maurya next added a solution block to the lean model canvas, which corresponds well with features on a minimum viable product (MVP), which you will recall was covered in depth in Launch for Growth to Success . The lean model canvas also adds an “Unfair Advantage” block, similar to the block for competitive advantages or barriers to entry found in a business plan. Ash Maurya. “Why Lean Canvas vs Business Model Canvas?” Medium . February 27, 2012. https://blog.leanstack.com/why-lean-canvas-vs-business-model-canvas-af62c0f250f0 
+
+Social Business Model Canvas
+
+As you’ve noticed by now, the core canvas components are common throughout the various versions. Many of the blocks of the social business model canvas are similar to those used in the business model canvas and the lean model canvas. "Social Business Model Canvas.” Business Model Toolbox . 2013. https://bmtoolbox.net/tools/social-business-model-canvas/ A few differences, as developed by Tandemic , focus on areas unique to social entrepreneurship ventures. For example, the new areas added include measures of what kind of social impact you are creating or developing, measures of surplus to address what happens with profits and where you intend to reinvest them, and measures of beneficiary segments, and social and customer value propositions. “The Business Model Canvas Reinvented for Social Business.” Tandemic . n.d. http://www.socialbusinessmodelcanvas.com These could be measures such as the number of trees planted, number of refugees housed and fed, jobs created, or investments made—depending on the venture. Social impact looks at an organization’s social mission beyond the bottom line. Measurement can differ among social entrepreneurs, but in terms of the canvas, impact measures are an effort to establish quantifiable metrics.
+
+Social impact can be hard to measure, but nonetheless, many social entrepreneurs aim for long-lasting impact. Ayse Guclu, J. Gregory Dees, and Beth Battle Anderson. “The Process of Social Entrepreneurship: Creating Opportunities Worthy of Serious Pursuit.” Duke/Fuqua case . 2002. https://centers.fuqua.duke.edu/case/knowledge_items/the-process-of-social-entrepreneurship-creating-opportunities-worthy-of-serious-pursuit/ A 2014 report by the think tank, consultancy, and member network SustainAbility lists cooperative ownership, inclusive sourcing, and the “buy one, give one” model as three forms of social impact. Lindsay Clinton and Ryan Whisnant. “Model Behavior: 20 Business Model Innovations for Sustainability.” SustainAbility . February 2014. https://sustainability.com/wp-content/uploads/2016/07/model_behavior_20_business_model_innovations_for_sustainability.pdf In addition to the Tandemic social business model canvas, there are other versions of similar canvases used for social entrepreneurship. For instance, Osterwalder adapted the business model canvas for mission-driven organizations into a mission model canvas. Alexander Osterwalder. “The Mission Model Canvas: An Adapted Business Model Canvas for Mission-Driven Organizations.” Strategyzer . February 25, 2016. https://blog.strategyzer.com/posts/2016/2/24/the-mission-model-canvas-an-adapted-business-model-canvas-for-mission-driven-organizations There’s also a social lean canvas that adds purpose (explaining your reason for creating the venture in terms of social or environmental problems) and impact sections (describing the intended social or environmental impact). Social Lean Canvas. n.d. https://socialleancanvas.com/ 
+
+This completed social business model canvas for the popular peer-to-peer lending platform Kiva illustrates how the business model canvas can and perhaps should be adapted for social entrepreneurship ventures.
+
+TOMS Shoes
+
+Toms Shoes is perhaps one of the best-known companies for adopting a social entrepreneurship purpose into its business model. Part of its early success hinged on the fact that for every pair of shoes a customer bought, the company donated a pair of shoes to someone in need. The company won a prize in 2006 for its innovative solution to poverty. This “ 1-for-1 business model ,” sometimes commonly called the “Toms model” after the shoe company that popularized it, gained traction among other companies that followed suit in similar fashion, seeing both the social and the financial successes in the Toms model. Warby Parker is another example of a company that does essentially the same: A customer purchases a pair of eyeglasses, and the company donates a pair (although Warby Parker pays a third party to procure the glasses, as eyeglasses require an individual prescription, whereas shoes do not).
+
+Can you think of an innovative social entrepreneurship business model?
+
+The Birthday Party Project
+
+Paige Chenault wanted homeless children in Dallas to feel special on their birthdays. Many have never experienced a birthday party. So this professional event planner sprang into action in January 2012. She launched the Birthday Party Project (https://www.thebirthdaypartyproject.org/), a nonprofit group whose mission is to celebrate the lives of homeless children (ages one to twenty-two). The group organizes monthly birthday parties with partner shelters. Since its inception, the concept has spread beyond Texas to cities across the United States, including Atlanta, Chicago, Los Angeles, New York, and San Francisco. In six years, the Birthday Party Project has celebrated 4,800 birthdays with 30,000 kids in attendance, eaten 40,000 cupcakes, cracked 30,000 glow sticks, and performed 1,100 renditions of “Happy Birthday.”
+
+Identify a need in your community that could become a social entrepreneurship business, as Paige discovered with an initial passion project.
+
+Summary
+
+A business model, which is unique to a company, describes the rationale of how an organization creates, delivers, and captures values. A business model canvas is a popular tool used by entrepreneurs and intrapraneurs to map out and plan different components of a business model. The business model canvas addresses customer segments, customer relationships, channels (of distribution), revenue streams, value propositions, key partners, key activities, key resources, and cost structure. The lean model canvas and social business model canvas are derivations of the original business model canvas. They are designed more for tech/software/app endeavors and social entrepreneurial ventures, respectively.
+
+Review Questions
+
+A tool to identify your idealized target customer and develop a better understanding of their environment, behavior, concerns, and aspirations.
+
+jobs to be done
+
+business plan
+
+business model canvas
+
+empathy map
+
+A ________ is a formal document that typically describes the business and industry, market strategies, sales potential, and competitive analysis, as well as the company’s long-term goals and objectives.
+
+business plan
+
+business model
+
+customer empathy map
+
+revenue model
+
+Select the item that does not belong to the business model canvas.
+
+market size
+
+revenue streams
+
+value proposition
+
+customer segments
+
+The finished story benefit formula of [end customer wants] + [specific period of time] + [address objections] is designed for what component of the lean model canvas?
+
+unfair advantage
+
+unique value proposition
+
+early adopters
+
+high concept pitch
+
+How does the social business model canvas differ from the business model canvas and lean model canvas?
+
+is only used by nonprofit company
+
+doesn’t have customer block and investment block
+
+has profit block to talk about ways the company can makes more money
+
+has impact measure, surplus, beneficiary segments, and social and customer value propositions
+
+Discussion Questions
+
+What are the advantages of using a canvas to plan your business?
+
+What types of businesses fit best with each respective canvas type?
+
+Why would impact measures be important in social entrepreneurship ventures?
+
+How do the arts relate to the business model creation process?
+
+What are the advantages of using a lean model canvas compared to the traditional business model canvas?
+
+Case Questions
+
+As youth programs face severe budget cuts, many youth sports organizations respond by raising their fees, which shifts the costs to families. Good Sports was founded in 2003, to tackle this problem by providing new equipment, footwear, and apparel to those most in need. The organization’s addressable markets include children ages five to eighteen living in low-income households, as defined by poverty data, and participating in youth sports in top fifty metropolitan service areas. This Boston-based organization has plans to expand from its three existing markets in Dallas, Chicago, and Boston to seven total markets by 2023 with a goal to serve 600,000 kids by that target date.
+
+What would a customer empathy map look like for Good Sports’ target user? What about its target customer segment? Would it or should it differ in differing markets? Is the Boston area user any different from say, an Atlanta, user?
+
+Given its social mission, what are some impact measures Good Sports could use to gauge success and impact?
+
+DoSomething.Org is a “global movement for good” among 6 million young people, transforming their communities across the United States and in 131 countries worldwide. This nonprofit organization constantly holds cause-based campaigns, ranging from receiving over 1 million pairs of donated jeans from teens to clothe homeless youth to cleaning up 3.7 million cigarette butts through its Get the Filter Out initiative. A past campaign, “Don’t Be a Sucker,” addressed the problem of Americans losing $5.8 billion annually and producing 8.7 billion pounds of carbon pollution by leaving unused devices plugged in. The campaign sought to slay those “energy vampires” not in use by having users unplug equipment and post a sticky note next to the outlet to remind others not to let them suck the energy dry. Further research the problem, solution and this campaign and answer the following:
+
+Identify what social impact(s) the campaign addressed.
+
+What impact measures could the campaign assess?

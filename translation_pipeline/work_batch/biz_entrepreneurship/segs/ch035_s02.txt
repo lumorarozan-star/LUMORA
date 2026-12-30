@@ -1,0 +1,155 @@
+For instance, let’s say your company is trying to create a reusable water bottle to compete in a crowded marketplace. If you were to use conjoint analysis, you would create a survey that lists the water bottle attributes and prices to show consumers different choices. For example, customers could be given a set of very similar water bottles, each with a set of features the company would like to test. Features can include a locking lid so the water doesn’t leak, different bottle shapes for easier hold and water retrieval, and different colors and sizes. Each of the choices could have its own price point and the customer can choose, rank, or rate each of the choices based on those attributes and prices. Each of the choices could be described on a survey with words or pictures, and it would ask customers to choose their favorite or rank all of the choices. After collecting information and data from many consumers, researchers would use statistical analysis by applying linear regression (a predictive tool that measures the causality of one marketing variable on another) or other techniques to determine which attributes of a water bottle are more important to the customer and what price they would be willing to pay. Based on this knowledge, the company would create a product that could possibly beat the competition.
+
+Choose a Sample
+
+Next, researchers need to determine the sampling method. In terms of research, your sample refers to who you will survey and how many people you will include. In most cases, you will want a sample that reflects your target market, especially if you are trying to figure out your ideal customer’s interests and how to get them to buy your product. Untargeted samples can be useful when trying to figure out who your target market might be, but they aren’t an efficient way to get to know your ideal customer.
+
+Generally speaking, larger samples provide more accurate data, although researchers should not feel like they need to survey everyone in a market. For example, if you have a list of 5,000 contacts, you might choose to contact 500 people who would be representative of the total group of contacts. Surveying all of your population could be time consuming and expensive, so choosing a subset of the right people can yield good results. The sample must be large enough to be statistically significant, meaning that the relationship between variables is not a result of chance. The sample can then show the researcher an accurate depiction of a specific phenomenon.
+
+For example, you can test whether men and women actually have different or similar tastes in water bottle attributes. In this case, the significance rests on the gender of the potential customer. If your sample is large enough (say 500 out of 5,000), and you find that men look for different attributes than women do, it is unlikely that the differences found were by chance. The cause of the differences would be the gender.
+
+Therefore, keep in mind that errors of reliability and validity can arise if your sample is not thoughtfully selected. Statistical significance is then important in measuring reliability because it means that there is an actual difference in what is being measured. If there is a difference between men’s and women’s responses in our water bottle example, checking the significance will determine whether the differences really matter or if they are due to chance. Significance is measured by looking at the probability value , or P value , of the result. If it is 5 percent or less, it is usually considered a significant difference that is not due to chance, and the researcher can determine that the answers are indeed different between the two genders. Validity , on the other hand, means that the item that is being measured is relevant to the research. This means that the questions that are being asked will actually answer your research objective.
+
+While random samples can be useful for some types of research projects, many researchers intentionally choose their sample participants based on economic and ethnographic factors to make sure they accurately reflect the nature of the demographic they seek to understand.
+
+Collect Data
+
+Once you’ve identified your research goals, chosen your design, and determined your sample, you are ready to start collecting data. The data may be collected through observation and taking notes. For example, if you are trying to figure out if your store layout is yielding the most productive sales, you can observe traffic flow and note what people look at and what they actually purchase. Then, you may change the merchandise layout, or the aisle size or space, to see whether people peruse other merchandise that they hadn’t seen before. Based on your observations and sales data, you can determine the best flow for your floor.
+
+Interviews can also help secure open-ended answers. You might interview potential customers on what they think is the best way to communicate with them and what they like about certain competitors’ products. This can help you obtain additional options that you may not have thought to add on a survey, which is another way to get aggregate data.
+
+Surveys can be done by hand or through online tools such as Survey Monkey or Qualtrics. Surveys are very helpful because you can ask question to current or potential customers about your product, competitors’ products, customer service, and any other information you may seek to create or improve your business. They are an easy way to collect large amounts of data from many customers, and they allow you to calculate responses. Online tools are particularly useful in providing repositories of data that can be later exported to other analytical tools such as Excel or SPSS.
+
+Regardless of what research technique you use, be on the lookout for data collection errors. Recording the wrong answers, failing to convey the right instructions to participants, or having to translate on the fly can all create biases that skew the answers and give you inaccurate results.
+
+Analyze Data
+
+Once you collect your data, the next step is to make sense of it. How you analyze the data depends largely on what you want to get out of it. Typically, you will be looking for patterns and trends among the answers. Data analysis is a field unto itself, and when complex analysis is required, seeking the assistance of experts is often worth the extra cost. You can find experts within research marketing firms that specialize in collecting and analyzing data for businesses, such as Merkadoteknia Research and Consulting . These can be found online or through local business organizations, such as chambers of commerce.
+
+Results and Next Steps
+
+At this stage, the entrepreneur seeks to reconcile the results of their examination with the goals of their research. For example, if you were doing exploratory research about a potential product you wanted to bring to market, now would be the time to ask questions such as whether the research suggests market potential. Similarly, if the goal was to figure out what customers like about competing products, now would be the time to list those results and determine whether they are worth incorporating into your product. Regardless, it is important to be open to what the data say, even if they indicates results that are contrary to what you were hoping for. Research should be an opportunity for growth and a roadmap for the refinement of your idea.
+
+Secondary Market Research
+
+Secondary research is research that uses existing data that has been collected by another entity. Oftentimes, these data are collected by governmental agencies to answer a wide range of questions or issues that are common to many organizations and people. Secondary research often answers more general questions that an entrepreneur may have, such as population information, average purchases, or trends. If there is a specific question that cannot be answered, such as how many people would be interested in a new product with certain attributes, then primary research will have to answer that. While some of this kind of research must be purchased, much of it is free to the public and a good option for entrepreneurs with limited financial resources. Some commonly used sources for free data include the US Census Bureau , Fact Finder , Pew Research Center , Current Population Survey , the Small Business Administration (SBA) , and the Texas State Data Center .
+
+Other useful resources are trade organizations that provide information about specific industries, as well as newspapers, magazines, journals, chambers of commerce, and other organizations that collect local, state, national, and international data. Resources such as these can provide information about everything from population size to community demographics and spending habits. lists several free databases that are rich sources of information.
+
+Databases for Secondary Research
+
+Database
+
+Information
+
+URL Address
+
+Census Bureau
+
+Economic, demographic, geographic, and social data
+
+https://www.census.gov/
+
+Fact Finder
+
+Economic, population, and geographic data
+
+https://factfinder.census.gov/
+
+American Community Survey
+
+Updated census data
+
+https://www.census.gov/programs-surveys/acs/
+
+Pew Research Center
+
+Fact tank that surveys trends, issues, attitudes, and demographics
+
+http://www.pewresearch.org
+
+Pew Hispanic Center
+
+Surveys on Hispanic trends, demographics, and issues
+
+http://www.pewhispanic.org/
+
+Current Population Survey
+
+Monthly survey of US households on labor data
+
+http://www.bls.gov/cps/home.htm
+
+Texas State Data Center
+
+State demographic data
+
+http://txsdc.utsa.edu/
+
+IBISWorld
+
+US industry trends
+
+http://www.ibisworld.com
+
+Mergent Online
+
+US businesses data
+
+http://www.mergentonline.com/
+
+Demographics Now
+
+US demographic and business data
+
+http://www.demographicsnow.com/
+
+While free sources can provide a lot of information, their research tends to be less specific than that by sources that charge for their data. Companies such as Nielsen/Arbitron , Simmons , and Geoscape can provide more detailed information about specific behaviors on media use, lifestyle choices, specific product consumption, geographic segmentation data, and others. lists some sources for this research.
+
+Syndicated Sites for Secondary Research
+
+Site
+
+Information
+
+URL Address
+
+Nielsen PRIZM
+
+Geodemographic segmenting
+
+https://segmentationsolutionsdev.nielsen.com/mybestsegments/Default.jsp?ID=20&pageName=ZIP%2BCode%2BLookup
+
+Nielsen TV ratings
+
+TV ratings, media, research
+
+http://www.nielsen.com/us/en/insights.html
+
+Nielsen Audio
+
+Audio ratings, media, and research
+
+http://www.nielsen.com/us/en/solutions/capabilities/audio.html
+
+Experian Simmons
+
+Consumer research, trends, and insights
+
+http://www.experian.com/
+
+Scarborough
+
+Consumer research, trends, and insights
+
+http://www.scarborough.com/
+
+Geoscape
+
+Multicultural consumer research
+
+http://geoscape.com/
+
+In the end, there is no perfect way to conduct research. It all depends on what you are trying to find out and what the best approach is to do that. If you are just starting out, you may want to maximize secondary research because it is free. You can also try primary data collection by speaking to friends, family, and others you encounter in your local and online communities. If you are working at a university, you will likely have access to free market research reports ( marketresearch.com , Frost & Sullivan , etc.).
+
+Researching Your Market

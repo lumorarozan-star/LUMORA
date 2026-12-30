@@ -1,0 +1,77 @@
+The company held hackathons among employees and began searching for a pivot. One of those fourteen Odeo employees, Jack Dorsey , focused his efforts on the problem of status, the position of affairs at a particular time. In February 2006, Dorsey, Glass, and Florian Weber , a German contract developer, presented what they called Twttr , a system whereby a user could send a text message to a phone number, and it would be broadcast to the user’s friends. A month later, Odeo had a working Twttr prototype, while obsessed employees were racking up hundreds of dollars in text messaging bills using the product. By the fall, Twitter (as it was now called) had thousands of users. Many began to see the product’s utility after a San Francisco earthquake when it was heavily used to broadcast messages throughout the Bay Area.
+
+What type of innovation would you consider the original Odeo platform? Why?
+
+Why did Apple have an “unfair advantage” with its podcasting platform over competitors like Odeo?
+
+What value proposition did the early version of Twttr offer its users?
+
+Summary
+
+Business models and business plans are tools involved in the strategic process of charting a path for your entrepreneurial venture. When starting a company, it’s best to avoid the Field of Dreams approach of building a business and hoping that customers will just show up. Innovation has been linked to entrepreneurship for at least nine decades. More recent theories suggest that disruptive innovations are disruptive because they disturb the underlying business model of the companies being disrupted.
+
+Review Questions
+
+According to Ash Maurya’s typology, Airbnb is an example of what type of business model?
+
+direct
+
+multisided
+
+open
+
+marketplace
+
+Which startup grew from a failed podcasting company called Odeo?
+
+Instagram
+
+Twitter
+
+StubHub
+
+Groupon
+
+What is the job to be done of a milkshake according to Christensen’s team’s customer observation research in the Link to Learning video: https://www.youtube.com/watch?v=m3mVM_koAio&feature=youtu.be?
+
+employ Chick-Fil-A cows
+
+accompany on a long morning commute
+
+placate children
+
+satisfy hunger
+
+What is a change, typically minor, of the current business model in an attempt to capitalize on a closely related market opportunity?
+
+innovation
+
+disruption
+
+iteration
+
+increment
+
+Discussion Questions
+
+What role do customers play in innovation? Is innovation possible without customer support?
+
+Do you believe that teamwork is important to entrepreneurship? Or do you prefer solopreneurship? Is one approach “better” than the other? Why or why not?
+
+Case Questions
+
+The National Association of Broadcasters launched its PILOT Innovation Challenge in 2016. The challenge is centered around a specific challenge question aimed at helping the association’s primary customers, broadcasters. The most recent challenge question was, “What is an unconventional way broadcasters and other local media could serve communities?” The PILOT organizers have contracted you to help them design their next challenge. Using your knowledge of innovation and customer-centric entrepreneurship processes, what would you advise? How would you go about determining the challenge question? What questions about innovation would you have regarding the Innovation Challenge?
+
+The Guidewell Innovation Center at Lake Nona Medical Center on the outskirts of Orlando, Florida, is a 92,000-square-foot facility aimed at accelerating innovation within the healthcare industries. Guidewell, the parent company of Florida Blue, brings in outside companies to help with that innovation process. One of the features of the Innovation Center is its Collaborative Resource Ecosystem. Some of the center’s strategic areas of focus are next-generation consumer engagement, computational health, well-being and human performance, digital health, and remote management, among other areas. How could Christensen’s theory of disruptive innovation and jobs-to-be-done theory help guide Guidewell’s mission? What are the prevalent business models in the strategic areas for incumbent businesses? What are opportunities for innovation for new companies?
+
+business model innovation 
+occurs when an existing business fundamentally changes their business model 
+
+disruptive innovation 
+process that significantly impacts the market by making a product or service more affordable and/or accessible often by smaller companies in an industry 
+
+innovation 
+new idea, process, or product, or a change to an existing product or process 
+
+value proposition 
+summary describing the benefits (value) customers can expect from a particular product or service

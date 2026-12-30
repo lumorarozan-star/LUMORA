@@ -1,0 +1,107 @@
+Entrepreneurial ventures often start out as problems with no easy solutions. Your initial idea involves your best guess at what will be an innovative solution, but that will evolve more quickly toward product-market fit if your response to feedback is to accept it with grace. Your pitch must demonstrate that you have a great product, that you have done your research, and that you are able to take feedback and apply it to your products to make them better. Michelle Ferrier and Elizabeth Mays. Media Innovation and Entrepreneurship. (Montreal: Rebus Community, Fall 2018). This material is based on original work by Mark Poepsel, and produced with support from the Rebus Community. The original is freely available under the terms of the CC BY 4.0 license at https://press.rebus.community/media-innovation-and-entrepreneurship/. In other words, you must show you are coachable.
+
+Your venture’s development depends on gathering data to find out what customers like and what investors are willing to fund, so you must seek out positive feedback and build on it, but you must also think critically about the positive messages you receive. Are consumers or users enthusiastic in their support or merely polite (this can especially be a concern when pitching to friends and family)? Can you clearly identify why you received positive feedback about certain features and not others? Be sure to gain feedback on many product variables and be sure you can isolate data points for meaningful analysis. The best feedback includes quantitative responses indicating what consumers like and what they don’t, as well as qualitative information explaining why. Quantitative data relate to numerical measurements including actual purchase and behavior as well as opinion research about a product. Qualitative data are complex information that answers the questions “Why?” and “How?” It is often impossible to tell why people do what they do with your product unless you ask them.
+
+In the short term, you can use feedback to decide which features to focus on early in the venture. Many entrepreneurs are faced with the dilemma of having too many good ideas. Mayo Oshin. “5 Things to Do When You Have Too Many Ideas and Never Finish Anything.” n.d. https://mayooshin.com/5-things-to-do-too-many-ideas/ If you pursue all of your good ideas at the same time, your organization can quickly run out of resources. Focus first on features that are most popular and relatively affordable to produce and deliver. Those high-return products, services, or features might not be what you use to define your brand in later years, but they can sustain a startup long enough to develop more elaborate products and features that require more time and investment. Over the long term, feedback helps you direct your company.
+
+Feedback may also come from employees, market leaders, and your competition. Feedback from these sources may be more useful for guiding long-term growth projects. In this sense, feedback means more than advice or product ratings. It can mean tactical moves in the marketplace. Your competitors offer you feedback when they take actions in a marketplace in response to your actions. Be sure to attend to competitors’ actions with the same open mind and the same air of thoughtful skepticism you apply to other forms of feedback.
+
+Once you have the opportunity to pitch your idea, the next step is the careful measuring of quantitative and qualitative feedback about the pitch presentation, mockup, poster, or, in the case of many manufacturing processes, a 3D-printed model that approximates what the tangible finished product might look and feel like. Data from pitch competitions are sometimes out of your control, so it may be preferable to incorporate the learning you get from pitch feedback into this customer development process.
+
+Summary
+
+Protecting your intellectual property is something you must plan for as an entrepreneur. In crowded marketplaces, small innovations or variations on a theme might be difficult to patent, and the process takes time; thus, not every product or iteration needs to be patented. Investors are often more interested in the potential of a leader and team than the potential of an idea. With that in mind, the protection of an idea shouldn’t supersede building a great team or pitching your idea widely enough to tap into appropriate funding channels.
+
+A patent can protect your intellectual property. Other protections are nondisclosure agreements, work-for-hires, and noncompete agreements. If someone breaks a contract, your only recourse is through legal channels. It is better to conduct thorough research to be as confident in your team as possible before you share your ideas, designs, and prototypes with those who will be helping you make your innovation a reality.
+
+Entrepreneurial learning comes from seeking feedback on your ideas from potential customers and investors. Feedback on your pitch itself can help you refine how you present those ideas.
+
+Review Questions
+
+An agreement between an individual employee and a company that states that innovations belong to the company, even if an individual makes substantial contributions.
+
+nondisclosure agreement
+
+work-for-hire agreement
+
+noncompete clause
+
+patent
+
+A ________ is a license granting exclusivity, as in the exclusive rights to manufacture and sell a specific product.
+
+patent
+
+UI
+
+nondisclosure agreement
+
+noncompete clause
+
+Numerical measurements providing data on how people use a product or service results in ________ data.
+
+qualitative
+
+quantitative
+
+lean
+
+build-measure-learn
+
+More complex data indicating why and how people use or might use a product or innovation is known as ________ data.
+
+qualitative
+
+quantitative
+
+lean
+
+build-measure-learn
+
+Discussion Questions
+
+At what stage of product development for a manufactured good should you file for patent protection?
+
+Are noncompete clauses fair in entrepreneurial work? Why so? Are noncompete clauses always fair for employees? Why or why not?
+
+Research the average time it takes to win a patent in an industry you are interested in. What are some factors that contribute to delays in patent seeking?
+
+It is common to develop a product based on limited feedback using as few resources as possible only to watch as no one uses or buys the product. Can failure be a valuable part of finding product-market fit? Why or why not?
+
+This section advocates using qualitative and quantitative data to develop products and find the right market for them. When might it be appropriate to rely heavily or solely on quantitative data? Can you think of a product that had very high usage rates that was incredibly popular but that almost as quickly fell out of favor? Which is better at predicting a fad: qualitative data or quantitative data?
+
+Case Questions
+
+Zappos is sometimes cited as an example of the leanest of lean startups conducting the build-measure-learn process successfully. Anastasia. “How the Build-Measure-Learn Cycle Really Works.” Cleverism . July 26, 2015. https://www.cleverism.com/how-build-measure-learn-cycle-really-works/ The company started with no inventory and instead started taking orders to ship shoes to customers who ordered online. They let the market pull the inventory needs out of their startup rather than buying a store of shoes and hoping to sell them all. Their inventory was their local shoe stores. They started out buying their inventory at retail price and then marking up a surcharge for the service of seeking, sorting, and shipping.
+
+There may not be many pairs of shoes worth more than retail price, but people were willing to pay for convenience, and Zappos could measure popular sizes, brands, and trends in ways that would help them anticipate inventory needs as they grew.
+
+In what ways is the Zappos lean startup story about feedback?
+
+Ideate a potential startup, besides a food delivery service, built around efficiently or conveniently packing and shipping something others have already made.
+
+Ideate a potential startup where you could conceivably earn revenues even when buying your inventory at retail price. What makes you think some online customers would pay a premium? What kind of business learning would you have to do to improve on the Zappos lean startup model?
+
+As soon as a retailer or other service provider notices that a startup is making a profit adding convenience to their existing business infrastructure, what is to keep them from entering the marketplace? Are there any protections for the service you propose? How might you protect such a business?
+
+Suggested Resources
+
+Patent pitfalls to avoid:
+
+http://www.ipwatchdog.com/2016/01/23/patent-drafting-learning-from-common-patent-application-mistakes/id=65243/
+
+Giving and receiving better: https://www.entrepreneur.com/article/219437
+
+NDA templates: https://www.rocketlawyer.com/
+
+noncompete agreement 
+formal agreement that the person signing the document will not work for another organization that is a direct competitor of their current employer during employment and usually for a specified length of time after employment ends 
+
+nondisclosure agreement (NDA) 
+contract that carries harsh financial penalties should one party to the agreement disclose what they know of the proprietary information 
+
+user interface (UI) 
+what a customer sees when they use your product; having a variant of a UI is not necessarily grounds for establishing a patent, but having unique design in the broader sense may help you to secure patent protection 
+
+work-for-hire agreement 
+agreement between an individual employee and a company states that ownership of innovations belongs to the company, even if an individual makes substantial contributions to the product

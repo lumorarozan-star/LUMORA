@@ -1,0 +1,81 @@
+Despite the tax implications, the C corporation structure is the only one that makes sense for most large US businesses because it allows for the wide-scale sale of a large amount of stock to the general investing public without limits. A C corporation can have an unlimited number of shareholders that are individuals or other business entities, and are either US citizens or foreign nationals.
+
+Taxation of S Corporations
+
+As previously discussed, the S corporation is a corporate entity in which the firm’s profit is passed through its stockholders (shareholders), usually in proportion to their investment—this is known as pass-through taxation. Essentially, this amounts to tax management by the corporate owners. The IRS taxes the corporate profits at the personal income tax rates of the individual shareholders. S corporations (S stands for “small”), also called subchapter S corporations, must comply with several important restrictions with which entrepreneurs must comply.
+
+S corporations have a limit on shareholders. Unlike with C corporations, the Internal Revenue Code limits the number of S corporation shareholders to 100 or fewer, and owners can only be individuals, (or estates and certain types of tax-exempt entities). Additionally, the individual shareholders must also be US citizens or legal permanent residents. Furthermore, S corporations may only have one class of stock, whereas C corporations may have multiple classes. For example, in a C corporation, there might be voting shares, nonvoting shares, common shares (the type most people buy), and preferred shares (which are repaid first in the event of bankruptcy).
+
+Summary
+
+When forming a corporation, there are numerous choices. One choice is whether to form a C- or S corporation. This is primarily a tax decision, with C corporations being taxed as corporations, and S corporations being taxed as partnerships. Which one is the best for you depends on a number of variables, including how many shareholders you aim to have and how much of the revenue you want to leave in the corporation versus take out of it in the form of dividends, considering possible double taxation issues. Another choice is whether you want to go through the process of becoming a certified B corporation through adherence to a number of social/sustainability guidelines. Finally, you must decide if you eventually want your equity (stock) to be publicly held, as it is in most large companies, or privately held, which may give you more control but limit access to capital.
+
+Review Questions
+
+How is an S corporation taxed?
+
+at the entity level as a corporation
+
+at the owner level as if it were a partnership
+
+at both the entity and owner levels
+
+at a special lower rate of income tax
+
+A public corporation is ________.
+
+owned or sponsored by the government
+
+owned by member of the investing public
+
+owned by a combination of public and private investors
+
+none of these choices are correct
+
+A C corporation is taxed ________.
+
+at the entity level
+
+at the individual level
+
+at both the entity and individual levels potentially
+
+only at the state level, not federal
+
+Discussion Questions
+
+What are the distinguishing characteristics of a B corporation?
+
+Why would an entrepreneur choose to operate an S corporation rather than a C corporation?
+
+Case Questions
+
+Jai started a new sustainability-oriented business six years ago, making single-serve coffee pods out of recyclable paper, rather than plastic. The company, Jai’s Pod, is now experiencing rapid growth. Jai started the company as an LLC but has been considering making a decision to incorporate. What are some of the advantages of changing to a C corporation?
+
+Suggested Resources
+
+A cost-effective solution for obtaining business counsel is the Service Corps of Retired Executives (SCORE), which provides free advice for small businesses and entrepreneurs. The SCORE organization is the nation’s largest nonprofit network of volunteer, expert business mentors, with more than 10,000 volunteers in 300 chapters. You can find them at: https://www.score.org/
+
+B corporation 
+business that meets a very high standard of social and environmental performance, public transparency, and accountability to balance profit with social purpose 
+
+capital 
+money raised for operating a business 
+
+C corporation 
+corporation taxed the corporate level, and then again on the owners’ personal income tax returns if corporate income is distributed to the shareholders as dividends 
+
+corporation 
+complex business structure created by filing the appropriate documents with the state of incorporation 
+
+privately held corporation 
+company that does not allow members of the investing public to own stock; instead, it is owned by the founder’s family or friends, or a private group of investors 
+
+public corporation 
+quasi-governmental entity, a corporation owned or sponsored by the government 
+
+publicly held corporation 
+entity in which members of the investing public own the stock 
+
+S corporation 
+“pass-through” entity, also known as a small corporation, where shareholders report and claim the business’s profits as their own and pay personal income taxes on it

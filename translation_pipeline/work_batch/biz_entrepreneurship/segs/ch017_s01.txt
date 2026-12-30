@@ -1,0 +1,57 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Describe and apply the five stages of creativity
+
+Discuss innovation as a system for problem solving and much more
+
+Outline the sequence of steps in developing an invention
+
+The previous section defined creativity, innovation, and invention, and provided examples. You might think of creativity as raw; innovation as transforming creativity into a functional purpose, often meant to eradicate a pain point or to fulfill a need; and invention as a creation that leaves a lasting impact. In this section, you will learn about processes designed to help you apply knowledge from the previous section.
+
+The Creative Process: The Five Stages of Creativity
+
+Raw creativity and an affinity for lateral thinking may be innate, but creative people must refine these skills in order to become masters in their respective fields. They practice in order to apply their skills readily and consistently, and to integrate them with other thought processes and emotions. Anyone can improve in creative efforts with practice. For our purposes, practice is a model for applied creativity that is derived from an entrepreneurial approach ( ). Aleza D’Agostino. “5 Stages of the Creative Process with James Taylor.” CreativeLive . December 28, 2015. https://www.creativelive.com/blog/5-stages-of-the-creative-process-with-james-taylor/ It requires:
+
+Preparation
+
+Incubation
+
+Insight
+
+Evaluation
+
+Elaboration
+
+Preparation
+
+Preparation involves investigating a chosen field of interest, opening your mind, and becoming immersed in materials, mindset, and meaning. If you have ever tried to produce something creative without first absorbing relevant information and observing skilled practitioners at work, then you understand how difficult it is. This base of knowledge and experience mixed with an ability to integrate new thoughts and practices can help you sift through the ideas quicker. However, relying too heavily on prior knowledge can restrict the creative process. When you immerse yourself in a creative practice, you make use of the products or the materials of others’ creativity. For example, a video-game designer plays different types of video games on different consoles, computers, and online in networks. They may play alone, with friends in collaboration, or in competition. Consuming the products in a field gives you a sense of what is possible and indicates boundaries that you may attempt to push with your own creative work. Preparation broadens your mind and lets you study the products, practice, and culture in a field. It is also a time for goal setting. Whether your chosen field is directly related to art and design, such as publishing, or involves human-centric design, which includes all sorts of software and product design efforts, you need a period of open-minded reception to ideas. Repetitive practice is also part of the preparation stage, so that you can understand the current field of production and become aware of best practices, whether or not you are currently capable of matching them. During the preparation stage, you can begin to see how other creative people put meaning into their products, and you can establish benchmarks against which to measure your own creative work.
+
+Incubation
+
+Incubation refers to giving yourself, and your subconscious mind in particular, time to incorporate what you learned and practiced in the preparation stage. Incubation involves the absence of practice. It may look to an outsider as though you are at rest, but your mind is at work. A change of environment is key to incubating ideas. Eugene Sadler-Smith. “Wallas’ Four-Stage Model of the Creative Process: More Than Meets the Eye?”  Creativity Research Journal  27, no. 4 (2015): 342–352. A new environment allows you to receive stimuli other than those directly associated with the creative problem you are working on. It could be as simple as taking a walk or going to a new coffee shop to allow your mind to wander and take in the information you gathered in the previous stage. Mozart stated, “When I am, as it were, completely myself, entirely alone, and of good cheer—say, traveling in a carriage, or walking after a good meal, or during the night when I cannot sleep; it is on such occasions that my ideas flow best and most abundantly.” Neal Zaslaw, “Mozart As a Working Stiff,” in James M. Morris, ed., On Mozart (Cambridge: Cambridge University Press, 1994), 109. Incubation allows your mind to integrate your creative problem with your stored memories and with other thoughts or emotions you might have. This simply is not possible to do when you are consciously fixated on the creative problem and related tasks and practice.
+
+Incubation can take a short or a long time, and you can perform other activities while allowing this process to take place. One theory about incubation is that it takes language out of the thought process. If you are not working to apply words to your creative problems and interests, you can free your mind to make associations that go deeper, so to speak, than language. Steven M. Smith, Thomas B. Ward, and Ronald A. Finke, eds.,  The Creative Cognition Approach . Cambridge, MA: MIT Press, 1995. Patiently waiting for incubation to work is quite difficult. Many creative and innovative people develop hobbies involving physical activity to keep their minds busy while they allow ideas to incubate.
+
+Insight
+
+Insight or “illumination” is a term for the “aha!” moment—when the solution to a creative problem suddenly becomes readily accessible to your conscious mind. The “aha!” moment has been observed in literature, in history, and in cognitive studies of creativity. Eugene Sadler-Smith. “Wallas’ Four-Stage Model of the Creative Process: More Than Meets the Eye?”  Creativity Research Journal  27, no. 4 (2015): 342–352. Insights may come all at once or in increments. They are not easily understood because, by their very nature, they are difficult to isolate in research and experimental settings. For the creative entrepreneur, however, insights are a delight. An insight is the fleeting time when your preparation, practice, and period of incubation coalesce into a stroke of genius. Whether the illumination is the solution to a seemingly impossible problem or the creation of a particularly clever melody or turn of phrase, creative people often consider it a highlight in their lives. For an entrepreneur, an insight holds the promise of success and the potential to help massive numbers of people overcome a pain point or problem. Not every insight will have a global impact, but coming up with a solution that your subconscious mind has been working on for some time is a real joy.
+
+Evaluation
+
+Evaluation is the purposeful examination of ideas. You will want to compare your insights with the products and ideas you encountered during preparation. You also will want to compare your ideas and product prototypes to the goals you set out for yourself during the preparation phase. Creative professionals will often invite others to critique their work at this stage. Because evaluation is specific to the expectations, best practices, and existing product leaders in each field, evaluation can take on many forms. You are looking for assurance that your standards for evaluation are appropriate. Judge yourself fairly, even as you apply strict criteria and the well-developed sense of taste you acquired during the preparation phase. For example, you might choose to interview a few customers in your target demographics for your product or service. The primary objective is to understand the customer perspective and the extent to which your idea aligns with their position.
+
+Elaboration
+
+The last stage in the creative process is elaboration , that is, actual production. Elaboration can involve the release of a minimum viable product (MVP) . This version of your invention may not be polished or complete, but it should function well enough that you can begin to market it while still elaborating on it in an iterative development process. Elaboration also can involve the development and launch of a prototype, the release of a software beta, or the production of some piece of artistic work for sale. Many consumer-product companies, such as Johnson & Johnson or Procter & Gamble , will establish a small test market to garner feedback and evaluations of new products from actual customers. These insights can give the company valuable information that can help make the product or service as successful as possible.
+
+At this stage what matters most in the entrepreneurial creative process is that the work becomes available to the public so that they have a chance to adopt it.
+
+Test marketing can reveal much information about the potential users of a product. Visit the Drive Research site on test markets for more information.
+
+Innovation as More than Problem Solving
+
+Innovative entrepreneurs are essentially problem solvers, but this level of innovation—identifying a pain point and working to overcome it—is only one in a series of innovative steps. In the influential business publication Forbes , the entrepreneur Larry Myler notes that problem solving is inherently reactive. Larry Myler. “Innovation Is Problem Solving . . . And a Whole Lot More.” Forbes. June 13, 2014. https://www.forbes.com/sites/larrymyler/2014/06/13/innovation-is-problem-solving-and-a-whole-lot-more/#3f11abe533b9 That is, you have to wait for a problem to happen in order to recognize the need to solve the problem. Solving problems is an important part of the practice of innovation, but to elevate the practice and the field, innovators should anticipate problems and strive to prevent them. In many cases, they create systems for continuous improvement, which Myler notes may involve “breaking” previous systems that seem to function perfectly well. Striving for continuous improvement helps innovators stay ahead of market changes. Thus, they have products ready for emerging markets, rather than developing projects that chase change, which can occur constantly in some tech-driven fields. One issue with building a system for constant improvement is that you are in essence creating problems in order to solve them, which goes against established culture in many firms. Innovators look for organizations that can handle purposeful innovation, or they attempt to start them. Some innovators even have the goal of innovating far ahead into the future, beyond current capacities. In order to do this, Myler suggests bringing people of disparate experiential backgrounds with different expertise together. These relationships are not guarantees of successful innovation, but such groups can generate ideas independent of institutional inertia. Thus, innovators are problem solvers but also can work with forms of problem creation and problem imagination. They tackle problems that have yet to exist in order to solve them ahead of time.
+
+Let’s examine one multilevel approach to innovation ( ). The base is problem solving. The next level up in the pyramid, so to speak, is prevention. The next level is working toward continuous improvement, and at the top of such efforts is creating the capacity to direct the future of your industry or multiple industries so that you can weather disruption in your career or even to create it.

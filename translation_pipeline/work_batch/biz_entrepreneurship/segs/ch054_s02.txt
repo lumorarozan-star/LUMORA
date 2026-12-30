@@ -1,0 +1,98 @@
+Which of the following identifies competitors and quantifies target customers and/or users in a specific industry?
+
+feasibility analysis
+
+market analysis
+
+financial analysis
+
+management analysis
+
+What assesses the prowess of the management and sufficiency of resources to bring the product or idea to market?
+
+management analysis
+
+operational feasibility analysis
+
+financial analysis
+
+cash flow
+
+What are expenses that do not vary with the level of sales, such as rent, salaries, utilities, insurance and other operating expenses?
+
+fixed costs
+
+variable costs
+
+balance sheet
+
+cash flow statements
+
+Discussion Questions
+
+What components are in the breakeven analysis? How would you calculate your breakeven point?
+
+Why is feasibility analysis important?
+
+What are the different components of a feasibility analysis?
+
+Case Questions
+
+In the mid-1990s, at least one newspaper company, the now-defunct Knight-Ridder chain, created the prototype for a tablet newspaper that very much resembles the present-day iPad. A 1994 video titled “The Tablet Newspaper: A Vision for the Future” shows off the design of a futuristic newspaper designed at the Knight Ridder Information Design Lab in Boulder, Colorado. The video went viral in 2011 after it was posted on YouTube and numerous websites and blogs. The person behind the tablet vision, Roger Fidler , had even published an essay describing a tablet future as far back as 1981. The Knight-Ridder lab shared a wall with its neighbor Apple, with executives swapping ideas and visitors. The newspaper company, focused on content creation and not the hardware side, decided to not patent its tablet design and scrapped the project because screens took too much energy, and it was too expensive.
+
+Using the components of a feasibility study, consider how the newspaper company would stack up on go-or-no-go decisions for each component of the feasibility study.
+
+How did the newspaper company in the 1990s fare in terms of management prowess, resource capabilities, financial viability, and market analysis?
+
+Do you think the newspaper made a wise decision to abandon the project when it did? Why or why not?
+
+Founded in 2013 primarily as a coding boot camp, Tech Talent South offers both part-time and full-time courses on topics like Ruby on Rails and Big Data Analytics. Most of the camp’s programs are run out of cooperative working spaces and temporary locations throughout the cities it has a presence in. The primary focus of the Atlanta-founded and now North Carolina-based company as branded in the name was on coding in the South, but the company to date has expanded to eleven markets with plans to expand even more. The founder, Betsy Idilbi , jokes that she wouldn’t have named the company Tech Talent South if she had known its full potential and growth, including being plugged into the entrepreneurial ecosystem in places such as Columbus, Ohio. The company even has offices in the northeastern city of Hartford, Connecticut.
+
+Could a feasibility analysis have helped Betsy from the start?
+
+The company has expanded its business to offer corporate trainings at existing companies, rather than teaching classes directly to student enrollees. How would you identify a new potential market for Tech Talent South to enter?
+
+What could be done with its existing business?
+
+How would you advise the company on making go-or-no-go decisions for entering new markets?
+
+Suggested Resources
+
+Bruce Barringer, Preparing Effective Business Plans: An Entrepreneurial Approach , 2nd ed. (Upper Saddle River, NJ: Pearson, 2015).
+
+https://bizfluent.com/how-8048004-prepare-financial-feasibility-study.html
+
+https://thebusinessprofessor.com/knowledge-base/financial-analysis-of-business-idea-overview/
+
+balance sheet 
+financial statement that summarizes a company’s financial condition according to the accounting equation 
+
+breakeven point 
+level of operations that results in exactly enough revenue to cover costs 
+
+feasibility analysis 
+feasibility analysis is the process of determining if a business idea is viable; it includes testing the viability of your product or service, evaluating your management team, assessing the market for your concept, and estimating financial viability 
+
+financial analysis 
+forecasts revenue and expenses; projects a financial narrative; and estimates project costs, valuations, and cash flow projections 
+
+fixed costs 
+costs that do not change, regardless of the amount of sales 
+
+go-or-no-go decision 
+determination to proceed with or abandon a plan or project 
+
+market analysis 
+analysis of the overall interest in the product or service within the industry by its target market 
+
+projected cash flow 
+outline of preliminary expenses, operating expenses, and reserves 
+
+serviceable available market (SAM) 
+portion of the market that a business can serve based on its products, services, and location 
+
+total available market (TAM) 
+total perceived demand for a product or service within the marketplace 
+
+variable costs 
+costs that fluctuate with the level of revenue

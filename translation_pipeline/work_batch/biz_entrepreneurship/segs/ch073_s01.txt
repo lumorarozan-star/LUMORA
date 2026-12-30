@@ -1,0 +1,59 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Explain the importance of creating and discussing the vision statement 
+
+Determine the documents necessary for managing risks
+
+Describe company culture and the purpose of a code of conduct 
+
+Summarize how to outline and schedule the operational steps of the launch
+
+The big day has arrived. Your opportunity recognition process noted that your idea solves a significant problem or need, you double-checked that the target market is large enough for potential profitability, you have a method to reach this target market, you have a passion to start this company, and you found resources to support the start-up. Knowing that you analyzed and addressed these topics, you now need to consider some of the more sensitive topics regarding the agreements within your team. Many entrepreneurs overlook the issues discussed here or act on them in a generic manner instead of fitting them to the specific needs of the venture. This lack of due diligence can be detrimental to the success of the business. The advice presented here can help you avoid those same mistakes.
+
+To protect the interests of all parties involved at launch, the team should develop several important documents, such as a founders’ agreement, nondisclosure and noncompete forms, and a code of conduct. Before these are drafted, the team should ensure the venture’s vision statement is agreed upon. (See Entrepreneurial Vision and Goals for a discussion around creating a vision statement.) The entrepreneurship team needs to be in complete agreement on the vision of the venture before they can successfully create the founders’ agreement. If some team members have an interest in creating a lifestyle business (a venture that provides an income that replaces other types of employment), while other team members want to harvest the venture with significant returns, there is a clash between these expectations. An angel investor will also have a strong opinion on the vision for the venture.
+
+Founder’s Agreement, Nondisclosure Agreement, and Noncompete Agreement
+
+Honest and open discussions between the entrepreneurial team members, including your angel investor if an angel investor is part of your initial funding, must take place before opening the venture. These frank discussions need to include a founders’ agreement as well as the identified vision for the venture. The founders’ agreement should describe how individual contributions are valued and fit into the compensation plan and should consider and answer these questions:
+
+Will the entrepreneurial team members receive a monthly compensation?
+
+Is there a vesting plan with defined timelines aligned with equity percentages?
+
+What happens if a team member decides to leave the venture before an exit event? How will that team member be compensated, if at all?
+
+Discussing the entrepreneurial team members’ expectations avoids the problem of an entrepreneurial team member expecting a large equity stake in the company for a short-term commitment to the venture, and other misguided expectations. Such problems can be avoided by addressing the following questions:
+
+What activities and responsibilities are expected from each team member, and what is the process or action when individual overstep their authority?
+
+Is there an evaluation period during which the team members discuss each other’s performance? If so, how is that discussion managed, and is there a formal process?
+
+What happens if a team member fails to deliver on expected actions, or if an unexpected life event occurs?
+
+The founders’ agreement should also outline contingency plans if the business does not continue. The following questions help define those next steps and need to be answered prior to opening the venture:
+
+If the venture is unsuccessful, how will the dissolution of the venture be conducted?
+
+What happens to the assets, and how are the liabilities paid?
+
+How is the decision made to liquidate the venture?
+
+What happens to the originally identified opportunity? Does a team member have access to that idea, but with a different team, or implemented using a different business model?
+
+Once the venture opens, discussing these topics becomes more complicated because the entrepreneurial team is immersed in various start-up activities, and new information affects their thoughts on these issues. Along with these topics, the founders’ agreement should also state the legal form of ownership, division of ownership (this refers to the division of equity at either the next round of financing, or harvesting of the company), as well as the buyout, or buyback clause. (See Entrepreneurial Journey and Pathways for a discussion on the life cycle stages of a venture, including end stages of harvesting, transition, and reincarnation of the business.)
+
+The buyback clause addresses the situations in which a team member exits the venture prior to the next financing round or harvesting due to internal disputes with team members, illness, death, or other circumstances, clearly stating compensation and profit distribution (with consideration of what is reinvested into the venture). Discussing these topics provides agreement between all team members about how to address these types of situations. The buyback clause should also include a dispute resolution process with agreement on how the dispute solution is implemented. Identifying exactly how these items are handled within the founders’ agreement prevents future conflicts and even legal disputes.
+
+If the entrepreneurship team includes an angel investor, the angel investor typically has the final say in these questions. In the best possible scenario, the angel investor has experience creating a founders’ agreement and can provide valuable insights into working through this document. One common approach to creating this document, given the angel investor’s available time, is for the entrepreneurship team to discuss and agree on the final document, then have the angel investor review the document for final approval. Making Difficult Business Decisions in Response to Challenges will help in finalizing your founders’ agreement.
+
+After completing the formal vision statement and the founders’ agreement, you might want to have an attorney evaluate the documents. This checkpoint can identify gaps or decisions that were not stated clearly. After receiving the examined documents back, the team should once again review the documents for agreement. If everyone is satisfied with the documents, each entrepreneurship team member should sign the document and receive a copy. If, later, the entrepreneurship team decides a change needs to be made to either the vision statement or the founders’ agreement, an addendum can be created, again with all parties agreeing to any changes.
+
+Two other formal documents your team might want to consider include a nondisclosure agreement and a noncompete agreement. These documents can be applied to all employees, including the startup team, with consideration of extending to other contributors such as contractual personnel. A nondisclosure agreement agrees to refrain from disclosing information about the venture. Topics that might be included in this document include trade secrets, key accounts, or any other information of high value to the venture or potentially useful to a competitor. A noncompete agreement states that the person signing the agreement will not work for a competing organization while working for the venture, and generally for a set length of time after leaving the venture. Often, this time period is one year, but it can be longer depending on the know-how or intellectual property the exiting team member has.
+
+Company Culture and Code of Conduct
+
+In conjunction with these formal documents, the founding team should determine the culture they would like to build for their venture. Ideally, the organization’s company culture is made up of the behaviors and beliefs that support the success of the organization. For example, when you walk into a business, is there a bustle of noise and activity, or is the business calm and restrained? This impression results from the organization’s culture. We could compare the difference between walking into a high-end jewelry store and walking into a fast food restaurant. Both businesses have distinctly different cultures. If the venture is highly dynamic with fast-paced decisions and constant change, then the culture should support this type of venture. Perhaps the team wants to create a work hard, play hard culture. In that case, standards that support ad hoc team creation for impromptu discussions should be encouraged, rather than setting up a bureaucratic culture that requires approval of all meetings and deliberation of decisions prior to action. Many tech companies support a work hard, play hard culture. This culture is reinforced with open office spaces that provide opportunities to collaborate with colleagues. Or perhaps ping pong tables and kitchens are provided to encourage interaction. Even the hours of operation contribute to culture creation by either encouraging employees to set their own hours or restricting work hours through regulated entry. In contrast, a more bureaucratically structured environment may fit a venture whose success relies upon compliance with external regulations and the use of highly sensitive or private information. An example of a bureaucratic culture aligns with many financial institutions. The culture within a bank conveys security of our deposited funds; we want a bank to have processes and systems in place that reinforce that we can trust the bank with our finances.
+
+The culture-defining process should include the entrepreneurship team’s creation of a code of conduct . Some organizations develop a code of conduct that includes guiding principles, while other organizations create detailed descriptions of what is acceptable and what isn’t acceptable. Your venture’s code of conduct should fit with your venture’s vision, the culture desired, and the entrepreneurship team’s values. Codes of conduct should be created as documents that include a sensitivity to people within the company as well as the greater community. A code of conduct addresses the values that the organization supports, as well as ethical considerations. The purpose of a code of conduct is to help guide employee actions to align with the desired behavior. Including uniquely specific examples that align with the specific venture, can further communicate the desired behaviors. There are many varieties of codes of conduct; the main point is to create a code that supports the values and behaviors that you want to advance throughout your organization. and show two approaches to developing a code of conduct that fits the company’s culture and vision. The first example might be used by an advocacy-based venture that desires a principle-based approach to guiding employee behaviors through a code of conduct that provides general guidelines, rather than a more rule-based approach as presented in the second example. These two examples highlight the importance of creating a code of conduct that fits the beliefs and culture that you want to encourage within your venture.

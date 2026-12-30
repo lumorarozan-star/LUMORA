@@ -1,0 +1,65 @@
+For example, different design attributes can be measured by asking customers if they like a feature or set of features of the product they are testing. The number of likes or dislikes can be tallied, and comments can be collected on what additional features should be added or deleted. Once the feedback comes in, entrepreneurs can make changes. Then, they can move into the next stage, which is to measure whether the changes to the product based on the feedback are actually helping make progress.
+
+Along with a minimal product offering, Ries advocates using a minimal financial evaluation concept called innovation accounting to assess whether the changes made to the product are creating the desired results. This means that entrepreneurs should not look first to the basic financial measurements traditional to businesses—such as sales, profits, and return on investment—because these traditional measurements aren’t the most relevant metrics at this stage. Instead, they should measure progress in a different way. Measurements may include testing assumptions about the business, attributes that customers like, sign-ups, and retention rates that can be separated into cohorts and tested, say weekly, as changes to the products are made.
+
+Read this article on innovation accounting and notice the available metrics that measure progress and the instances in which they are effective.
+
+During the learn stage, the entrepreneur uses the feedback obtained to assess the progress of the product in an objective manner. The entrepreneur makes changes to the MVP and starts the cycle over again until the process has reached a point where it either accelerates or needs to pivot. Eric Ries. The Lean Startup (New York: Crown Business, 2011), 76–183. 
+
+As a learning component for the company, feedback is very important in the lean process. Feedback helps companies design better products and make iterations, or newer versions, which better serve the customer base. Companies will work with early adopters for a while before they expand their reach with a better product and entice more people to use it.
+
+General Electric Is Big and Lean
+
+General Electric (GE) is a company that has been around for many years and boasts a tremendous portfolio of businesses under its parent company. Eric Ries managed to encourage this giant to take advantage of the lean startup movement by collaborating with him in a new program called Fast Works . This program was essentially created to imbue its product development method with the principles of lean innovation by training thousands of employees in the methodology and helping them develop desirable products at a faster pace.
+
+For example, GE improved a turbine using the lean approach by asking for customer feedback. Many customers needed different features, such as improved reliability, better fuel efficiency, and faster operation. The team working on this project decided to use Fast Works to fulfill all of the customers’ requests. This approach would allow them to shorten the development process and save the customers money. Three hundred members of the GE turbine team knew that this would be a difficult task given their locations around the world and the processes involved in approvals, so they got to work. Some focused on streamlining the approval process, while some worked on bottlenecks and encouraged low-level engineers to make difficult decisions without asking upper management. These two changes allowed them to pivot quickly, while gathering feedback and making changes to the turbine effectively. After using FastWorks, the team reduced development time by a quarter—from four to three years. They saved $5 million dollars in fuel per year for their customers, while increasing their revenues by $6 million per year. Bruce Watson. “The Startup Power Plant: These Engineers Are Building Turbines the Silicon Valley Way.” General Electric . May 3, 2017. https://www.ge.com/reports/startup-power-plant-adapting-silicon-valley-methods-building-turbines/ 
+
+Iterating, Pitching, and Pivoting
+
+Many companies invest significant time and effort on projects that seem like great ideas in theory but flop when taken to market. The lean startup method is a new way to develop and manage products that people want in a shorter period of time. Companies are able to learn from customer discovery and validation that the offer or value of the product is not working and needs to be enhanced or changed.
+
+After Ries experienced his first business loss, he recognized the problem of companies devoting time and money on projects rejected by consumers, and he wanted to identify a solution. As he started his new company’s avatar community, he enabled his teams to put the product through iterations—those small changes to the current version of a product to make it better fit consumer needs. At this phase, and using lessons from his first failure, he strove to create a bare-bones version of a product that worked well enough to provide core value to the customer, garner customer feedback, and make small adaptations around what users considered most essential. This allowed IMVU to enhance the product in a way that brought the company, step by step, closer to providing the best value.
+
+One iteration that proved enormously successful was adjusting how the avatar moved through its virtual reality world. The original avatars didn’t have the ability to walk around like they do in, say, popular multiplayer video games. Even though he knew this was a disadvantage, he sent the version to early adopters and asked for feedback. Customers responded that the lack of movement suggested the software was low quality. Reluctant to make the major tech investment for this movement, Ries and his team decided to try a very small iteration as an alternative: They made the avatar disappear from its starting point and reappear in its new location. Customers responded positively, seeing this as superior to what existed and as a high- quality variation. The quick and low-cost iteration turned out to be the best path to success. Eric Ries. The Lean Startup (New York: Crown Business, 2011), 108. 
+
+In addition, while this process is ongoing, the entrepreneur is constantly pitching the idea to potential consumers and investors. Pitching can be intimidating for entrepreneurs, as they can get nervous speaking in front of people. However, pitching can be as important as building the right product for the right target: It needs to be practiced and mastered.
+
+Pitching is the verbal delivery of an idea or business plan, and a request to a group of investors, customers, or potential business partners by an entrepreneur ( Telling Your Entrepreneurial Story and Pitching the Idea ). As an entrepreneur, knowing how to pitch your business concept to investors is one of the keys to success. However, if you’re using the learn startup approach, your pitch likely needs to be quite different from a regular pitch.
+
+The lean pitch requires the presenter to craft an exciting and well-developed story about the company, its product, and what makes the product unique, with enough detail to show that the company is more than a story in the presenter’s mind. The lean approach is customer centric and tries to solve customers’ problems and resolve issues, and it measures its product over and over again until it is right. The story must show the process of understanding their customers as well as their problems and issues. Then, there must be an explanation of iterations, design tests, and learning from customer feedback that demonstrates the customer-centric approach. Experiments, data, and insights are shared to show the company’s progress. As you recall from Telling Your Entrepreneurial Story and Pitching the Idea , using a regular pitch approach, the presenter gives all of the details of the product and the future launch. This traditional pitch asks for an investment without having tested assumptions or having much data or experiments to show that the idea will work. Andy Cars. “How to Pitch to Investors Using a Lean Startup Approach.” Medium . March 15, 2017. https://medium.com/lean-startup-circle/how-to-pitch-to-investors-using-a-lean-startup-approach-852f7a503d84 Increasingly, successful lean pitching requires the presenters to have some sort of validation of their business model because this shows more truth to the vision. Many investors look for companies that have some time invested and a seed customer base under their belt. They are particularly interested in those who know their sales numbers, their costs, their sales projections, and have a track record of increased sales, customers, and profit. shows a step-by-step approach to pitching to investors and potential partners.
+
+Lean Startup Pitching
+
+Step
+
+Tips
+
+1. Tell an exciting story that quickly moves into tangible results
+
+Don’t do a sales pitch; be yourself by being open and authentic. Craft an exciting and well-designed story to capture your audience and introduce this as a business that is already up and running so investors know from the beginning that you are using lean startup techniques.
+
+2. Describe the problem and solution at hand and what makes you unique.
+
+Clearly define the problem you are solving and how you are already solving the problem with the best tested/measured solution.
+
+3. Describe the target market and how it will benefit from the product.
+
+Show that you understand your potential customer because you have gotten customer feedback. Give examples of early product development and share key customer feedback that helped you enhance or incorporate new benefits. Demonstrate the product, focusing on the benefits, not the features.
+
+4. State your position with facts and achieved results.
+
+Show additional tests, experiments, customer feedback, and anything that can back your claims. Show actual data and insights collected, emphasizing validated facts and assumptions you have made. Describe early challenges and how you adapted without giving up.
+
+5. Be simple
+
+Don’t use jargon. Speak as if you were explaining it to a stranger sitting next to you in a coffee shop.
+
+6. Show current progress
+
+Show what you have accomplished in sales/profit so far.
+
+7. Finish with the ask
+
+Close up your pitch by identifying what you are seeking. If you are looking for an investment, a partnership, a new member to join you, or an advisor, finish with the ask.
+
+After carefully going through the build-measure-learn loop , there comes a point where the company either accelerates or realizes it’s time to pivot. Pivoting is a crucial and often difficult change done to test a hypothesis regarding the basic product, its growth potential, and business model. Once the product has been tested and retested for changes in consumer behavior, or any metric that the company sets itself to attain, if it’s not attaining growth, then the next step is to pivot instead of continuing down the current path.

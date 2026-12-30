@@ -1,0 +1,83 @@
+Traditional entrepreneurs were perceived as individuals who did not fit in a typical organizational structure or as people who had the brains, creativity, imagination, and money to launch out on their own. However, this perception is changing with increasing support to reduce barriers to enable access to entrepreneurship for all demographic groups. According to a 2018 Capitol Hill discussion on women, minorities, and entrepreneurship, the current entrepreneurial demographics show that only 12 percent of US innovators are women and that US-born minorities accounted for 8 percent, with African Americans making up only one-half of 1 percent of this group. Information Technology & Innovation Foundation. “Promoting diversity in entrepreneurship.” 2018. https://itif.org/events/2018/03/07/promoting-diversity-entrepreneurship According to a National Academies of Sciences report, as cited in the same Capitol Hill discussion, women- and minority-owned small businesses received less than 16 percent of all Small Business Innovation Research (SBIT) program awards. Even though women account for 51 percent of the US population and own 29 percent of businesses, they received only 6 percent of SBIT awards.
+
+Also cited at the Capitol Hill briefing, a 2015 report by the US Department of Commerce showed that women-owned small businesses have a 21 percent lower rate of winning federal contracts. One result from this Capitol Hill briefing was the passage of the Promoting Women in Entrepreneurship Act to require the National Science Foundation to encourage entrepreneurial programs to recruit and support women in commercial activities rather than purely laboratory-based activities. Some of the challenges identified in this discussion for groups other than the traditional entrepreneurs described include life choices such as childbearing, access to funding, and lack of support and follow-through to support women and minorities in their interests related to potential entrepreneurial activities.
+
+Other findings drawn from the Census Bureau data and reported by the Kauffman Foundation found that over 70 percent of Asian, Hispanic, and African American entrepreneurs relied on personal and family savings as their main source of startup capital. Women also face challenges in funding, receiving just 2.2 percent of venture capital funding in 2018. Emma Hinchliffe. “Funding for Female Founders Stalled at 2.2% of VC Dollars in 2018. Fortune . January 28, 2019. https://fortune.com/2019/01/28/funding-female-founders-2018/ A bill called the Support Startup Businesses Act , reintroduced in the US Senate in 2019, would address these challenges by increasing overall funding to help startups, creating more flexibility in funding, and expanding services for startups. Jason Rittenberg. “Startup Act Reintroduced Innovation Support.” State Science & Technology Institute (SSTI) . January 31, 2019. https://ssti.org/blog/startup-act-reintroduced-would-expand-federal-innovation-support The panelists ended the Capitol Hill discussion by noting that “bro culture” has proliferated at the expense of women- and minority-based entrepreneurial ideas. Cultural barriers, including historical disenfranchisement of women, minorities, and immigrants, arise from biases, with one speaker noting that investors ask more difficult and probing questions of male entrepreneurs but pose more skeptical questions to women.
+
+Today, opportunities have expanded for businesses and organizations that respond to current challenges, which may include trying to improve a negative situation or finding a need in a positive situation, with an increasing awareness of the benefits provided through entrepreneurial activities. As more global, cultural, and economic issues and opportunities arise, more individuals will explore entrepreneurship as a response to these challenges. For example, noting the challenges that women and minorities face in starting a new venture, Alan Donegan and his team train people on how to turn their entrepreneurial visions into a reality through his PopUp Business School . The point is that opportunities should be available to everyone, as long as we keep an open mind when considering how change contributes to new venture creation.
+
+Barriers to Funding
+
+Given this list of cultural factors and economic factors, what can you do to assist in solving the challenges related to biases? Consider how Alan Donegan’s responded to the need to educate people on how to start their own business. He created a company to address this need. You may also consider reading statistical information such as census data and news reports to identify unique target markets and potential needs that could result in a new venture.
+
+The Kauffman Foundation reports these issues, summarized in .
+
+Potential Barriers to Entrepreneurial Funding Ewing Marion Kauffman Foundation. Access to Capital for Entrepreneurs: Removing Barriers . April 2019. https://www.kauffman.org/-/media/kauffman_org/entrepreneurship-landing-page/capital-access/capitalreport_042519.pdf 
+
+Potential Barrier
+
+Challenges
+
+Geographical barriers
+
+Close to 80 percent of about $21.1 billion in venture-capital funding in the first quarter of 2018 was disbursed in five regional clusters—San Francisco (North Bay Area), Silicon Valley (South Bay Area), New England, New York City metro, and LA/ Orange County—with slightly more than 44 percent in the North and South Bay Areas.
+
+Gender bias
+
+Women are substantially less likely to start businesses than men. In 1996, the rate of new entrepreneurs for women was 260 per 100,000 people, compared to 380 per 100,000 for men. In 2017, the rate of new entrepreneurs for women was 270 per 100,000, compared to 400 per 100,000 for men. This reflects new entrepreneurs, regardless of incorporation or employer status.
+
+Racial and ethnic bias
+
+The landscape of entrepreneurship in the United States is marked by significant differences across racial and ethnic groups. Minority-owned firms are found to face significant barriers to capital. For example, minority-owned firms are disproportionately denied when they need and apply for additional credit. One study compared sources of finance and found that new businesses owned by Black people start with almost three times less in terms of overall capital than new businesses owned by White people, and that this gap does not close as firms mature.
+
+Lack of initial wealth
+
+Low-income individuals without initial (pre-existing) wealth also face significant barriers to capital. Research on liquidity constraints showed that the top ninety-fifth percentile of wealthy individuals in the United States is more likely to start businesses than other income groups, and that personal and household wealth are important drivers of entry. Research at the neighborhood level found that in New York City, the richer third of neighborhoods had more than twice the rate of self-employment than the poorest third. A higher household net worth of a founder is linked to larger amounts of external funding received, even after accounting for human capital, venture characteristics, and demand for funds.
+
+Shift in the banking industry
+
+Large banks have become larger, while there are fewer small and medium-size banks. Larger banks survived the Great Recession with balance sheets restored, while small banks—the ones more likely to lend to entrepreneurs—were limited by both economic conditions and new regulatory barriers
+
+Information asymmetry
+
+The persistence of information asymmetry in capital markets between the supply of capital (investors) and the demand for capital (entrepreneurs) gives rise to barriers faced by entrepreneurs. Entrepreneurs face a larger challenge than established businesses in accessing capital because established businesses can leverage their longer track records and existing relationships.
+
+What challenges do you face in these areas?
+
+What steps might you take to help mediate those challenges?
+
+As the traditional view of entrepreneurship evolves, different types of entrepreneurship are emerging and are worth noting as you contemplate your entrepreneurial journey. The types presented here are among the most common today, each with its own unique opportunities and challenges.
+
+College Entrepreneur: As the cost of higher education continues to rise, more college students are seeking ways to reduce reliance on tuition loans by launching a venture. The college entrepreneur might launch an enterprise while attending or after graduating from college. Entrepreneurship courses might require a student to create and launch a venture as part of the curriculum, and this can turn into an actual earnings opportunity.
+
+Corporate Intrapreneur: If you work for a progressive company that seeks innovative solutions for growth and opportunities, you can become an intrapreneur by organizing the necessary resources to pursue a venture of organizational interest.
+
+Franchise Entrepreneur: Since a franchise grants a license to an entrepreneur to trade under the franchise’s name, a franchise entrepreneur gains a head start in an industry by launching the franchise.
+
+Immigrant Entrepreneur: With increasing global unrest, more immigrants are traveling to new countries. In the United States, ethnic communities of immigrants welcome their compatriots and assist them in becoming independent through entrepreneurship. These communities pool together the necessary resources to support the new immigrant until the business is self-sustaining.
+
+Internet Entrepreneur: As access to technology and its related platforms increases, so do opportunities for Internet-based businesses. Internet entrepreneurs utilize social media platforms, smartphones and tablets, applications (apps), and any other form of accessible technology as their product or venture. The critical structure for these ventures is the inclusion of an e-commerce or online payment processing capability.
+
+Woman or Minority Entrepreneur: Women have a unique perspective and potential to capitalize on new or already existing niches in many entrepreneurial fields. Many cultural groups, such as Haitians, Cubans, or Jamaicans, also have unique marketplace skills and demands.
+
+Part-time Entrepreneur: In response to economic downturns, underemployment, and unemployment, more individuals are supplementing income through part-time activities, casually referred to as “side hustles.” These individuals may launch businesses through multilevel marketing firms, such as Avon , Mary Kay , Stella & Dot , and others. This category may also include self-employed freelancers. Examples include writers, graphic designers, artists, web developers, and massage therapists.
+
+Social Entrepreneur: Some entrepreneurs are driven to offer innovative solutions to existing and emerging social problems, such as poverty, hunger, human trafficking, and environmental degradation. Most social enterprises are structured as nonprofit entities. However, increased interest in for-profit entities that marry business and social goals has given rise to a subcategory has emerged known as a B-corp (see Business Structures Options: Legal, Tax, and Risk Issues ), or benefits corporation. The B-corp designation is a voluntary certification that is managed by the nonprofit group B Lab to ensure that corporations adhere to specific guidelines, rules, and accountability.
+
+Summary
+
+You can connect your background, training, and discipline with your entrepreneurial pathway by using frameworks that capture your developmental activities. To achieve your goals, you need some type of plan that outlines the steps you need to take to reach them. Just as there are many types of ventures, there are many versions and types of plans and tools that can assist you in developing the plan that best fits you. As more global issues and opportunities continue to arise, many different types of entrepreneurs have emerged, offering innovative solutions. The diversity of entrepreneurial types provides unique niches for opportunities that might not fit the mainstream or traditional route to entrepreneurial success.
+
+Review Questions
+
+What does the term “framework” mean in terms entrepreneurship?
+
+What is an action plan? How is it different from a framework?
+
+Why are action plans useful in the development or improvement of a venture?
+
+What are the characteristics associated with traditional entrepreneurship?
+
+What are some biases that minorities and women face in acquiring funding?
+
+Discussion Questions

@@ -1,0 +1,65 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Explain how resource dependence theory helps a venture grow
+
+Understand typical resource needs through the life cycle
+
+Describe the basic steps in securing human resources
+
+Understand the importance of educational and personal resources to the entrepreneur
+
+The evaluation of needed resources does not end with the startup phase. This is an essential activity that the business owner must engage in throughout the life cycle of the business. Many entrepreneurs have failed to re-assess how their needs have changed as industry, technology, economic, political, or social changes emerge in the marketplace. This lack of timely assessment of operational needs can result in business struggles or even failure. Business owners need to be engaged in ongoing research, monitoring of the external environment, ensuring they have the ability to easily respond to changing circumstances.
+
+When Birchbox , a business covered in Entrepreneurial Marketing and Sales , first entered the cosmetics sales market through an innovative business model, the founders (Katia Beauchamp is pictured in ), were able to fund their startup through venture capitalists who saw a great opportunity to tap into a new model of selling cosmetics. After it had been in business for a while, Birchbox grew not only in customers and employees, but also in competitors. The company struggled with cash flow as it grew its customer base and struggled to keep a healthy profit due to its tight margins from selling other brands’ items. After talks of selling to QVC and Walmart , Birchbox sold its ownership to an internal investor who provided the cash for the company to continue to innovate its products and digital processes, and to add more cosmetic partners. Jason Del Rey. “Birchbox Has Sold Majority Ownership to One of Its Hedge Fund Investors after Sale Talks with QVC Fell Through.” Vox . May 1, 2018. https://www.recode.net/2018/5/1/17305940/birchbox-recap-viking-global-qvc-merger-sale 
+
+As we can see from the Birchbox example, business operations are impacted by various internal factors such as increases in the customer base, employee growth, as well as changes in marketing needs and external factors, which include fierce competition that can curtail the venture’s productivity, impact competitive advantage, or limit its access to key resources. In the case of Birchbox, cash flow was necessary for product innovations and digital marketing changes to combat their competition.
+
+To counteract some of this, dependencies can be formed with others in a network of enterprises. This can aid in circumventing the impact of external factors such as an increase in competition in their respective market, limited ability to obtain credit for capital resources, shortages of the raw materials needed to produce their goods, or human resources to meet demanded service and production levels.
+
+For example, many businesses within a particular industry are dependent on the same purchasers, vendors, raw materials, or other environmental resources. The resource dependence theory (RDT) model posits that forming networks such as mergers, vertical integrations, and joint ventures, or engaging in joint political activities, can help mitigate dependencies among member groups. Pfeffer and Salancik. The External Control of Organizations: A Resource Dependence Perspective (Stanford: Stanford University Press, 1978). This classic model remains relevant today.
+
+As Launch for Growth to Success discussed, mergers occur when two companies have the same specific goal and create a contract to become one company, with the shared goal usually of gaining new customers, growing market share, improving purchasing power, or reaching new markets.
+
+In vertical integration , a company acquires members of its supply chain, which helps gain economies of scale, improve deliveries of inventories, reduce costs, and may also stifle competition.
+
+A joint venture (see Business Structure Options: Legal, Tax, and Risk Issues ) can be less taxing to the companies involved, as each of them retains their identities and management teams while pooling their assets to create synergy through a new project or engagement in political activities. Being able to gain control over their external environment through these alliances is essential to aid a small business toward growth and sustainability.
+
+In the case of Birchbox, there could be a time when a cosmetics brand and Birchbox could merge to create a new line of products, or Birchbox could acquire one of its cosmetics brands in vertical integration. However in more recent years, cooperative (“coop”) arrangements have emerged to help small businesses share resources collaboratively based on a common interest and trust. For example, Community Supported Agriculture is a popular way for farmers and other commodity growers to gain selling power through their combined efforts. “The Growth of Community Supported Agriculture. Morning AgClips . February 7, 2018. https://www.morningagclips.com/the-growth-of-community-supported-agriculture/ In particular, Red Hen Bakery , a small artisanal cheese making company in Ontario, has supported its business by partnering with both local pig farmers and craft breweries to help manufacture their cheeses. They also sell vouchers to customers in advance to help manage seasonality.
+
+In another example, farmers have turned to commercial aerial drones to help assess their crops’ viability and optimize their use of fertilizers, irrigation, and other resources. Consulting firms have emerged to provide these monitoring services, despite the constraints that the Federal Aviation Administration (FAA) imposes on commercial drones. These common interests have helped them lobby the Farm Bureau and other trade associations to accelerate FAA permits for this type of commercial use.
+
+Auntie Anne’s Pretzels and Strategic Partnership
+
+Visit Auntie Anne’s Pretzels to learn more about their story.
+
+Write a summary on how Anne Beiler leveraged relationships in the initial launch of her business.
+
+What strategies did Beiler use to identify strategic partners, resources and processes to protect her profitability?
+
+Resources Needed Based on Life Cycle
+
+Entrepreneurs need to identify and plan for their resource needs ( ) and costs for all stages of the venture’s life cycle, which is shown in . Evaluating the cost of the enterprise at each phase for both a good and a service helps the entrepreneur assess its feasibility (see the discussion on funding at various life cycle stages in Entrepreneurial Finance and Accounting ).
+
+Startup Phase
+
+The startup phase is an exciting and exploratory time for the entrepreneur. In this phase, ventures are defining their identity, growing their customer base, learning more about their target market and how best to serve it, how to develop the products that will meet demand, and how to hire the people that will make it all happen. At this time, resources are often scarce, and the entrepreneur may be bootstrapping to keep costs low. This means that the entrepreneur might be working from home to save on rent and utilities, and may have only a part-time employee or none at all. The product may be created on a single piece of equipment that can produce on only a small scale. When a product is first developed, there are also costs to consider. These include costs of raw materials, production, packaging, and personnel for the production, or what is commonly known as cost of goods sold . Recall that the cost of goods sold is the accumulated costs of creating a product (materials, direct labor) or a service (direct labor). At introduction, there is packaging, marketing, promotions, and shipping, and, if inventory is maintained, warehousing.
+
+Any sales revenue is immediately re-invested into the business with the aim of developing a cycle of growth. The entrepreneur at this point may forgo a salary while the business takes off and may also wear many hats to keep the ball rolling instead of hiring employees.
+
+Advisory boards are crucial during this phase, as they bring current information to the table to inform entrepreneurs of trends, changes, or regulatory adjustments within the industry that could affect their enterprise. An advisory board is a group of knowledgeable people who aid an organization to make strategic decisions about the business and its issues without having the power to vote or make any legal decisions. Having access to key contacts, networks of professionals, and public resources are key to having a current toolkit from which to draw information to inform decision-making and resource management.
+
+In the case of Christina’s Confections, she started baking goods at home with her own oven. She did quite a bit of bootstrapping and used her savings to buy ingredients, utensils, packaging materials (boxes and containers), marketing materials (flyers, brochures, business cards), and a basic website, and to pay a part-time employee. For two years, Christina didn’t collect a salary so she could save money for the next phase, which is growth.
+
+Growth Phase
+
+During the growth phase , the business has been around for a few years, its identity has been developed, its customer base has grown, sales are accelerating, and there is a need for more resources to sustain this growth. Resource needs can take the form of cash to invest in new equipment, new materials, more marketing, or new personnel. Additional equipment may be needed to help with a higher output, or perhaps the current location is too small to produce at a larger scale. The location might not be big enough for customers, or to welcome guests, so a new building may be required. More material might also be needed to create more products due to higher demand, and more people may need to be hired for production. There may be a need for management and administration to expand as the organization grows, too. Departments may now evolve and require processes to coordinate efforts between functions such as production, human resources, and marketing.
+
+Take a look at this checklist for growing a small business from Visa and SCORE . Review the seven steps that address key issues that can affect business growth.
+
+During the growth phase, the entrepreneur might need to change marketing strategy, advertising, production, or even packaging to keep up with demand.
+
+Let us revisit Christina’s Confections bakery. Two years into operations, she needs to identify a larger location for her bakery. She now has ten employees and has several corporate accounts she services for special events. She recently partnered with a neighborhood catering company and has been retained to provide the baked goods for their catered events. These changes mean that Christina will need to obtain funding for the expansion, locate a space near her existing location, or expand on the location she is currently leasing. Part of her consideration at this point is determining if it is feasible for her to purchase a location, which would allow her to gain all the benefits of facility ownership as she often works long hours and needs flexibility for access. The ideal location would be one in which she could reside above the storefront so she can incorporate living expenses into her monthly expenses.
+
+Maturity Phase 

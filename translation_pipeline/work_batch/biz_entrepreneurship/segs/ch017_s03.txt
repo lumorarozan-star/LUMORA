@@ -1,0 +1,69 @@
+If you expect to apply for a patent , take the time to read up on policies and procedures. Officials in the US Patent Office, or in similar bureaus in other countries, decide whether an invention is worthy of receiving a patent. A patentable invention must meet the criteria of being novel, useful, and nonobvious; it must be proven to be workable. “Patent Subject Matter Eligibility.” United States Patent and Trademark Office (USPTO). n.d. https://www.uspto.gov/web/offices/pac/mpep/s2106.html Those three standards—novel, useful, and nonobvious—are subjective. So is the concept of invention, but conceptualizing invention this way sets a high bar for entrepreneurs who truly wish to make a social impact. Developing an invention that is patentable also creates a barrier against competition, which can make the difference between business success and failure. There are two types of patents. Utility patents last twenty years, and design patents usually last fourteen years. If a patent is granted, the inventor has a window of time in which to secure further funding, work to produce the product, and try to gain mass-market adoption. “How Long Does Patent, Trademark, or Copyright Protection Last?” Intellectual Property Rights Information and Assistance. July 7, 2016. https://www.stopfakes.gov/article?id=How-Long-Does-Patent-Trademark-or-Copyright-Protection-Last After all is said and done, you can apply your creativity to social innovations, product innovations, or service innovations. If you can combine enough innovations, add your unique creativity, and create something that survives the diffusion chasm, you can truly invent something new.
+
+The patent basics page of the US Patent and Trademark Office’s website is roughly forty pages long. “General Information Concerning Patents.” United States Patent and Trademark Office . October 2015. https://www.uspto.gov/patents-getting-started/general-information-concerning-patents The utility patent process includes a thirteen-step flow chart “Process for Obtaining a Utility Patent.” United States Patent and Trademark Office . n.d. https://www.uspto.gov/patents-getting-started/patent-basics/types-patent-applications/utility-patent/process-obtaining that outlines the process. The patent office encourages you to use a registered patent attorney or agent. If you are skilled and diligent enough to secure a patent, you should expect to pay fees and file paperwork to maintain it for years after it is granted. We’ve already discussed the keys to securing a patent, but to reiterate, here is how an invention is defined in US patent law: “In the language of the statute, any person who ‘invents or discovers any new and useful process, machine, manufacture, or composition of matter, or any new and useful improvement thereof, may obtain a patent,’ subject to the conditions and requirements of the law.” “What Can Be Patented” in “General Information Concerning Patents.” United States Patent and Trademark Office . October 2015. https://www.uspto.gov/patents-getting-started/general-information-concerning-patents#heading-4 
+
+When building a team to make your invention a reality, finding a patent lawyer or agent is key. Even those who have advocated for hiring patent attorneys in the past now suggest that hiring a patent agent might work. What’s the difference? Patent attorneys often bill by the hour, but they offer a full suite of legal advice. As the author Stephen Key indicates, patent agents are narrowly focused on helping you get and defend your patent. Stephen Key. “Should You Hire a Patent Agent Instead of a Patent Attorney?” Inc . October 26, 2016. https://www.inc.com/stephen-key/should-you-hire-a-patent-agent-instead-of-a-patent-attorney.html The other limitation that Key mentions is that patent agents may write a patent application in such a way that you are less prepared to protect your invention against future legal challenges. Key quotes Gene Quinn , a leading attorney on intellectual property and patent law: “By the time you realize that you are sitting on a million-dollar invention it will be too late to do anything about it.…Patent agents as a general rule tend to be very good at describing what it is that you as an inventor show up with.” What they tend to be much less good at is describing what your invention could be. They also frequently will use terms that are more concrete and limiting than would a patent attorney. Attorneys are taught the art of being hyper-specific, which is necessary at times, but also the art of being anything but specific.” “Gene Quinn.” IP Watchdog . n.d. https://www.ipwatchdog.com/people/gene-quinn-3/ Patents cannot be vague, but they can be written with just the right amount of specificity to protect against similar products that may arise and threaten your market share.
+
+Step 5: Develop a Prototype
+
+Developing a prototype can be the most fun or the most tedious part of inventing. Much of your attitude toward developing a prototype depends on available resources, technology, and expertise. In this text, we reference the concept of the lean startup from time to time. In the lean startup model, the prototype is most often an MVP. As we saw earlier, an MVP is a version of your invention that may not be polished or complete in terms of how you envisioned it, but it functions well enough and looks good enough that you can begin to market it with reasonable hopes that it will be adopted. For other inventions, you may need to build a more advanced prototype. This requires serious investment capital, but the payoff is that users will interact with a version of the product that looks and functions more like what you had in mind during your ideation phase. As an inventor, you are responsible for establishing quality control minimums for your product. You may have to compromise on your vision, but you should not compromise on basic functionality or basic levels of quality in materials.
+
+You have many options at the prototype development stage. You can build the prototype yourself or with a small team. You can partner with design/invention firms that specialize in helping inventors create, but you must be very careful and involve your legal representation when working with such firms to be sure that you maintain the patents and other rights to your invention. Many inventors have partnered with such firms only to see their intellectual property stolen. Another option is to get funding for your invention on Kickstarter or some other crowdfunding site, but again you must beware that establishing such a campaign puts your idea in the public sphere. “Copycatters are monitoring crowdfunding platforms like Kickstarter and watching for trendy products to go viral,” according to Amedeo Ferraro , an intellectual property attorney. Jennifer Schlesinger, Andrea Day, Bianca Fortis, Eunice Yoon, and Lilian Wu. “How One Entrepreneur’s American Dream Turned into a Copycat Nightmare.” CNBC . April 30, 2019. https://www.cnbc.com/2019/04/30/how-one-entrepreneurs-american-dream-turned-into-a-copycat-nightmare.html Competing companies, particularly in foreign markets, actively scout Kickstarter and similar platforms for new ideas that they can manufacture and bring to market before your crowdfunding project has run its course. Perhaps most chilling is this comment regarding legal protections that do not function, even when inventors take precautions to protect their intellectual property when working with some Chinese firms: “But even with these protections, there’s no guarantee that you can stop someone from copycatting your product. [One U.S. intellectual property lawyer] said that the problem lies not in China’s courts but enforcing rulings. Winning a case against one factory is relatively easy. But suing every factory and winning is expensive and time consuming.” Josh Horwitz. “Your Brilliant Kickstarter Idea Could Be on Sale in China before You’ve Even Finished Funding It.” Quartz . October 17, 2016. https://qz.com/771727/chinas-factories-in-shenzhen-can-copy-products-at-breakneck-speed-and-its-time-for-the-rest-of-the-world-to-get-over-it/ For this reason, some inventors prefer to start small and local, if possible. It can be better for them to start with a trusted team striving for a small profit and a good market position than to see the market flooded with copycat products.
+
+Summary
+
+Whether an entrepreneur has innate creativity or not, practice can help improve creative efforts. One practice model includes preparation, incubation, insight, evaluation, and elaboration. Entrepreneurs can use their creativity to solve problems and innovate. However, innovators strive to anticipate and prevent problems, rather than react to them. The innovation pyramid begins with problem solving at the base, moving up to prevention, then continuous improvement, and finally directing the future of an industry. Innovative products are DICEE: They are deep, indulgent, complete, elegant, and emotive.
+
+Building and fostering your own creativity often involves linear and nonlinear thinking. Models are available that help develop inventions, such as Sourcify.com’s five steps: Educate yourself, stay organized, conduct market research, conduct patent research, and develop a prototype. This model has guidelines for working with teams as well. These models allow you to apply your knowledge of creativity, innovation, and invention in an entrepreneurial context. Seek inspiration from inventors who have come before and learn from the modes of thought and models of practice that guide inventors today.
+
+Review Questions
+
+The model for building ________ also includes steps for team building, suggesting that the most complex developments require more than the lone mad scientist in a lab, despite what is often depicted in popular culture.
+
+creativity in an individual
+
+innovations
+
+inventions
+
+Problem solving is part of but not the entire model for building innovations. True or False?
+
+true
+
+false
+
+DICEE is a model for ________ that focuses on going beyond problem solving to get at the underlying qualities of what makes certain new products “sticky” in ways that make people true fans.
+
+creativity in practice
+
+innovative products
+
+inventions
+
+building creative teams
+
+Discussion Questions
+
+What makes a model for creativity necessary? Isn’t creativity the opposite or the absence of structure?
+
+Why does the model for innovation stress that it does not end with problem solving?
+
+Why does the section on invention focus so much on building a team? Aren’t most inventors and truly creative people famous for working solo?
+
+Case Questions
+
+Read this article to prepare for answering this question: https://www.brookings.edu/blog/brookings-now/2018/05/23/artificial-intelligence-will-disrupt-the-future-of-work-are-we-ready/. (Brennan Hoban. “Artificial Intelligence Will Disrupt the Future of Work. Are We Ready?” Brookings. May 23, 2018.)
+
+Many signs point to growing automation across a variety of industries in the coming decades. In many cases, disruptive technologies will force people to innovate. Based on the DICEE innovation model, explain how humans will be needed on the design side of innovation to create human-centric products. In what ways can you create a career that is “disruption-proof”?
+
+Suggested Resources
+
+Additional information about product development: https://www.smartsheet.com/all-about-new-product-development-process
+
+A summary of various leadership styles and traits that are essential for a changing business environment: https://www.christinespeaks.com/management/demonstrate-dynamic-leadership
+
+minimum viable product (MVP) 
+early version or prototype of a product that may not be polished or complete but that functions well enough that you can begin to market it or test it with potential users 
+
+user interface 
+what the user sees and interacts with

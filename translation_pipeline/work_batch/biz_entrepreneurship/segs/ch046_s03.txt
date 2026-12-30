@@ -1,0 +1,117 @@
+This is a time for tough decisions: Should you continue working on the business, product, or project—or should you change? Is the company making progress toward its goals, or do the strategies need major adjustments? While measurable data, such as attribute likes and dislikes, or number of sign ups, are gathered during the measure stage, the lean startup process also has a component that is creative, intuitive, and visionary. Knowing when to change cannot be determined solely through number crunching. It also requires human judgment, which, when coupled with the build-measure-learn formula, can lift a company out of mediocrity.
+
+Ten Ways to Pivot
+
+Read this article from Forbes.com to see more examples of the kinds of pivots entrepreneurs can make: https://www.forbes.com/sites/martinzwilling/2011/09/16/top-10-ways-entrepreneurs-pivot-a-lean-startup/#3286d2422d2b.
+
+Which one(s) would be best for your current business project? Why?
+
+What product features would you have in place to ensure future growth without investing too much?
+
+If a business is not growing, it is shrinking or stagnating . Eric Ries, The Lean Startup (New York: Crown Business, 2011), 149–178 A pivot, just like in basketball, requires one foot down on the ground, and the other moving. This means that you keep what you have learned from customers as your grounding foot but test out a different direction in which to move. Here are examples of famous pivots:
+
+Twitter transformed into a social media giant from a company called Odeo , a broadcast platform that was initially created to transmit video, sound, and podcasts. However, Apple beat them by launching iTunes podcasting, and it didn’t make sense for the founders of the company to pursue that path, so they decided to create Twitter instead.
+
+PayPal (formerly Confinity ) allowed people to send electronic payments or “beam” payments from their Palm Pilots (first personal digital assistants created by Palm Computing ) as well as from other devices. At that time, PayPal users registered a card number, downloaded the beam application, and were able to make transfer payments from one device to another. As technology changed, it merged with X.com to become the preferred payment method on Ebay , helping the company go mainstream.
+
+Avon was created by a traveling book salesman who would add perfumes to his sales as perks for his woman customers. Eventually, he realized that women were more interested in the perfumes than the books, so he started a new business from a small office in New York.
+
+Fab.com , a design e-commerce website, was initially called Fabulis , and it started as a social media site to connect gay men. After the social media site failed, the co-founders took it into a new direction by selling their design picks for the best home goods, accessories, and clothing for everyone. Jason Nazar. “14 Famous Business Pivots.” Forbes . October 8, 2013. https://www.forbes.com/sites/jasonnazar/2013/10/08/14-famous-business-pivots/ 
+
+The Market for Experiences
+
+Since the 2009 recession, people have spent more on experiences like travel and dining, rather than goods. Instead of owning many products, people, especially Millennials and Gen Zers, are transforming many industries. They prefer to travel by Uber and have an Airbnb experience where places and people are more important than things. They would rather freelance than work for a corporation and are more likely to try new foods and entertainment instead of accumulating possessions. This market trend has led many large retailers to downsize or close all together. Smaller retailers have been hurt as well. However, online retailers, home stores, and grocery chains have remained largely immune to the changes in buying habits.
+
+If you were a specialty retailer that focused on selling sports clothing and gear, and had several regional stores around the country, how would you pivot your business to avoid slowing sales?
+
+Create a step-by-step list of your main strategies and how each would help avoid closing down your business.
+
+You may wonder, how many times can a company pivot? Ries likes to use a runway analogy: You must measure how long you have until your company can achieve its goals, and whether you fail to lift (burn through all your cash resources) or have a liftoff (generate sales, sign ups, add new customers). The runway can be calculated by taking the amount of cash that is in the bank and dividing that by how much is being spent or drained on that balance. So if your company has $550,000 in the bank, and it drains or burns $50,000 per month, then you have a projected time of 11 months (550,000/50,000). A way to slow down the cash drain—and to extend the runway—is to cut some costs or ask investors for additional cash. Eric Ries. The Lean Startup (New York: Crown Business, 2011), 160. 
+
+There are also different types of pivots for different needs. shows ten pivots an entrepreneur can make according to feedback.
+
+Types of Pivots Eric Ries. The Lean Startup (New York: Crown Business, 2011). 
+
+Pivot Strategy
+
+Description
+
+Zoom-in
+
+A product’s single feature becomes a whole product.
+
+Zoom-out
+
+This is the reverse of zoom-in. A single feature is not enough for a customer, so the product needs added features.
+
+Customer segment
+
+There is a need to change the customer segment, as the one studied is not representative of who will buy the product at a larger scale.
+
+Customer need
+
+Feedback from customers shows that the problem solved is not important. The product needs to be repositioned, or a new product needs to be created to solve a real problem.
+
+Platform
+
+A change from an application to a platform or the other way around is needed. Startups usually begin with what is called a “killer app” for their platform, which later becomes a way for third parties to create their own products.
+
+Business architecture
+
+This is a change from high margin, low volume to low margin, high volume. This happens in business-to-business (B2B) and business-to-customer (B2C), respectively.
+
+Value capture
+
+These are changes in monetization or capturing value (raising capital).
+
+Engine of growth
+
+A startup changes its engine of growth (sticky, paid, or viral paid growth models for revenue). Usually, the company requires a change in the way it collects revenue.
+
+Channel
+
+Distribution channels are changed when the product requires faster or broader alternatives to reach consumers. The Internet has become a great disruptor of channels.
+
+Technology
+
+Sometimes achieving a solution that serves an existing customer through cheaper means occurs when other technology is used (new production equipment, new software, etc.). This is more common with established businesses.
+
+Eric Ries outlines these ten pivot strategies in The Lean Startup . 
+
+Nintendo
+
+Nintendo could have gone sour in the gaming world had it not made a fateful pivot at a stark time. Created in 1889 (surprising, right?) in Kyoto, Japan, Nintendo manufactured “hanafuda,” or flower cards (pictured in ) (a) used to play card games. It was humming along until the card game industry started to decline in the 1960s. Fusajiro Yamauchi , founder of Nintendo, tried to move into other markets by also providing hotel and taxi services. These pivots proved unsuccessful choices, and Nintendo almost closed its doors. However, it continued to manufacture its cards, which now had a plastic coating, and, thanks to a deal with Disney , had moved into the character cards market.
+
+Still, the company hobbled along until, thankfully, one of the line assembly engineers created a device that would reboot sales. He designed a toy called the Ultra Hand, which children could manipulate to reach objects far and away. After successfully selling a million units, the company rebranded itself as Nintendo Games and entered the growing toy market.
+
+Their foray into video games found its first success with the release of the Color TV Block Breaker game in 1977 (pictured in (b) ). In 1981, when technology was changing the gaming industry, Nintendo created Donkey Kong, and later in the 1980s, Mario Brothers. Thanks to this great pivot, Nintendo is now worth over $22 billion and continues to thrive as one of the top gaming companies in the world. Mary McCoy. “5 Cases of Companies That Successfully Pivoted Business Models.” Continuum . July 21, 2015. https://www.continuum.net/blog/5-cases-of-companies-that-successfully-pivoted-business-models 
+
+Summary
+
+There is no such thing as launching a perfect business. A startup requires time to clarify its identity, market, product, and business model through the build-measure-learn loop, which requires businesses to describe or build a prototype of a product, ask for feedback from potential and actual early customers, measure their responses, and learn from that feedback and make changes to improve the product to something customers want. Older companies usually have a more stable and developed set of strategies because they have been in business for a while, but even they have opportunities to innovate and grow. The lean startup method provides an opportunity for companies to approach management in a measurable and provable way. Customer feedback allows the companies to make iterations and pivots that are necessary to get back on the right track. Pitching to investors can yield better results when using the lean approach, because investors like to see experience-gained data. The lean startup method is a tested way for new and old companies to stay in business and operate, even when there is a lot of uncertainty.
+
+Review Questions
+
+What is pivoting?
+
+How is pitching different in the lean startup method?
+
+What is the lean startup process?
+
+What are some examples of an MVP?
+
+Discussion Questions
+
+Find an example of a video of a lean pitch online. What, in your opinion, makes it successful?
+
+Find a company that has made a pivot and explain why the pivot worked.
+
+If you were starting a business and had to create an MVP, what would that MVP be?
+
+Are there any downsides to the lean startup method? If so, what might they be and what sorts of products or companies might fall prey to them?
+
+If you were conducting a lean pitch to investors, which steps of the pitch would you find most difficult and why?
+
+Case Questions
+
+A friend recently heard that you won a pitching competition and she would like you to help her with her business pitch to investors. She started a company called “Fit for You,” a prosthetics company for children and adults that is using the latest materials and technology to help people live better lives. She has been in business for a year, and she uses lean methodology to innovate and create better products, but she needs capital to buy additional equipment to meet demand. She has determined that investors would be the best funding source for her needs. What should she focus on in a five-minute lean pitch to investors to secure the $120,000 for additional equipment?

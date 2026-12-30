@@ -1,0 +1,119 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Identify common frameworks used to shape an entrepreneurial venture
+
+Compare how some frameworks better fit certain venture types
+
+Define an action plan and identify tools available for creating an action plan
+
+Describe some common types of entrepreneurs
+
+In designing a venture that is sustainable or capable of being self-funded, it is helpful to use specific tools to manage information. One such tool is a framework —a structure or outlined process that can be used to accomplish entrepreneurial goals through problem solving, idea generation and validation, and brainstorming.
+
+Selecting a Framework
+
+You can choose any of several popular frameworks to help with the design and integration of your business experience and entrepreneurial thinking. The most widely used frameworks that have been developed as integrative tools to support entrepreneurial thinking include:
+
+Business Model Canvas (BMC) offers a simple, one-page tool used to design an innovative business model that can be presented to key stakeholders ( ). The business model canvas is discussed more fully in Business Model and Plan .
+
+Lean Strategy Canvas is a spinoff of the BMC that introduces a potential customer feedback loop for continuous product or idea improvement to meet the market’s needs ( ). The lean strategy canvas is discussed more fully in Launch for Growth to Success .
+
+Design Thinking Process supports a systematic, logical approach for addressing and solving problems with multiple solutions ( ). Design thinking was first applied in relation to STEM fields—science, technology, engineering, and mathematics. Due to the success of this process, design thinking has become popular in many other areas.
+
+Design thinking approaches problem solving or the creation of a new venture from the perspective of the customer. For example, Amazon provides easy-to-open packages after observing the challenges customers had in opening the delivered products. Design thinking is covered in greater detail in Problem Solving and Need Recognition Techniques with applications to starting an entrepreneurial venture, product design, and improvements to existing products.
+
+Four Lenses Strategic Framework is used for the development of social enterprises; assesses four strategic areas (stakeholder engagement, resource mobilization, knowledge development, and culture management) to address a social problem and provide sustainable social impact ( ).
+
+The typical application of each framework is shown in . The process of selecting the most appropriate framework for your entrepreneurial interests might help you understand how to develop your idea. We recommend that you try all four frameworks before selecting one. Even though each framework is identified for a general class of venture, each one provides a different perspective for developing your venture.
+
+Frameworks
+
+Framework
+
+Description
+
+Typical Use
+
+Business Model Canvas
+
+A one-page tool that maps out nine basic building blocks that are necessary for a successful business model
+
+Helps prepare a sustainable business model
+
+Lean Startup
+
+Outlines a quick feedback loop through customer input
+
+Used for fast-paced industries and quick idea validation
+
+Design Thinking Process
+
+Outlines a systematic, results-oriented process to address and solve problems
+
+Used for the development of STEM fields with expansion into entrepreneurial ventures, products, and processes; applicable to all areas
+
+Four Lenses Strategic Framework
+
+A practitioner-driven model that considers four perspectives to support and develop a client-focused ecosystem
+
+Used for the development of social ventures
+
+Applying the Framework through an Action Plan
+
+At some point during your venture development process, it becomes critical to capture your thoughts and intentions in a meaningful and productive way. Creating a customized action plan —an organized, step-by-step outline or guide that pulls together the ideas, thoughts, and key steps necessary to help set the stage for entrepreneurial success—at an early stage will make the entrepreneurial process much smoother and potentially more successful in the long run. Applying an appropriate framework will provide you with a visible, tangible, strong foundation for your future venture. In completing the framework, you should identify gaps as well as ideas for further development, then add both to your action plan. Just as you can choose from several types of frameworks, you can apply any of a variety of action plans. This section introduces some widely used action-planning tools but is not exhaustive. These selected action plans are presented as a way to jumpstart your thinking for the venture creation process.
+
+Action Plans
+
+You may have heard stories about potential entrepreneurs who hesitated to start a venture, largely out of fear of creating a business plan. Historically, business plan creation has required significant amounts of time, resources, and research. Although business plans are still enormously valuable (and are discussed in depth in Business Model and Plan ), some useful business-plan-like tools have emerged: These are essentially variations on the development, content, and structure of a traditional business plan or one of its components. One other concern about business plans is how entrepreneurs use them once they are completed. In many cases, when the venture is launched, the entrepreneurial team discovers that the business plan does not reflect the realities that the team faces. A wide range of variables can often negate the value of the business plan. The true benefit of completing the business plan is that it forces the entrepreneurial team to think through their decisions as reflected in the plan. Even if the venture and the business plan change, the process of creating the business plan encourages critical thinking and improved decisions. In real time, you will need to make changes to your business plan and your venture. Throughout the venture’s life span, you should continue your background research and projections to adapt the business plan.
+
+Unlike with the business plan, the purpose of an action plan is to pull together the ideas, thoughts, and actions necessary to help you set the stage for entrepreneurial success. Consider what kind of action plan you need to prepare a holiday meal. We have a vision of the end result—friends and family gathered together to share a delicious, festive meal. We will need to select the right location for the holiday meal, identify the guests to invite, and create a financial budget for the related costs of the holiday meal. Then we would need to create our action plan—similar to a business plan—to identify what actions are necessary to support the event. In our action plan, we would include inviting guests to the event, drawing up a menu and a grocery list, designing a timeline to ensure that all the dishes of the holiday meal are completed in the correct sequence: We want all the food to be ready at the right time. Our action plan would also include the clean-up process and any after-dinner activities that we want at our event. As you can see, both the business plan and the action plan are necessary for success.
+
+Once you select a framework and an action plan, you have the basic tools and information you need to outline the path of your venture . The framework offers a big picture of what you want to create and the resources required for that goal, whereas the action plan provides you with concrete actions for starting along your entrepreneurial path and, later, for supporting the business plan.
+
+Action plans can also result from using the tools listed in . These tools can help you visualize the process necessary to reach your end goal by clarifying the necessary actions. They are also tangible guidelines for innovating, exploring, and creating solutions to entrepreneurial problems or opportunities. You might also use your action plan to get “unstuck” during any challenging phase of the entrepreneurial process. One word of caution regarding these tools: You need to use them to get results. So be sure you are realistic about your interests, abilities, and availability when you create your plans. For example, wireframing is a technique for webpage design used early in the development process in which content, layout, and functionality are identified prior to the actual creation of the webpage. Coincidentally, this is another application of design thinking through the focus on the end user’s interaction with the website. As you can see from this example, searching for popular tools used within specific industries will provide you with support in building your framework. provides a few examples of action planning tools that are used to delve into the specific topic.
+
+Action Plan Support Tools
+
+Tool
+
+Description
+
+Use
+
+Vision or Dream Board
+
+A visual tool to present the ideal situation that you are working towards achieving
+
+Wireframing
+
+Storyboard
+
+A scene-by-scene visual of the activity process from start to finish
+
+Downloading method (IDEO)
+
+Mind map
+
+A visual tool that assists with categorizing brainstorming types of ideas
+
+Brainstorming
+
+Hypothesis
+
+A proposition or statement as a basis for further testing or investigating
+
+Interviewing
+
+Logic Map
+
+Visual representation of relationships between various components or variables
+
+Questionnaires
+
+The action plan support tools presented in are a sample list of representative tools that are useful in motivating, inspiring, identifying, and clarifying needed actions. This list is not exhaustive; if you have something that works for you, then use it. Several apps are also available to help you capture ideas to create action plans, as shown in the Suggested Resources . The idea is to find and use a visual or tangible tool that inspires you to get focused, organized, and committed to taking the actions necessary to turn your entrepreneurial dream into a reality. Let’s say you know that you want to start a venture that helps people recover after some type of disaster. You could use one of these action plan support tools, such as a mind map , to help you brainstorm possible needs resulting from a disaster in a city ( ). You can categorize the ideas to help people and animals, or to repair the city’s infrastructure. After completing the mind map, you would then consider which areas fit your interests, passions, and skills. From this point, you could identify the type of venture you want to create and the necessary actions to move forward with your idea. Using these types of tools assists in identifying actions that need to be addressed in your action plan.
+
+Types of Entrepreneurs
+
+Recall from The Entrepreneurial Perspective that for some people, the entrepreneurial pathway is clear cut and logical. For example, a career in a biomedical lab may involve research and clinical trials that lead to patent applications for a product to sell in the marketplace, leading to a new venture. Others experience the entrepreneurial pathway through nontraditional methods, as when an unexpected opportunity arises. As the global marketplace continues to evolve, new entrepreneurial opportunities will open for individuals who are open to opportunities that build on creativity and innovation.

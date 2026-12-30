@@ -1,0 +1,62 @@
+Sometimes, small businesses are at a disadvantage due to size. We can see an example of this disadvantage in the field of agriculture. The cost of new agricultural equipment is very high, and land may be prohibitively expensive. These costs put small farms under pressure to compete by increasing the size of their operations. If you owned a small farm and were looking to expand, how could you use a joint venture?
+
+Summary
+
+Partnerships are a popular form of doing business. Within the structure of partnerships, there are multiple entities or structures. Making the choice can be rather complicated because an ill-informed choice could result in legal problems. Choices include a GP, LP, LLP, and LLLP, each with a different set of circumstances that might make it the right or wrong choice. The factors that would play a role in selecting which type of partnership to form include business purpose, management structure, taxation, and liability. In addition to partnerships, a related type of entity is a joint venture. Joint ventures can be combinations of two or more business entities that decide to come together for a limited period of time for a specified purpose.
+
+Review Questions
+
+Limited liability partnerships (LLPs) ________.
+
+are normally used for firms that consist of licensed professionals such as lawyers or accountants
+
+can be used for partnerships that sell services but not goods
+
+are used for firms that do business across state lines
+
+require that the stock be owned by fewer than 100 shareholders
+
+A joint venture ________.
+
+must be a corporation
+
+can choose to be any type of entity
+
+must be either a partnership or a C corporation
+
+None of these choices are correct
+
+General partners have what type of liability?
+
+limited
+
+joint and several
+
+joint only
+
+personal only
+
+Discussion Questions
+
+What are the choices of entities for operating as a group of engineers?
+
+How does a joint venture differ from the other business structures?
+
+Suggested Resources
+
+The IRS website has a clear explanation of partnerships with regard to taxation, regarding both income tax and employment/payroll taxes. You might find enough information here to help reduce the time you spend with a CPA, saving your company a lot of money: https://www.irs.gov/businesses/small-businesses-self-employed/partnerships
+
+general partnership 
+business created when two or more individuals or entities agree to work together to operate a business for profit 
+
+joint venture 
+temporary partnership in which two different enterprises combine for the purpose of mutual benefits such as sharing of expenses and to work toward shared goals and the associated potential revenue 
+
+limited liability partnership (LLP) 
+business arrangement for professional partnerships, such as law firms or accounting firms, in which partners are licensed professionals, with limited liability for financial obligations related to contracts or torts, but full liability for their own personal malpractice 
+
+limited partnership (LP) 
+business arrangement that has at least one general partner and one or more limited partners 
+
+partnership 
+business entity formed by two or more individuals, or partners, each of whom contributes something such as capital, equipment, or skills

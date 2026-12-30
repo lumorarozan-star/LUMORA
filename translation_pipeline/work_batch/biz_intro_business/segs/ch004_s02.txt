@@ -1,0 +1,62 @@
+Simon Kennedy, “Brexit Timeline: From the Referendum to Article 50,” Bloomberg, https://www.bloomberg.com, March 20, 2017; Ben Chu and Tamara Kovacevic, "Five Key Impacts of Brexit Five Years On," BBC , https://www.bbc.com/, January 30, 2025.
+
+The few factors of production owned by the government in a mixed economy include some public lands, the postal service, and some water resources. But the government is extensively involved in the economic system through taxing, spending, and welfare activities. The economy is also mixed in the sense that the country tries to achieve many social goals—income redistribution and retirement pensions, for example—that may not be attempted in purely capitalist systems.
+
+Macroeconomics and Microeconomics
+
+The state of the economy affects both people and businesses. Personal economic decisions involve deciding how and when to spend or save money for items such as education or leisure activities. Every business also operates within the economy. Based on their economic expectations, businesses decide what products to produce, how to price them, how many people to employ, how much to pay these employees, how much to expand the business, and so on.
+
+Economics has two main subareas. Macroeconomics is the study of the economy as a whole. It looks at aggregate data for large groups of people, companies, or products considered as a whole. In contrast, microeconomics focuses on individual parts of the economy, such as households or firms.
+
+Both macroeconomics and microeconomics offer a valuable outlook on the economy. For example, Toyota might use both to decide whether to introduce a new line of vehicles. The company would consider such macroeconomic factors as the national level of personal income, the unemployment rate, interest rates, fuel costs, and the national level of sales of new vehicles. From a microeconomic viewpoint, Toyota would judge consumer demand for new vehicles versus the existing supply, competing models, labor and material costs and availability, and current prices and sales incentives.
+
+Economics as a Circular Flow
+
+Another way to see how the sectors of the economy interact is to examine the circular flow of inputs and outputs among households, businesses, and governments as shown in . Let’s review the exchanges by following the middle ring of the diagram. Households provide inputs (natural resources, labor, capital, entrepreneurship, knowledge) to businesses, which convert these inputs into outputs (goods and services) for consumers. In return, households receive income from rent, wages, interest, and ownership profits (blue circle). Businesses receive revenue from consumer purchases of goods and services.
+
+The other important exchange in takes place between governments (federal, state, and local) and both households and businesses. Governments supply many types of publicly provided goods and services (highways, schools, police, courts, health services, unemployment insurance, social security) that benefit consumers and businesses. Government purchases from businesses also contribute to business revenues. When a construction firm repairs a local stretch of state highway, for example, government pays for the work. As the diagram shows, government receives taxes from households and businesses to complete the flow.
+
+Changes in one flow affect the others. If government raises taxes, households have less to spend on goods and services. Lower consumer spending causes businesses to reduce production, and economic activity declines; unemployment may rise. In contrast, cutting taxes can stimulate economic activity. Keep the circular flow in mind as we continue our study of economics. The way economic sectors interact will become more evident as we explore macroeconomics and microeconomics.
+
+What is economics, and how can you benefit from understanding basic economic concepts?
+
+Compare and contrast the world’s major economic systems. Why is capitalism growing, communism declining, and socialism still popular?
+
+What is the difference between macroeconomics and microeconomics?
+
+Summary of Learning Outcomes
+
+What are the primary features of the world’s economic systems, and how are the three sectors of the U.S. economy linked?
+
+Economics is the study of how individuals, businesses, and governments use scarce resources to produce and distribute goods and services. Today there is a global trend toward capitalism. Capitalism, also known as the private enterprise system, is based upon marketplace competition and private ownership of the factors of production. Competition leads to more diverse goods and services, keeps prices stable, and pushes businesses to become more efficient.
+
+In a communist economy, the government owns virtually all resources, and economic decision-making is done by central government planning. Governments have generally moved away from communism because it is inefficient and delivers a low standard of living. Socialism is another centralized economic system in which the basic industries are owned by the government or by the private sector under strong government control. Other industries may be privately owned. The state is also somewhat influential in determining the goals of business, the prices and selection of products, and the rights of workers. Most national economies today are a mix of socialism and capitalism.
+
+The two major areas in economics are macroeconomics, the study of the economy as a whole, and microeconomics, the study of households and firms. The individual, business, and government sectors of the economy are linked by a series of two-way flows. The government provides public goods and services to the other two sectors and receives income in the form of taxes. Changes in one flow affect the other sectors.
+
+capitalism 
+An economic system based on competition in the marketplace and private ownership of the factors of production (resources); also known as the private enterprise system.
+
+circular flow 
+The movement of inputs and outputs among households, businesses, and governments; a way of showing how the sectors of the economy interact.
+
+communism 
+An economic system characterized by government ownership of virtually all resources, government control of all markets, and economic decision-making by central government planning.
+
+economic system 
+The combination of policies, laws, and choices made by a nation’s government to establish the systems that determine what goods and services are produced and how they are allocated.
+
+economics 
+The study of how a society uses scarce resources to produce and distribute goods and services.
+
+macroeconomics 
+The subarea of economics that focuses on the economy as a whole by looking at aggregate data for large groups of people, companies, or products.
+
+microeconomics 
+The subarea of economics that focuses on individual parts of the economy, such as households or firms.
+
+mixed economies 
+Economies that combine several economic systems; for example, an economy where the government owns certain industries but others are owned by the private sector.
+
+socialism 
+An economic system in which the basic industries are owned either by the government itself or by the private sector under strong government control.

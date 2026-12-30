@@ -1,0 +1,52 @@
+Would it surprise you to know the origin of lean, in modern times, is considered to be Henry Ford’s production line? Although we don’t necessarily think of the creation of automobiles as an entrepreneurial venture in today’s world, Henry Ford was truly an entrepreneur for his time when the manufacture of automobiles was just beginning. Not only did he recognize the opportunity inherent in the sale of automobiles, he recognized the need to create an efficient process for automobile production that could decrease costs and, consequently, the selling price of the vehicle. As the first entrepreneur to join the use of interchangeable parts with moving conveyance to develop fabrication processes, Ford was able to turn over inventory in a very short time; however, Ford’s process could not deliver variety. In fact, Ford was quoted as saying of the Model T’s color, “You can have any color as long as it's black.” Diana T. Kurylko. “Model T Had Many Shades; Black Dried Fastest.” Automotive News . June 16, 2003. http://www.autonews.com/article/20030616/SUB/306160713/model-t-had-many-shades%3B-black-dried-fastest It had the fastest drying time; hence, it was the only color he used for a number of years.
+
+The Ford system was built around one static product. In the 1930s, when the market demanded product variety, the company was not set up to address this challenge. Kiichiro Toyoda ( ), the second president of Toyota Motor Corporation , visited the Ford plant in Michigan to learn more about their application of the assembly line concept. After observing, he proposed a new production system that would strive to “right size” equipment to better match tasks and the volume of work, as well as introducing quality assurance steps in each sequence of the work process. Toyoda’s approach shifted the focus from machinery to process, optimizing efficiency while maintaining quality.
+
+Summary
+
+Lean process is a systematic process for maximizing continuous improvement through minimizing surplus or unused material in the production of a current process. With origins in manufacturing, the lean process can be applied to internal organizational processes as well as external product development. Lean process uses observation, assessment and evaluation, and whiteboarding techniques to solve problems.
+
+Review Questions
+
+Observation is the phase in which entrepreneurs explore problems that requires solution. Which is not a step in this phase?
+
+talk to clients and conduct research for potential solution
+
+determine if change is needed
+
+experiment and analyze potential solution
+
+None of these options is correct.
+
+What are some advantages of the lean process?
+
+Discussion Questions
+
+What are some ways you can determine the true root cause of a problem and not just its symptoms?
+
+What are the best ways to implement lean thinking in your company?
+
+Suggested Resource
+
+Lean Enterprise Institute: https://www.lean.org/WhatsLean/
+
+assessment 
+lean problem-solving process phase in which the entrepreneur experiments and analyzes the potential process and its capabilities 
+
+evaluation 
+lean problem-solving process phase in which behaviors are analyzed to assess success 
+
+external environment 
+outside the enterprise and encompasses customers, industry trends, and competition 
+
+internal environment 
+comprises the factors inside the enterprise, such as employees, and internal practices and processes 
+
+lean process 
+systematic process for the maximizing of continuous improvement and the minimization of surplus or unused material in the production of a process 
+
+observation 
+lean problem-solving process phase in which the entrepreneur studies the challenge and notes all facets of the challenge requiring solution 
+
+whiteboarding 
+type of graphing that permits the entrepreneur to plot each step in a process to build comprehension and detailing of the process

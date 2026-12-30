@@ -1,0 +1,63 @@
+Learning Objectives
+
+By the end of this section, you will be able to:
+
+Distinguish between tangible and intangible resources
+
+Determine the venture’s tangible and intangible resource needs and how to attain them
+
+Describe the various funding resources available to entrepreneurs and discuss the pros and cons of each
+
+You have learned about many opportunities for entrepreneurs to explore and the processes that ensure their success. This discussion focuses on the various resources that entrepreneurs need to start, maintain, and grow an enterprise, and, in general, how to procure those assets. Many entrepreneurs make the mistake of moving forward in their business endeavor without taking enough time to research their industry and determine what resources are required to help their business not only get off to a positive start but also the resources needed for its continued operation. Entrepreneurial Marketing and Sales covered primary and secondary sources of information and how to make use of the information gleaned from them for marketing purposes. Much of that research also applies to questions surrounding resource allocation. But before we delve into allocation, let’s examine the general categories of resources needed in just about every new venture: tangible, intangible, and financial.
+
+Tangible Resources
+
+As you can imagine, resources needed for the enterprise are varied and can have different attributes. These assets are essential in the operation of the business enterprise. Assets (see Entrepreneurial Finance and Accounting ) are property or resources that create a benefit to the person (or company) who owns them. They can be tangible or intangible. Tangible resources are assets that have a physical form. They can be seen, touched, and felt. Tangible resources differ between product-based and service-based businesses. A product-based business uses tangible resources in the production of goods sold to customers, such as raw materials, land, facilities, buildings, machinery, computers, supplies, and vehicles. The warehouse shown in ( ) would be considered a tangible resource for a tire (product-based) company.
+
+Tangible resources for a service-based business include buildings such as a doctor’s office, bank, movie theater, amusement park, retail store, or restaurant, which are enterprises that include both products and services ( ). Facilities and resources that the business needs to provide its services and run operations may include computers, office equipment, furniture, and technological resources. As shows, the equipment and décor need to be taken into consideration because they becomes part of the product offerings, even if the core product is a service.
+
+Place of Operation
+
+Your facility needs will depend on the type of product or service you are offering and vary in scope from office space to a food truck to a manufacturing facility to a storefront for sales. Knowing the limit of your budget (discussed in the next section) should help you focus on locations that you can afford. Experts recommend that you allocate only a certain percentage of your sales to your lease or purchase; some businesses use industry averages as guidelines. Factors to assess are location, visibility, foot traffic (how many potential customers walk by), how well the building has been maintained, the maintenance it will need in the future, how long you would want to stay in that location, and the insurance, property tax, and renovation costs, or the cost to build a new building. One approach is to make an assessment of your sales per square foot and compare those to sales of similar companies in the same industry or market. These data can be found through local commercial realtor offices, city or county government offices, and local associations.
+
+Machinery/Equipment
+
+Machinery and equipment are critical assets to helping launch a business. For service businesses, such as restaurants, dry cleaners, print shops, etc., the equipment can be expensive. In recent years, however, a larger reseller market has emerged for many types of equipment that are still serviceable. It is important for tax purposes to report the current asset value of used equipment and have an accountant confirm its useful life for your income statement and tax returns. (See Business Structure Options: Legal, Tax, and Risk Issues for more information.)
+
+For companies that manufacture products, you may have to order customized tooling and assembly equipment. Again, if you must acquire new equipment, you will need to understand what its useful life is and determine whether you must procure or acquire the equipment from a supplier who charges a “ piece price ” on top of each component or finished product they supply to you. If you choose this second approach, your supplier may insist on a long-term manufacturing agreement to manage their risk.
+
+Vehicles
+
+For some businesses, vehicles are necessary equipment to run day-to-day operations. You can use your own, which can be cost effective, or you can purchase or lease one. If purchasing a used vehicle, it is best to check the Kelley Blue Book (www.kbb.com), a reference guide that lists market prices, before purchasing it from a dealership; make sure that there are no defects or negotiate a lower price if you find them; and make sure to secure documentation on warranties. Other reliable valuation sources are carfax.com, nada.com, and edumunds.com.
+
+Many small business owners are undecided as to whether buying or leasing a business vehicle nets better benefits. Let’s assume for the purposes of this discussion that the vehicle is primarily a business vehicle and is not used a majority of the time for personal use. Relevant considerations include both tax and cost-related issues.
+
+One difference between the purchase and lease of the vehicle relates to the tax deduction for depreciation. When you own a business vehicle, you can deduct a depreciation value over the life of the vehicle. Generally, you are not eligible to deduct depreciation on a leased vehicle. However, there is a corresponding difference with regard to the deductibility of monthly payments. With a leased vehicle, the monthly lease payments are tax deductible, whereas if the vehicle is purchased with a car loan, only the interest on the car loan is deductible as a business expense. Ultimately, the decision to lease or buy is one that an entrepreneur should make in concert with a tax advisor.
+
+There are also useful online calculators that can help small entrepreneurs explore the pros and cons of leasing versus buying a vehicle to inform these important business decisions.
+
+Technology
+
+No matter what business you are in, you must invest in technology to support your day-to-day operations. This typically includes computers and software, as well as Internet service and intranet/network functionality. The following list includes most of the basic investments you will need to make for your business:
+
+Computers: Laptops, desktops, and tablets are an obvious necessity for day-to-day tasks, communication, and even production of products or services. Think about the performance and attributes needed to operate the business for insight about what brand and quality to buy. A good operating system that can process calculations and requests faster can make your business operations smoother and more efficient.
+
+Internet: Every business must have strong and reliable Internet service to ensure connectivity of computers, routers, and peripherals. Communication in today’s environment cannot happen without this technology, and there are many providers that have good packages for businesses to get the bandwidth necessary to operate a business and/or to provide connectivity to customers.
+
+Router: If you are using multiple computers, laptops, and printers that need to be connected to each other, you will need a wireless router. A wireless router will help you keep documents and printers accessible from anywhere in your office, even if it’s a small home office. You can also have a hard-wired router, which blocks outside signal interference.
+
+Printer: Most businesses need a good quality printer for printing documents, marketing materials, and forms. Most printers now use color ink and come with the ability to scan and copy documents. They also vary in quality, so you will need to consider your printing needs and the costs of toner/ink to determine the level of quality you need.
+
+Server: If you need to store and retrieve data—such as customer profiles, emails, and sales information—you will likely need a server. The server is a hardware system with software that performs various functions that cannot be done from one computer.
+
+Cloud computing: Cloud services have emerged as a cost-effective way to process, store, and use data for company operations. Rather than host your data and systems on your own hardware services, many large companies like Amazon , Verizon , and Microsoft offer web services hosted on a network of computers. This option provides ongoing data integrity and security, while lowering the cost of IT services and equipment.
+
+Software: There are many software applications and tools that are essential for business operations. These tools support day-to-day tasks. Common software needs include accounting and billing software like QuickBooks , customer relationship management tools such as Salesforce or Marketo , word processing and spreadsheet software like Microsoft Word and Microsoft Excel , presentation software such as Microsoft PowerPoint , diagram tools like Draw.io , email marketing tools like Constant Contact or Mail Chimp , file management systems like Dropbox , online phone/meeting apps like Skype and Zoom , social media management systems such as Hootsuite , project management tools like Bootcamp , and more. Some of these tools are free. Others carry a cost but may have free trial periods if you need to test them before investing. Most offer easy subscription payment schedules that can be set up monthly or yearly, and include ongoing software updates.
+
+Supplies
+
+There are many other supplies needed to operate the business, mostly basic items that you might take for granted but that need to be expensed: paper, toner, files, staplers, writing utensils, cleaners, and so on. You will likely need basic office furniture too. You may also want to invest in certain amenities that create a working environment and set the stage for your envisioned company culture—whether that’s a coffeemaker, a dartboard in a break area, or whiteboards for meetings and brainstorming.
+
+Licenses and Permits
+
+What types of licenses might be required to operate your business? You may need a basic business license or permit provided by the government for the business to be valid, such as registering as an LLC, partnership, or company ( Business Structure Options: Legal, Tax, and Risk Issues discusses these business structures in more depth). These licenses let the government know what kind of activities the business performs and ensure taxes are collected properly. They also make your business a legal entity and prove that it exists in case you need funding or permits. Some businesses require a sales tax license for products and services, whether they are tangible or digital.
