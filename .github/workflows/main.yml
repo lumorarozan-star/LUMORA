@@ -1,4 +1,5 @@
-name: Build LUMORA Android APK
+
+name: Build LUMORA Android Release APK
 
 on:
   workflow_dispatch:
@@ -12,7 +13,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build LUMORA APK
+    name: Build LUMORA Release APK
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
@@ -53,7 +54,7 @@ jobs:
             fi
           done
 
-      - name: Create debug.keystore Where LUMORA Expects It
+      - name: Create Keystore Where LUMORA Expects It
         shell: bash
         run: |
           set -e
@@ -69,35 +70,51 @@ jobs:
               -validity 10000 \
               -dname "CN=Android Debug,O=Android,C=US"
           fi
-          ls -la "$KEYSTORE_PATH"
 
       - name: Grant Gradle Permission
         run: chmod +x "$ANDROID_ROOT/gradlew"
 
-      - name: Build LUMORA Debug APK
+      - name: Build LUMORA Release APK
         shell: bash
         run: |
           set -e
           cd "$ANDROID_ROOT"
-          ./gradlew --no-daemon --stacktrace assembleDebug -x processDebugGoogleServices
+          ./gradlew --no-daemon --stacktrace assembleRelease -x processReleaseGoogleServices
 
-      - name: Verify APK Files
+      - name: Verify Release APK Files
         shell: bash
         run: |
           set -e
-          APK_COUNT=$(find "$ANDROID_ROOT" -type f -path '*/build/outputs/apk/*/*.apk' | wc -l)
-          echo "Generated APK count: $APK_COUNT"
-          if [ "$APK_COUNT" -eq 0 ]; then
-            echo "::error::Build finished but no APK was generated."
+          OUTPUT="$RUNNER_TEMP/lumora-release-apks"
+          mkdir -p "$OUTPUT"
+
+          COUNT=0
+
+          while IFS= read -r APK; do
+            case "$APK" in
+              */build/outputs/apk/*release*/*.apk)
+                cp "$APK" "$OUTPUT/"
+                COUNT=$((COUNT + 1))
+                ;;
+            esac
+          done < <(find "$ANDROID_ROOT" -type f -path '*/build/outputs/apk/*' -name '*.apk')
+
+          echo "Release APK count: $COUNT"
+
+          if [ "$COUNT" -eq 0 ]; then
+            echo "::error::No Release APK generated."
             exit 1
           fi
-          find "$ANDROID_ROOT" -type f -path '*/build/outputs/apk/*/*.apk' -exec ls -lh {} \;
 
-      - name: Upload LUMORA APK
+          ls -lh "$OUTPUT"
+
+          echo "APK_OUTPUT=$OUTPUT" >> "$GITHUB_ENV"
+
+      - name: Upload LUMORA Release APK
         uses: actions/upload-artifact@v4
         with:
-          name: LUMORA-debug-APKs
-          path: '**/build/outputs/apk/**/*.apk'
+          name: LUMORA-release-APKs
+          path: ${{ env.APK_OUTPUT }}/*.apk
           if-no-files-found: error
           compression-level: 1
           retention-days: 14
