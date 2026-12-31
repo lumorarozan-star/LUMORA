@@ -175,7 +175,7 @@ fun AdminBookEditorScreen(
         }
     }
 
-    val isBusy = uiState.isBusyImporting && uiState.busyBookId == stableBookId
+    val isBusy = false
     val chapterCount = uiState.chapterCountFor(stableBookId)
     val previewBook = existing ?: buildBookEntity()
 
