@@ -34,29 +34,25 @@ jobs:
       - name: Setup Gradle cache
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Create runner-only test keystore at expected path
+      - name: Build Release APK (CI test signing bypass)
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: |
-          # Generates a temporary test-only keystore only inside the CI runner (not committed)
-          # so Gradle's release signingConfig validation passes for phone testing.
-          KEYSTORE_FILE="my-upload-key.jks"
-          if [ ! -f "$KEYSTORE_FILE" ]; then
-            keytool -genkeypair -v \
-              -keystore "$KEYSTORE_FILE" \
-              -storetype JKS \
-              -alias upload \
-              -keyalg RSA \
-              -keysize 2048 \
-              -validity 30 \
-              -storepass android \
-              -keypass android \
-              -dname "CN=LUMORA Test, OU=Test, O=ROZAN, L=NA, S=NA, C=IN"
-          fi
-          ls -lh "$KEYSTORE_FILE"
-
-      - name: Build Release APK
-        working-directory: ${{ steps.locate.outputs.project_dir }}
-        run: ./gradlew --stacktrace assembleRelease
+          INIT_SCRIPT="$RUNNER_TEMP/ci-release-test.init.gradle"
+          cat <<'EOF' > "$INIT_SCRIPT"
+          gradle.beforeProject { project ->
+            if (project.name == 'app') {
+              project.plugins.withId('com.android.application') {
+                def androidExt = project.extensions.findByName('android')
+                if (androidExt != null) {
+                  androidExt.buildTypes.matching { it.name == 'release' }.all { bt ->
+                    bt.signingConfig = null
+                  }
+                }
+              }
+            }
+          }
+          EOF
+          ./gradlew --init-script "$INIT_SCRIPT" --stacktrace assembleRelease
 
       - name: Verify and sign test Release APK for Android install
         id: sign_test
@@ -79,6 +75,18 @@ jobs:
           ZIPALIGN="$BUILD_TOOLS_DIR/zipalign"
           APKSIGNER="$BUILD_TOOLS_DIR/apksigner"
 
+          TEST_KS="$RUNNER_TEMP/lumora-test.keystore"
+          keytool -genkeypair -v \
+            -keystore "$TEST_KS" \
+            -storetype JKS \
+            -alias lumora_test \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 30 \
+            -storepass testpass123 \
+            -keypass testpass123 \
+            -dname "CN=LUMORA Test, OU=Test, O=ROZAN, L=NA, S=NA, C=IN"
+
           ALIGNED_APK="$RUNNER_TEMP/LUMORA-test-release-aligned.apk"
           SIGNED_APK="$RUNNER_TEMP/LUMORA-test-release-signed.apk"
 
@@ -90,10 +98,10 @@ jobs:
 
           if [ -x "$APKSIGNER" ]; then
             "$APKSIGNER" sign \
-              --ks "my-upload-key.jks" \
-              --ks-key-alias upload \
-              --ks-pass pass:android \
-              --key-pass pass:android \
+              --ks "$TEST_KS" \
+              --ks-key-alias lumora_test \
+              --ks-pass pass:testpass123 \
+              --key-pass pass:testpass123 \
               --out "$SIGNED_APK" \
               "$ALIGNED_APK"
             FINAL_APK="$SIGNED_APK"
