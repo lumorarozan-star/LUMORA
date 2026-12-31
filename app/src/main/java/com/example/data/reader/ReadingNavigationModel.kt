@@ -29,7 +29,7 @@ data class ReadingUnitSpec(
 
 /**
  * Resolves exact traditional terminology and structural groups for every book in LUMORA:
- * - Holy Quran (Surah), Tafsir Ibn Kathir (Commentary Section / Surah)
+ * - Holy Quran (Surah), Tazkirul Quran & Al-Mukhtasar (Commentary Section / Surah)
  * - Holy Bible (Biblical Chapter / Book of the Bible)
  * - Torah (Chapter / Five Books of Moses)
  * - Bhagavad Gita (Adhyaya)
@@ -62,7 +62,7 @@ object ReadingNavigationResolver {
                 nextLabel = "Next Surah",
                 browseLabel = "Browse Surahs",
             )
-            scriptureId.startsWith("tafsir_ibn_kathir") -> ReadingUnitSpec(
+            scriptureId.startsWith("tazkirul_quran") || scriptureId.startsWith("al_mukhtasar") -> ReadingUnitSpec(
                 wholeModeTitle = "Whole Section Swipe",
                 unitSingular = "Section",
                 unitPlural = "Sections",
@@ -307,8 +307,8 @@ object ReadingNavigationResolver {
                 val parts = t.split(" · ")
                 if (parts.size >= 2) "${parts[0]} · ${parts[1]}" else t
             }
-            scriptureId.startsWith("tafsir_ibn_kathir") -> {
-                // e.g. "سورة الفاتحة (Al-Fatihah) — الآية 1" -> "سورة الفاتحة (Al-Fatihah)"
+            scriptureId.startsWith("tazkirul_quran") || scriptureId.startsWith("al_mukhtasar") -> {
+                // e.g. "Surah 1. Al-Fatihah (अल-फ़ातिहा) — Ayah 1" -> "Surah 1. Al-Fatihah (अल-फ़ातिहा)"
                 t.substringBefore(" — ").trim().ifEmpty { t }
             }
             else -> t

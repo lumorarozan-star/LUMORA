@@ -144,8 +144,10 @@ class UniversalBookSearchTest {
         assertEquals(listOf("pi", "hi", "en"), byId["buddhism"]!!.availableEditions.map { it.languageCode })
         assertEquals(listOf("he", "hi", "en"), byId["judaism"]!!.availableEditions.map { it.languageCode })
 
-        val tafsir = religiousRepository.getCompanionBookById("tafsir_ibn_kathir")!!
-        assertEquals(listOf("ar", "ur"), tafsir.editions.filter { it.available }.map { it.languageCode })
+        val tafsir = religiousRepository.getCompanionBookById("tazkirul_quran")!!
+        assertEquals(listOf("en"), tafsir.editions.filter { it.available }.map { it.languageCode })
+        val mukhtasar = religiousRepository.getCompanionBookById("al_mukhtasar")!!
+        assertEquals(listOf("hi"), mukhtasar.editions.filter { it.available }.map { it.languageCode })
     }
 
     @Test
@@ -221,7 +223,7 @@ class UniversalBookSearchTest {
     }
 
     @Test
-    fun `smart search works in bhagavad gita dhammapada torah and tafsir ibn kathir`() = runBlocking {
+    fun `smart search works in bhagavad gita dhammapada torah and tazkirul quran`() = runBlocking {
         // Bhagavad Gita (Sanskrit & English): "2", "2:47", and English passage
         val hinduism = religiousRepository.getCategoryByReligionId("hinduism")!!
         val gita = religiousRepository.loadEditionContent(hinduism, hinduism.editionFor("sa")!!).getOrThrow()
@@ -298,25 +300,25 @@ class UniversalBookSearchTest {
             }
         }
 
-        // Tafsir Ibn Kathir: volume number, surah number, surah name, exact 2:255 & 18:10 across ALL 8 volumes
-        val tafsirBook = religiousRepository.getCompanionBookById("tafsir_ibn_kathir")!!
+        // Tazkirul Quran: volume number, surah number, surah name, exact 2:255 & 18:10 across ALL 4 volumes
+        val tafsirBook = religiousRepository.getCompanionBookById("tazkirul_quran")!!
         val tafsirEd = tafsirBook.availableEdition!!
         val vol1 = religiousRepository.loadCompanionVolumeContent(tafsirBook, tafsirEd, tafsirEd.volumes.first()).getOrThrow()
 
-        val vol5Hit = religiousRepository.smartSearchScripture(vol1, "vol 5")
-        assertTrue("Expected volume 5 jump", vol5Hit.any { it.targetVolumeNumber == 5 })
+        val vol3Hit = religiousRepository.smartSearchScripture(vol1, "vol 3")
+        assertTrue("Expected volume 3 jump", vol3Hit.any { it.targetVolumeNumber == 3 })
 
         val kursiHit = religiousRepository.smartSearchScripture(vol1, "2:255")
-        assertTrue("Expected Tafsir 2:255 hit", kursiHit.any { it.targetVolumeNumber == 1 && it.chapterIndex == 165 })
+        assertTrue("Expected Tazkirul Quran 2:255 hit", kursiHit.any { it.targetVolumeNumber == 1 && it.chapterIndex == 121 })
 
         val kahfVerseHit = religiousRepository.smartSearchScripture(vol1, "18:10")
-        assertTrue("Expected cross-volume Tafsir 18:10 hit", kahfVerseHit.any { it.targetVolumeNumber == 5 && it.chapterIndex == 65 })
+        assertTrue("Expected cross-volume Tazkirul Quran 18:10 hit", kahfVerseHit.any { it.targetVolumeNumber == 2 && it.chapterIndex == 428 })
 
         val kahfNameHit = religiousRepository.smartSearchScripture(vol1, "Al-Kahf")
-        assertTrue("Expected cross-volume Tafsir Al-Kahf hit", kahfNameHit.any { it.targetVolumeNumber == 5 })
+        assertTrue("Expected cross-volume Tazkirul Quran Al-Kahf hit", kahfNameHit.any { it.targetVolumeNumber == 2 })
 
-        val arPassage = religiousRepository.smartSearchScripture(vol1, "الفاتحة")
-        assertTrue("Expected Arabic Tafsir hit in Volume 1", arPassage.isNotEmpty())
+        val enPassage = religiousRepository.smartSearchScripture(vol1, "guidance")
+        assertTrue("Expected English Tazkirul Quran hit in Volume 1", enPassage.isNotEmpty())
     }
 
     @Test

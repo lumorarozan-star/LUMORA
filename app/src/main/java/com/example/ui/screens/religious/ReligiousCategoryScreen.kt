@@ -95,7 +95,7 @@ fun ReligiousCategoryScreen(
     val isHinduismHub = category.religionId == "hinduism" &&
         category.scriptureId == "scripture_gita" &&
         additionalBooks.isNotEmpty()
-    val companionBook = religiousState.companionBookFor(category.religionId)
+    val companionBooks = religiousState.companionBooksFor(category.religionId)
 
     var selectedLangCode by remember(category.scriptureId, pref?.preferredLanguageCode) {
         mutableStateOf(
@@ -180,16 +180,14 @@ fun ReligiousCategoryScreen(
             contentPadding = PaddingValues(horizontal = 20.dp, vertical = 10.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp)
         ) {
-            // Islam: Prominently show TWO separate main books together (The Holy Quran & Tafsir Ibn Kathir)
-            if (isQuran && companionBook != null) {
+            // Islam: Prominently show The Holy Quran and each separate commentary book
+            if (isQuran && companionBooks.isNotEmpty()) {
                 item {
                     val primaryEd = category.editionFor(selectedLangCode) ?: category.originalEdition
                     val edProg = primaryEd?.let { religiousState.progressFor(category.scriptureId, it.languageCode) }
                     val hasQuranProg = edProg != null && edProg.lastReadAt > 0L
                     val quranEditionsLabel = category.availableEditions.joinToString(", ") { it.shortLabel }
-                    val tafsirAvailableEds = companionBook.editions.filter { it.available }
-                    val tafsirEditionsLabel = tafsirAvailableEds.joinToString(", ") { it.shortLabel }
-                    val tafsirTotalVols = tafsirAvailableEds.firstOrNull()?.volumeCount ?: 0
+                    val totalIslamBooks = 1 + companionBooks.size
 
                     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                         Row(
@@ -206,7 +204,7 @@ fun ReligiousCategoryScreen(
                                 color = MaterialTheme.colorScheme.onBackground
                             )
                             Text(
-                                text = "2 BOOKS",
+                                text = "$totalIslamBooks BOOKS",
                                 style = MaterialTheme.typography.labelSmall.copy(
                                     letterSpacing = 0.8.sp,
                                     fontWeight = FontWeight.SemiBold
@@ -314,13 +312,21 @@ fun ReligiousCategoryScreen(
                             }
                         }
 
-                        // Main Book 2: Tafsir Ibn Kathir
-                        TafsirMainBookCard(
-                            book = companionBook,
-                            editionsLabel = tafsirEditionsLabel,
-                            volumeCount = tafsirTotalVols,
-                            onClick = { onOpenCompanionBook(companionBook.bookId) }
-                        )
+                        // Separate Quran Commentaries (independent works, NOT translations of one another)
+                        companionBooks.forEachIndexed { idx, cBook ->
+                            val availEds = cBook.editions.filter { it.available }
+                            val edsLabel = availEds.joinToString(", ") { it.shortLabel }
+                            val totalVols = availEds.firstOrNull()?.volumeCount ?: 0
+                            TafsirMainBookCard(
+                                book = cBook,
+                                bookLabel = "BOOK ${idx + 2} OF $totalIslamBooks · SEPARATE COMMENTARY",
+                                editionsLabel = edsLabel,
+                                volumeCount = totalVols,
+                                cardTestTag = if (idx == 0) "islam_main_book_tafsir" else "islam_main_book_tafsir_${cBook.bookId}",
+                                buttonTestTag = if (idx == 0) "tafsir_primary_open_btn" else "tafsir_open_btn_${cBook.bookId}",
+                                onClick = { onOpenCompanionBook(cBook.bookId) }
+                            )
+                        }
                     }
                 }
             } else if (isHinduismHub) {
@@ -760,16 +766,16 @@ fun ReligiousCategoryScreen(
                         )
                     }
                 }
-                if (companionBook != null) {
+                companionBooks.forEach { cBook ->
                     HorizontalDivider()
                     Text(
-                        text = companionBook.title,
+                        text = cBook.title,
                         style = MaterialTheme.typography.titleSmall.copy(
                             fontFamily = PlayfairDisplayFamily,
                             fontWeight = FontWeight.Bold
                         )
                     )
-                    companionBook.editions.filter { it.available }.forEach { ed ->
+                    cBook.editions.filter { it.available }.forEach { ed ->
                         Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                             Text(
                                 text = "${ed.displayLabel} · ${ed.licenseName}",
@@ -985,12 +991,18 @@ private fun CleanEditionRowCard(
 @Composable
 private fun TafsirMainBookCard(
     book: CompanionBook,
+    bookLabel: String,
     editionsLabel: String,
     volumeCount: Int,
+    cardTestTag: String,
+    buttonTestTag: String,
     onClick: () -> Unit,
 ) {
     val extras = LocalLumoraColors.current
-    val sectionsCount = book.editions.firstOrNull { it.available }?.sectionCount ?: 0
+    val primaryEd = book.editions.firstOrNull { it.available }
+    val sectionsCount = primaryEd?.sectionCount ?: 0
+    val isAlMukhtasar = book.bookId == "al_mukhtasar"
+    val coverEnglish = if (isAlMukhtasar) "AL-MUKHTASAR" else "TAZKIRUL QURAN"
     Surface(
         shape = RoundedCornerShape(18.dp),
         color = MaterialTheme.colorScheme.surface,
@@ -999,7 +1011,7 @@ private fun TafsirMainBookCard(
             .fillMaxWidth()
             .clip(RoundedCornerShape(18.dp))
             .clickable(onClick = onClick)
-            .testTag("islam_main_book_tafsir")
+            .testTag(cardTestTag)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Row(
@@ -1008,6 +1020,11 @@ private fun TafsirMainBookCard(
             ) {
                 TafsirBookCover(
                     volumeLabel = if (volumeCount > 0) "$volumeCount Vols" else "Tafsir",
+                    arabicTitle = book.arabicTitle,
+                    englishTitle = coverEnglish,
+                    topColor = if (isAlMukhtasar) androidx.compose.ui.graphics.Color(0xFF1D2D50) else androidx.compose.ui.graphics.Color(0xFF143C34),
+                    baseColor = if (isAlMukhtasar) androidx.compose.ui.graphics.Color(0xFF13203C) else androidx.compose.ui.graphics.Color(0xFF0E2B26),
+                    bottomColor = if (isAlMukhtasar) androidx.compose.ui.graphics.Color(0xFF0B1326) else androidx.compose.ui.graphics.Color(0xFF091E1B),
                     elevation = 6.dp,
                     modifier = Modifier
                         .width(82.dp)
@@ -1015,12 +1032,14 @@ private fun TafsirMainBookCard(
                 )
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "BOOK 2 OF 2",
+                        text = bookLabel,
                         style = MaterialTheme.typography.labelSmall.copy(
-                            letterSpacing = 0.8.sp,
+                            letterSpacing = 0.7.sp,
                             fontWeight = FontWeight.SemiBold
                         ),
-                        color = extras.goldAccent
+                        color = extras.goldAccent,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                     Spacer(Modifier.height(2.dp))
                     Text(
@@ -1033,16 +1052,18 @@ private fun TafsirMainBookCard(
                     )
                     Text(
                         text = book.arabicTitle,
-                        style = MaterialTheme.typography.titleSmall.copy(color = extras.goldAccent)
+                        style = MaterialTheme.typography.titleSmall.copy(color = extras.goldAccent),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        text = "$volumeCount Volumes · $sectionsCount+ Sections",
+                        text = "$volumeCount Volumes · $sectionsCount Entries",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Text(
-                        text = "${book.availableEditions.size} Editions: $editionsLabel",
+                        text = if (isAlMukhtasar) "Hindi · V1.0.0 · Tafsir Center" else if (book.availableEditions.size == 1) "1 Edition: $editionsLabel" else "${book.availableEditions.size} Editions: $editionsLabel",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         maxLines = 2,
@@ -1061,7 +1082,7 @@ private fun TafsirMainBookCard(
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(48.dp)
-                    .testTag("tafsir_primary_open_btn")
+                    .testTag(buttonTestTag)
             ) {
                 Icon(
                     imageVector = Icons.AutoMirrored.Outlined.MenuBook,
@@ -1070,8 +1091,10 @@ private fun TafsirMainBookCard(
                 )
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    text = "Read Tafsir · $volumeCount Volumes",
-                    fontWeight = FontWeight.SemiBold
+                    text = "Read ${book.title}",
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
                 )
             }
         }

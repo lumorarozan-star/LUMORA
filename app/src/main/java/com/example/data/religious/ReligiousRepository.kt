@@ -51,8 +51,17 @@ class ReligiousRepository(
     fun getCompanionBookForReligion(religionId: String): CompanionBook? =
         loadManifest().companionBooks.firstOrNull { it.religionId == religionId }
 
+    fun getCompanionBooksForReligion(religionId: String): List<CompanionBook> =
+        loadManifest().companionBooks.filter { it.religionId == religionId }
+
     fun getCompanionBookById(bookId: String): CompanionBook? =
         loadManifest().companionBooks.firstOrNull { it.bookId == bookId }
+
+    private fun companionBookIdForScripture(scriptureId: String): String? = when {
+        scriptureId.startsWith("al_mukhtasar") -> "al_mukhtasar"
+        scriptureId.startsWith("tazkirul_quran") -> "tazkirul_quran"
+        else -> null
+    }
 
     fun getCategoryByReligionId(religionId: String): ReligiousCategory? =
         loadManifest().categories.firstOrNull { it.religionId == religionId }
@@ -176,8 +185,8 @@ class ReligiousRepository(
         return m?.groupValues?.getOrNull(2)?.toIntOrNull() ?: 1
     }
 
-    fun tafsirIndexPathForLanguage(languageCode: String?): String {
-        val book = runCatching { getCompanionBookById("tafsir_ibn_kathir") }.getOrNull()
+    fun tafsirIndexPathForLanguage(languageCode: String?, bookId: String = "tazkirul_quran"): String {
+        val book = runCatching { getCompanionBookById(bookId) }.getOrNull()
         val edPath = book?.editionFor(languageCode)?.indexAssetPath.orEmpty()
         return edPath.ifBlank { book?.indexAssetPath?.ifBlank { DEFAULT_TAFSIR_INDEX } ?: DEFAULT_TAFSIR_INDEX }
     }
@@ -218,9 +227,10 @@ class ReligiousRepository(
     fun lookupTafsirForAyah(
         surahNumber: Int,
         ayahNumber: Int,
-        languageCode: String = "ar",
+        languageCode: String = "en",
+        bookId: String = "tazkirul_quran",
     ): TafsirLookupResult? {
-        val idxPath = tafsirIndexPathForLanguage(languageCode)
+        val idxPath = tafsirIndexPathForLanguage(languageCode, bookId)
         val entries = runCatching { loadTafsirIndex(idxPath)[surahNumber] }.getOrNull() ?: return null
         return entries.firstOrNull { ayahNumber in it.startAyah..it.endAyah }
             ?: entries.firstOrNull()
@@ -417,20 +427,21 @@ class ReligiousRepository(
         content: LoadedScriptureContent,
         query: String,
     ): List<ScriptureNavHit> {
-        val surahs = if (content.scriptureId == "scripture_quran" || content.scriptureId.startsWith("tafsir_ibn_kathir")) {
+        val compBookId = companionBookIdForScripture(content.scriptureId)
+        val surahs = if (content.scriptureId == "scripture_quran" || compBookId != null) {
             runCatching { loadSurahMetadata() }.getOrDefault(emptyList())
         } else {
             emptyList()
         }
-        val tafsirIdx = if (content.scriptureId.startsWith("tafsir_ibn_kathir")) {
-            val idxPath = tafsirIndexPathForLanguage(content.languageCode)
+        val tafsirIdx = if (compBookId != null) {
+            val idxPath = tafsirIndexPathForLanguage(content.languageCode, compBookId)
             runCatching { loadTafsirIndex(idxPath) }.getOrDefault(emptyMap())
         } else {
             emptyMap()
         }
-        val tafsirVols = if (content.scriptureId.startsWith("tafsir_ibn_kathir")) {
+        val tafsirVols = if (compBookId != null) {
             runCatching {
-                getCompanionBookById("tafsir_ibn_kathir")?.editionFor(content.languageCode)?.volumes.orEmpty()
+                getCompanionBookById(compBookId)?.editionFor(content.languageCode)?.volumes.orEmpty()
             }.getOrDefault(emptyList())
         } else {
             emptyList()
@@ -447,20 +458,21 @@ class ReligiousRepository(
         content: LoadedScriptureContent,
         limit: Int = 25,
     ): List<ScriptureNavHit> {
-        val surahs = if (content.scriptureId == "scripture_quran" || content.scriptureId.startsWith("tafsir_ibn_kathir")) {
+        val compBookId = companionBookIdForScripture(content.scriptureId)
+        val surahs = if (content.scriptureId == "scripture_quran" || compBookId != null) {
             runCatching { loadSurahMetadata() }.getOrDefault(emptyList())
         } else {
             emptyList()
         }
-        val tafsirIdx = if (content.scriptureId.startsWith("tafsir_ibn_kathir")) {
-            val idxPath = tafsirIndexPathForLanguage(content.languageCode)
+        val tafsirIdx = if (compBookId != null) {
+            val idxPath = tafsirIndexPathForLanguage(content.languageCode, compBookId)
             runCatching { loadTafsirIndex(idxPath) }.getOrDefault(emptyMap())
         } else {
             emptyMap()
         }
-        val tafsirVols = if (content.scriptureId.startsWith("tafsir_ibn_kathir")) {
+        val tafsirVols = if (compBookId != null) {
             runCatching {
-                getCompanionBookById("tafsir_ibn_kathir")?.editionFor(content.languageCode)?.volumes.orEmpty()
+                getCompanionBookById(compBookId)?.editionFor(content.languageCode)?.volumes.orEmpty()
             }.getOrDefault(emptyList())
         } else {
             emptyList()
@@ -758,6 +770,6 @@ class ReligiousRepository(
     companion object {
         const val MANIFEST_PATH = "religious_manifest.json"
         const val SURAH_META_PATH = "religious/surah_metadata.json"
-        const val DEFAULT_TAFSIR_INDEX = "religious/tafsir/ibn_kathir_ar_index.json"
+        const val DEFAULT_TAFSIR_INDEX = "religious/tafsir/tazkirul_quran_en_index.json"
     }
 }

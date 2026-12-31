@@ -183,23 +183,32 @@ class WholeChapterSwipeTest {
     }
 
     @Test
-    fun `tafsir ibn kathir navigates by commentary sections grouped by surah not single chapter`() = runBlocking {
-        val tafsir = religiousRepo.getCompanionBookById("tafsir_ibn_kathir")
+    fun `tazkirul quran navigates by commentary sections grouped by surah not single chapter`() = runBlocking {
+        val tafsir = religiousRepo.getCompanionBookById("tazkirul_quran")
         assertNotNull(tafsir)
-        for (langCode in listOf("ar", "ur")) {
-            val edition = tafsir!!.editionFor(langCode)!!
-            val vol1 = edition.volumes.first()
-            val content = religiousRepo.loadCompanionVolumeContent(tafsir, edition, vol1).getOrThrow()
-            val spec = ReadingNavigationResolver.forScripture(content.scriptureId, langCode)
-            assertEquals("Whole Section Swipe", spec.wholeModeTitle)
-            assertEquals("Section", spec.unitSingular)
-            assertEquals("Surah", spec.parentGroupLabel)
-            assertTrue("Tafsir vol 1 ($langCode) must NOT be a single chapter", content.chapters.size > 100)
-            assertTrue("Tafsir vol 1 ($langCode) must be RTL", content.chapters.first().isRtl)
-            val groups = ReadingNavigationResolver.extractScriptureGroups(content.scriptureId, langCode, content.chapters)
-            assertTrue("Tafsir vol 1 ($langCode) should expose Surah boundary groups", groups.size >= 2)
-            assertPageRangesCoverAllPages(content.chapterStartPages, content.pages.size, "tafsir_v1::$langCode")
-        }
+        val edition = tafsir!!.editionFor("en")!!
+        val vol1 = edition.volumes.first()
+        val content = religiousRepo.loadCompanionVolumeContent(tafsir, edition, vol1).getOrThrow()
+        val spec = ReadingNavigationResolver.forScripture(content.scriptureId, "en")
+        assertEquals("Whole Section Swipe", spec.wholeModeTitle)
+        assertEquals("Section", spec.unitSingular)
+        assertEquals("Surah", spec.parentGroupLabel)
+        assertTrue("Tazkirul Quran vol 1 (en) must NOT be a single chapter", content.chapters.size > 100)
+        assertFalse("Tazkirul Quran vol 1 (en) must be LTR", content.chapters.first().isRtl)
+        val groups = ReadingNavigationResolver.extractScriptureGroups(content.scriptureId, "en", content.chapters)
+        assertTrue("Tazkirul Quran vol 1 (en) should expose Surah boundary groups", groups.size >= 2)
+        assertPageRangesCoverAllPages(content.chapterStartPages, content.pages.size, "tazkirul_quran_v1::en")
+
+        val mukhtasar = religiousRepo.getCompanionBookById("al_mukhtasar")
+        assertNotNull(mukhtasar)
+        val hiEd = mukhtasar!!.editionFor("hi")!!
+        val hiContent = religiousRepo.loadCompanionVolumeContent(mukhtasar, hiEd, hiEd.volumes.first()).getOrThrow()
+        val hiSpec = ReadingNavigationResolver.forScripture(hiContent.scriptureId, "hi")
+        assertEquals("Whole Section Swipe", hiSpec.wholeModeTitle)
+        assertEquals("Surah", hiSpec.parentGroupLabel)
+        val hiGroups = ReadingNavigationResolver.extractScriptureGroups(hiContent.scriptureId, "hi", hiContent.chapters)
+        assertEquals(7, hiGroups.size)
+        assertPageRangesCoverAllPages(hiContent.chapterStartPages, hiContent.pages.size, "al_mukhtasar_v1::hi")
     }
 
     @Test

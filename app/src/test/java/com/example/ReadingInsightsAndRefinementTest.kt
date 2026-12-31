@@ -418,29 +418,29 @@ class ReadingInsightsAndRefinementTest {
         )
         val sampleCompanion = CompanionBook(
             religionId = "islam",
-            bookId = "tafsir_ibn_kathir",
-            title = "Tafsir Ibn Kathir",
-            arabicTitle = "تفسير ابن كثير",
-            author = "Ibn Kathir",
+            bookId = "tazkirul_quran",
+            title = "Tazkirul Quran",
+            arabicTitle = "تذكير القرآن",
+            author = "Maulana Wahiduddin Khan",
             description = "",
             indexAssetPath = "",
             editions = listOf(
                 CompanionEdition(
-                    languageCode = "ar",
-                    displayLabel = "Arabic",
-                    shortLabel = "AR",
-                    editionTitle = "Tafsir Ibn Kathir",
+                    languageCode = "en",
+                    displayLabel = "English",
+                    shortLabel = "EN",
+                    editionTitle = "Tazkirul Quran",
                     available = true,
-                    isRtl = true,
-                    isOriginal = true,
-                    translatorOrEditor = "",
-                    licenseName = "Public Domain",
-                    attribution = "Classical Tafsir Public Domain Edition",
+                    isRtl = false,
+                    isOriginal = false,
+                    translatorOrEditor = "Prof. Farida Khanam",
+                    licenseName = "Copyright Free (Publisher Waiver)",
+                    attribution = "Tazkirul Quran Copyright Free Edition",
                     sourceUrl = "",
                     unavailableReason = "",
                     volumeCount = 4,
-                    sectionCount = 100,
-                    sizeBytes = 100L,
+                    sectionCount = 1966,
+                    sizeBytes = 746222L,
                     volumes = emptyList(),
                 )
             ),
@@ -475,7 +475,7 @@ class ReadingInsightsAndRefinementTest {
             .performScrollToNode(hasText("Tanzil Quran Text (CC BY 3.0)", substring = true))
         composeRule.onNodeWithText("Tanzil Quran Text (CC BY 3.0)", substring = true).assertIsDisplayed()
         composeRule.onNode(hasScrollToNodeAction())
-            .performScrollToNode(hasText("Classical Tafsir Public Domain Edition", substring = true))
-        composeRule.onNodeWithText("Classical Tafsir Public Domain Edition", substring = true).assertIsDisplayed()
+            .performScrollToNode(hasText("Tazkirul Quran Copyright Free Edition", substring = true))
+        composeRule.onNodeWithText("Tazkirul Quran Copyright Free Edition", substring = true).assertIsDisplayed()
     }
 }

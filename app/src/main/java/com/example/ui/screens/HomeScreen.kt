@@ -6,12 +6,14 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
+import androidx.annotation.DrawableRes
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -101,14 +103,14 @@ fun HomeScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(bottom = 32.dp),
-        verticalArrangement = Arrangement.spacedBy(24.dp)
+        verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
         // Calm, dignified classic library header
         item {
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(168.dp)
+                    .height(148.dp)
                     .background(DeepNavy)
             ) {
                 Image(
@@ -201,6 +203,13 @@ fun HomeScreen(
                     )
                 }
             }
+        }
+
+        // Prominent front-interface Connect With LUMORA section
+        item {
+            HomeConnectWithLumoraSection(
+                modifier = Modifier.padding(horizontal = 20.dp),
+            )
         }
 
         // Continue Reading (or quiet My Library card)
@@ -346,6 +355,306 @@ fun HomeScreen(
             HomeContactSection(
                 modifier = Modifier.padding(horizontal = 20.dp)
             )
+        }
+    }
+}
+
+@Composable
+private fun HomeConnectWithLumoraSection(
+    modifier: Modifier = Modifier,
+) {
+    val context = LocalContext.current
+    val extras = LocalLumoraColors.current
+    val fallbackMessage = stringResource(R.string.social_link_unavailable)
+
+    val openInstagram = {
+        openLumoraExternalUrl(
+            context = context,
+            url = LumoraSocialLinks.INSTAGRAM_URL,
+            fallbackMessage = fallbackMessage,
+        )
+    }
+    val openWhatsApp = {
+        openLumoraExternalUrl(
+            context = context,
+            url = LumoraSocialLinks.WHATSAPP_CHANNEL_URL,
+            fallbackMessage = fallbackMessage,
+        )
+    }
+
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("home_connect_section"),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text(
+                text = stringResource(R.string.home_social_heading),
+                style = MaterialTheme.typography.labelLarge.copy(
+                    fontFamily = PlayfairDisplayFamily,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = 1.2.sp,
+                ),
+                color = extras.goldAccent,
+            )
+            Text(
+                text = stringResource(R.string.home_social_subtitle),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+
+        BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+            val useCompactRows = maxWidth < 380.dp
+            if (useCompactRows) {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    HomeSocialRowCard(
+                        iconRes = R.drawable.ic_social_instagram,
+                        iconContentDescription = "Instagram",
+                        title = stringResource(R.string.home_social_instagram_title),
+                        detail = stringResource(R.string.social_instagram_username),
+                        ctaLabel = stringResource(R.string.home_social_instagram_cta),
+                        onClick = openInstagram,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("home_social_instagram_card"),
+                    )
+                    HomeSocialRowCard(
+                        iconRes = R.drawable.ic_social_whatsapp,
+                        iconContentDescription = "WhatsApp Channel",
+                        title = stringResource(R.string.home_social_whatsapp_title),
+                        detail = stringResource(R.string.home_social_whatsapp_subtitle),
+                        ctaLabel = stringResource(R.string.home_social_whatsapp_cta),
+                        onClick = openWhatsApp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("home_social_whatsapp_card"),
+                    )
+                }
+            } else {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    HomeSocialCard(
+                        iconRes = R.drawable.ic_social_instagram,
+                        iconContentDescription = "Instagram",
+                        title = stringResource(R.string.home_social_instagram_title),
+                        detail = stringResource(R.string.social_instagram_username),
+                        ctaLabel = stringResource(R.string.home_social_instagram_cta),
+                        onClick = openInstagram,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("home_social_instagram_card"),
+                    )
+                    HomeSocialCard(
+                        iconRes = R.drawable.ic_social_whatsapp,
+                        iconContentDescription = "WhatsApp Channel",
+                        title = stringResource(R.string.home_social_whatsapp_title),
+                        detail = stringResource(R.string.home_social_whatsapp_subtitle),
+                        ctaLabel = stringResource(R.string.home_social_whatsapp_cta),
+                        onClick = openWhatsApp,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("home_social_whatsapp_card"),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeSocialRowCard(
+    @DrawableRes iconRes: Int,
+    iconContentDescription: String,
+    title: String,
+    detail: String,
+    ctaLabel: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val extras = LocalLumoraColors.current
+    Surface(
+        shape = RoundedCornerShape(14.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, extras.goldAccent.copy(alpha = 0.35f)),
+        modifier = modifier
+            .clip(RoundedCornerShape(14.dp))
+            .clickable(onClick = onClick),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 9.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(38.dp)
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(DeepNavy),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    painter = painterResource(id = iconRes),
+                    contentDescription = iconContentDescription,
+                    tint = BrightGold,
+                    modifier = Modifier.size(20.dp),
+                )
+            }
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(1.dp),
+            ) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.labelSmall.copy(
+                        fontWeight = FontWeight.Bold,
+                        letterSpacing = 0.6.sp,
+                    ),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    text = detail,
+                    style = MaterialTheme.typography.bodySmall.copy(
+                        fontWeight = FontWeight.Medium,
+                    ),
+                    color = extras.goldAccent,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+            Surface(
+                shape = RoundedCornerShape(8.dp),
+                color = DeepNavy,
+                border = BorderStroke(1.dp, BrightGold.copy(alpha = 0.4f)),
+            ) {
+                Row(
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(4.dp),
+                ) {
+                    Text(
+                        text = ctaLabel,
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            color = BrightGold,
+                            fontWeight = FontWeight.SemiBold,
+                        ),
+                        maxLines = 1,
+                    )
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Outlined.ArrowForward,
+                        contentDescription = null,
+                        tint = BrightGold,
+                        modifier = Modifier.size(12.dp),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeSocialCard(
+    @DrawableRes iconRes: Int,
+    iconContentDescription: String,
+    title: String,
+    detail: String,
+    ctaLabel: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val extras = LocalLumoraColors.current
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, extras.goldAccent.copy(alpha = 0.35f)),
+        modifier = modifier
+            .clip(RoundedCornerShape(16.dp))
+            .clickable(onClick = onClick),
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(34.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                        .background(DeepNavy),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(
+                        painter = painterResource(id = iconRes),
+                        contentDescription = iconContentDescription,
+                        tint = BrightGold,
+                        modifier = Modifier.size(18.dp),
+                    )
+                }
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.labelSmall.copy(
+                        fontWeight = FontWeight.Bold,
+                        letterSpacing = 0.5.sp,
+                    ),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+            Text(
+                text = detail,
+                style = MaterialTheme.typography.bodySmall.copy(
+                    fontWeight = FontWeight.Medium,
+                    lineHeight = 16.sp,
+                ),
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Surface(
+                shape = RoundedCornerShape(8.dp),
+                color = DeepNavy,
+                border = BorderStroke(1.dp, BrightGold.copy(alpha = 0.4f)),
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 8.dp, vertical = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.Center,
+                ) {
+                    Text(
+                        text = ctaLabel,
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            color = BrightGold,
+                            fontWeight = FontWeight.SemiBold,
+                        ),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    Spacer(Modifier.width(4.dp))
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Outlined.ArrowForward,
+                        contentDescription = null,
+                        tint = BrightGold,
+                        modifier = Modifier.size(13.dp),
+                    )
+                }
+            }
         }
     }
 }

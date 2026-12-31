@@ -373,7 +373,7 @@ private fun NavigationModeOptionCard(
 /**
  * Compact horizontal jump row for hierarchical structures:
  * Torah (5 Books), Bible (66 Books), Rigveda (10 Mandalas), Atharvaveda (20 Kandas),
- * Samaveda (Archikas / Books), Tafsir Ibn Kathir (Surahs), and multi-chapter textbooks.
+ * Samaveda (Archikas / Books), Tazkirul Quran (Surahs), and multi-chapter textbooks.
  */
 @Composable
 fun ChapterGroupJumpRow(

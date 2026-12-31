@@ -336,7 +336,7 @@ fun ReligiousReaderScreen(
 
 /**
  * Shared physical-leaf 3D page-swiping reader used across ALL 6 religious books:
- * Quran, Bible, Bhagavad Gita, Dhammapada, Torah, and Tafsir Ibn Kathir.
+ * Quran, Bible, Bhagavad Gita, Dhammapada, Torah, and Tazkirul Quran.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -1669,7 +1669,7 @@ private fun SmartScriptureSearchSheet(
             scriptureId == "scripture_gita" -> "Chapter (1–18), 2:47, or word…"
             scriptureId == "scripture_dhammapada" -> "Vagga name/number, verse, or word…"
             scriptureId == "scripture_torah" -> "Genesis 1, Deuteronomy 6, or word…"
-            scriptureId.startsWith("tafsir_ibn_kathir") -> "Volume (1–8), Surah, 2:255, or Arabic…"
+            scriptureId.startsWith("tazkirul_quran") || scriptureId.startsWith("al_mukhtasar") -> "Volume (1–4), Surah, 2:255, or keyword…"
             else -> "Search chapter, verse, or word…"
         }
     }
@@ -1744,7 +1744,7 @@ private fun SmartScriptureSearchSheet(
                 query.trim().isEmpty() -> {
                     Text(
                         text = if (scriptureId == "scripture_quran") "Quick Jump — Surahs"
-                        else if (scriptureId.startsWith("tafsir_ibn_kathir")) "Volumes & Sections"
+                        else if (scriptureId.startsWith("tazkirul_quran") || scriptureId.startsWith("al_mukhtasar")) "Volumes & Sections"
                         else "Suggestions",
                         style = MaterialTheme.typography.labelMedium.copy(
                             color = IlluminatedGold,

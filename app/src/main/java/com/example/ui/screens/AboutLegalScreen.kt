@@ -1,5 +1,12 @@
 package com.example.ui.screens
 
+import android.app.Activity
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
+import androidx.annotation.DrawableRes
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -22,6 +29,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Balance
+import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.Copyright
 import androidx.compose.material.icons.outlined.ExpandLess
 import androidx.compose.material.icons.outlined.ExpandMore
@@ -42,15 +50,48 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.R
 import com.example.data.religious.CompanionBook
 import com.example.data.religious.ReligiousCategory
+import com.example.ui.theme.BrightGold
+import com.example.ui.theme.DeepNavy
 import com.example.ui.theme.LocalLumoraColors
+
+object LumoraSocialLinks {
+    const val INSTAGRAM_URL = "https://www.instagram.com/lumora.insta?evlk=c25jMHU4bnRsODgz"
+    const val WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029VbEpU5c77qVR3BB1Yg3T"
+}
+
+internal fun buildLumoraExternalUrlIntent(url: String): Intent =
+    Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+        addCategory(Intent.CATEGORY_BROWSABLE)
+    }
+
+internal fun openLumoraExternalUrl(
+    context: Context,
+    url: String,
+    fallbackMessage: String,
+) {
+    val intent = buildLumoraExternalUrlIntent(url)
+    if (context !is Activity) {
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    }
+    try {
+        context.startActivity(intent)
+    } catch (_: ActivityNotFoundException) {
+        Toast.makeText(context, fallbackMessage, Toast.LENGTH_LONG).show()
+    }
+}
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -155,6 +196,12 @@ fun AboutLegalScreen(
                         body = "This application is developed by ROZAN.\n\nLUMORA is independently developed and maintained by ROZAN with a focus on respectful presentation, clarity, and enduring craftsmanship.",
                         modifier = Modifier.testTag("about_developed_by"),
                     )
+                }
+
+                // Connect With LUMORA (Official Social Media Links)
+                item {
+                    ConnectWithLumoraSection()
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 }
 
                 // 3. Our Mission
@@ -423,3 +470,141 @@ private fun ExpandableLegalPanel(
         }
     }
 }
+
+@Composable
+private fun ConnectWithLumoraSection() {
+    val context = LocalContext.current
+    val extras = LocalLumoraColors.current
+    val fallbackMessage = stringResource(R.string.social_link_unavailable)
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 16.dp)
+            .testTag("about_connect_section"),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Text(
+            text = stringResource(R.string.social_connect_heading),
+            style = MaterialTheme.typography.titleMedium.copy(
+                fontFamily = FontFamily.Serif,
+                fontWeight = FontWeight.SemiBold,
+            ),
+            color = extras.goldAccent,
+        )
+        Text(
+            text = stringResource(R.string.social_connect_description),
+            style = MaterialTheme.typography.bodyMedium.copy(lineHeight = 21.sp),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(2.dp))
+        SocialLinkCard(
+            iconRes = R.drawable.ic_social_instagram,
+            iconContentDescription = "Instagram",
+            title = stringResource(R.string.social_instagram_title),
+            username = stringResource(R.string.social_instagram_username),
+            subtitle = stringResource(R.string.social_instagram_subtitle),
+            onClick = {
+                openLumoraExternalUrl(
+                    context = context,
+                    url = LumoraSocialLinks.INSTAGRAM_URL,
+                    fallbackMessage = fallbackMessage,
+                )
+            },
+            testTag = "social_instagram_card",
+        )
+        SocialLinkCard(
+            iconRes = R.drawable.ic_social_whatsapp,
+            iconContentDescription = "WhatsApp Channel",
+            title = stringResource(R.string.social_whatsapp_title),
+            username = null,
+            subtitle = stringResource(R.string.social_whatsapp_subtitle),
+            onClick = {
+                openLumoraExternalUrl(
+                    context = context,
+                    url = LumoraSocialLinks.WHATSAPP_CHANNEL_URL,
+                    fallbackMessage = fallbackMessage,
+                )
+            },
+            testTag = "social_whatsapp_card",
+        )
+    }
+}
+
+@Composable
+private fun SocialLinkCard(
+    @DrawableRes iconRes: Int,
+    iconContentDescription: String,
+    title: String,
+    username: String?,
+    subtitle: String,
+    onClick: () -> Unit,
+    testTag: String,
+) {
+    val extras = LocalLumoraColors.current
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, extras.goldAccent.copy(alpha = 0.28f)),
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(16.dp))
+            .clickable(onClick = onClick)
+            .testTag(testTag),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(44.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(DeepNavy),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    painter = painterResource(id = iconRes),
+                    contentDescription = iconContentDescription,
+                    tint = BrightGold,
+                    modifier = Modifier.size(22.dp),
+                )
+            }
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp),
+            ) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleSmall.copy(
+                        fontWeight = FontWeight.SemiBold,
+                    ),
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                if (!username.isNullOrBlank()) {
+                    Text(
+                        text = username,
+                        style = MaterialTheme.typography.labelMedium.copy(
+                            color = extras.goldAccent,
+                            fontWeight = FontWeight.Medium,
+                        ),
+                    )
+                }
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Icon(
+                imageVector = Icons.Outlined.ChevronRight,
+                contentDescription = "Open $title",
+                tint = extras.goldAccent,
+            )
+        }
+    }
+}
+

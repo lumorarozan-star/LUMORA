@@ -15,4 +15,19 @@
     <string name="contact_button_label">Contact LUMORA</string>
     <string name="contact_email_subject">LUMORA — Question, Feedback or Support</string>
     <string name="contact_no_email_app">No email app found. Reach us at lumora.rozan@gmail.com</string>
+    <string name="social_connect_heading">Connect With LUMORA</string>
+    <string name="social_connect_description">Follow LUMORA for more knowledge, educational content and updates.</string>
+    <string name="social_instagram_title">Instagram</string>
+    <string name="social_instagram_username">\@lumora.insta</string>
+    <string name="social_instagram_subtitle">Follow us for more knowledge and updates.</string>
+    <string name="social_whatsapp_title">WhatsApp Channel</string>
+    <string name="social_whatsapp_subtitle">Join our official channel for more knowledge and updates.</string>
+    <string name="social_link_unavailable">No app or browser available to open this link.</string>
+    <string name="home_social_heading">CONNECT WITH LUMORA</string>
+    <string name="home_social_subtitle">Follow us for more knowledge, discoveries and updates.</string>
+    <string name="home_social_instagram_title">INSTAGRAM</string>
+    <string name="home_social_instagram_cta">Follow Us</string>
+    <string name="home_social_whatsapp_title">WHATSAPP CHANNEL</string>
+    <string name="home_social_whatsapp_subtitle">LUMORA WhatsApp Channel</string>
+    <string name="home_social_whatsapp_cta">Join Channel</string>
 </resources>

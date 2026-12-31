@@ -242,9 +242,9 @@ fun LumoraApp(viewModel: LumoraViewModel) {
                     onOpenTafsir = { volNum, chIdx ->
                         push(
                             LumoraDestination.TafsirReader(
-                                bookId = "tafsir_ibn_kathir",
+                                bookId = "tazkirul_quran",
                                 volumeNumber = volNum,
-                                languageCode = "ar",
+                                languageCode = "en",
                                 initialPage = null,
                                 initialChapterIndex = chIdx,
                             )

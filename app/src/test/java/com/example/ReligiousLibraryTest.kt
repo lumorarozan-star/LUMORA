@@ -317,96 +317,138 @@ class ReligiousLibraryTest {
     }
 
     @Test
-    fun `tafsir ibn kathir arabic and urdu 8-volume editions load offline and stay independent`() = runBlocking {
+    fun `tazkirul quran english 4-volume edition loads offline and hindi remains unbundled pending permission`() = runBlocking {
         val books = repository.getCompanionBooks()
-        assertTrue("Expected Tafsir Ibn Kathir in companionBooks", books.isNotEmpty())
-        val tafsir = books.first { it.bookId == "tafsir_ibn_kathir" }
-        assertEquals(
-            "An essential companion for deeper understanding of the Quran. Explore detailed explanations, historical context and scholarly commentary on Quranic verses.",
-            tafsir.description
-        )
-        assertEquals(listOf("ar", "ur"), tafsir.availableEditions.map { it.languageCode })
-
-        // 1. Verify Arabic 8 volumes unchanged (1,911 sections)
-        val arEd = tafsir.editionFor("ar")!!
-        assertTrue(arEd.isRtl)
-        assertEquals(8, arEd.volumes.size)
-        var arTotalSections = 0
-        for (vol in arEd.volumes) {
-            val res = repository.loadCompanionVolumeContent(tafsir, arEd, vol)
-            assertTrue("Failed loading Arabic Tafsir vol ${vol.volumeNumber}: ${res.exceptionOrNull()}", res.isSuccess)
-            val loaded = res.getOrThrow()
-            assertTrue("Arabic Tafsir vol ${vol.volumeNumber} must be RTL", loaded.chapters.first().isRtl)
-            assertTrue("Arabic Tafsir vol ${vol.volumeNumber} pages must not be empty", loaded.pages.isNotEmpty())
-            assertEquals(vol.sectionCount, loaded.chapters.size)
-            arTotalSections += loaded.chapters.size
-        }
-        assertEquals(1911, arTotalSections)
-
-        // Exact mapping for Ayat al-Kursi (2:255) in Arabic -> Vol 1, ch[165]
-        val kursiAr = repository.lookupTafsirForAyah(2, 255, "ar")
-        assertNotNull("Expected Arabic Tafsir mapping for 2:255", kursiAr)
-        assertEquals(1, kursiAr!!.volumeNumber)
-        assertEquals(165, kursiAr.chapterIndex)
-
-        // 2. Verify Urdu 8 volumes (Tafsir-e-Muhammadi by Maulana Muhammad Junagarhi, d. 1941 — 1,967 sections)
-        val urEd = tafsir.editionFor("ur")!!
-        assertTrue(urEd.isRtl)
-        assertEquals(8, urEd.volumes.size)
-        var urTotalSections = 0
-        for (vol in urEd.volumes) {
-            val res = repository.loadCompanionVolumeContent(tafsir, urEd, vol)
-            assertTrue("Failed loading Urdu Tafsir vol ${vol.volumeNumber}: ${res.exceptionOrNull()}", res.isSuccess)
-            val loaded = res.getOrThrow()
-            assertTrue("Urdu Tafsir vol ${vol.volumeNumber} must be RTL", loaded.chapters.first().isRtl)
-            assertTrue("Urdu Tafsir vol ${vol.volumeNumber} pages must not be empty", loaded.pages.isNotEmpty())
-            assertEquals(vol.sectionCount, loaded.chapters.size)
-            assertTrue(
-                "No residual modern Albani tags allowed in Urdu vol ${vol.volumeNumber}",
-                loaded.chapters.none { it.body.contains("الألباني") || it.body.contains("ألباني") || it.body.contains("البانی") }
-            )
-            urTotalSections += loaded.chapters.size
-        }
-        assertEquals(1967, urTotalSections)
-
-        // Exact mapping for Ayat al-Kursi (2:255) in Urdu -> Vol 1, ch[184]
-        val kursiUr = repository.lookupTafsirForAyah(2, 255, "ur")
-        assertNotNull("Expected Urdu Tafsir mapping for 2:255", kursiUr)
-        assertEquals(1, kursiUr!!.volumeNumber)
-        assertEquals(184, kursiUr.chapterIndex)
-
-        val urVol1 = urEd.volumes.first { it.volumeNumber == 1 }
-        val urVol1Content = repository.loadCompanionVolumeContent(tafsir, urEd, urVol1).getOrThrow()
+        assertTrue("Expected Tazkirul Quran in companionBooks", books.isNotEmpty())
         assertTrue(
-            "Expected Ayat al-Kursi Urdu commentary at mapped chapter",
-            urVol1Content.chapters[kursiUr.chapterIndex].body.contains("آیت الکرسی")
+            "Tafsir Ibn Kathir must be completely removed from companionBooks",
+            books.none { it.bookId == "tafsir_ibn_kathir" }
+        )
+        val tafsir = books.first { it.bookId == "tazkirul_quran" }
+        assertEquals("Tazkirul Quran", tafsir.title)
+        assertEquals("Maulana Wahiduddin Khan", tafsir.author)
+        assertEquals(listOf("en"), tafsir.availableEditions.map { it.languageCode })
+
+        // 1. Verify English 4 volumes (1,966 sections covering all 114 Surahs & 6,236 Ayahs)
+        val enEd = tafsir.editionFor("en")!!
+        assertFalse(enEd.isRtl)
+        assertEquals(4, enEd.volumes.size)
+        var enTotalSections = 0
+        for (vol in enEd.volumes) {
+            val res = repository.loadCompanionVolumeContent(tafsir, enEd, vol)
+            assertTrue("Failed loading Tazkirul Quran EN vol ${vol.volumeNumber}: ${res.exceptionOrNull()}", res.isSuccess)
+            val loaded = res.getOrThrow()
+            assertFalse("Tazkirul Quran EN vol ${vol.volumeNumber} must be LTR", loaded.chapters.first().isRtl)
+            assertTrue("Tazkirul Quran EN vol ${vol.volumeNumber} pages must not be empty", loaded.pages.isNotEmpty())
+            assertTrue("No empty commentary sections allowed in vol ${vol.volumeNumber}", loaded.chapters.all { it.body.isNotBlank() })
+            assertEquals(vol.sectionCount, loaded.chapters.size)
+            enTotalSections += loaded.chapters.size
+        }
+        assertEquals(1966, enTotalSections)
+
+        // Exact mapping for Ayat al-Kursi (2:255) in English -> Vol 1, ch[121]
+        val kursiEn = repository.lookupTafsirForAyah(2, 255, "en")
+        assertNotNull("Expected English Tazkirul Quran mapping for 2:255", kursiEn)
+        assertEquals(1, kursiEn!!.volumeNumber)
+        assertEquals(121, kursiEn.chapterIndex)
+
+        val enVol1 = enEd.volumes.first { it.volumeNumber == 1 }
+        val enVol1Content = repository.loadCompanionVolumeContent(tafsir, enEd, enVol1).getOrThrow()
+        assertTrue(
+            "Expected verbatim commentary for 2:255 at mapped chapter",
+            enVol1Content.chapters[kursiEn.chapterIndex].body.contains("Unlike sincere devotees")
         )
 
-        // Smart search inside Urdu Tafsir finds 2:255, volumes, and Urdu passages
-        val urRefHits = repository.smartSearchScripture(urVol1Content, "2:255")
-        assertTrue("Expected Urdu Tafsir 2:255 lookup hit", urRefHits.any { it.targetVolumeNumber == 1 && it.chapterIndex == 184 })
-        val urPassageHits = repository.smartSearchScripture(urVol1Content, "آیت الکرسی")
-        assertTrue("Expected Urdu Tafsir passage hit", urPassageHits.any { it.kind == com.example.data.religious.ScriptureNavHitKind.PASSAGE && it.isRtl })
+        // Smart search inside Tazkirul Quran finds 2:255, volumes, and English passages
+        val enRefHits = repository.smartSearchScripture(enVol1Content, "2:255")
+        assertTrue("Expected Tazkirul Quran 2:255 lookup hit", enRefHits.any { it.targetVolumeNumber == 1 && it.chapterIndex == 121 })
+        val enPassageHits = repository.smartSearchScripture(enVol1Content, "guidance")
+        assertTrue("Expected Tazkirul Quran passage hit", enPassageHits.any { it.kind == com.example.data.religious.ScriptureNavHitKind.PASSAGE && !it.isRtl })
 
-        // Verify independent reading progress & bookmarks between Arabic and Urdu Vol 1
-        repository.saveProgress("tafsir_ibn_kathir_v1", "ar", 12, 100, 3)
-        repository.saveProgress("tafsir_ibn_kathir_v1", "ur", 37, 120, 8)
-        repository.toggleBookmark("tafsir_ibn_kathir_v1", "ur", 37, 8, "آیت الکرسی", "آیت الکرسی", currentlyBookmarked = false)
+        // Verify reading progress & bookmarks keyed cleanly by (scriptureId, languageCode)
+        repository.saveProgress("tazkirul_quran_v1", "en", 14, 120, 4)
+        repository.toggleBookmark("tazkirul_quran_v1", "en", 14, 4, "Surah Al-Baqarah", "guidance", currentlyBookmarked = false)
 
         val allProg = repository.allProgress.first()
-        assertEquals(12, allProg.first { it.scriptureId == "tafsir_ibn_kathir_v1" && it.languageCode == "ar" }.lastPage)
-        assertEquals(37, allProg.first { it.scriptureId == "tafsir_ibn_kathir_v1" && it.languageCode == "ur" }.lastPage)
+        assertEquals(14, allProg.first { it.scriptureId == "tazkirul_quran_v1" && it.languageCode == "en" }.lastPage)
 
         val allBms = repository.allBookmarks.first()
-        assertEquals(0, allBms.count { it.scriptureId == "tafsir_ibn_kathir_v1" && it.languageCode == "ar" })
-        assertEquals(1, allBms.count { it.scriptureId == "tafsir_ibn_kathir_v1" && it.languageCode == "ur" })
+        assertEquals(1, allBms.count { it.scriptureId == "tazkirul_quran_v1" && it.languageCode == "en" })
 
-        // Verify honest unavailability for copyrighted English/Hindi and missing Hinglish
+        // Verify honest unavailability for Hindi edition awaiting written APK redistribution permission
         val unavailable = tafsir.editions.filter { !it.available }
-        assertEquals(listOf("en", "hi", "hinglish"), unavailable.map { it.languageCode })
-        unavailable.forEach {
-            assertTrue("Unavailable Tafsir ${it.languageCode} must explain reason", it.unavailableReason.isNotBlank())
+        assertEquals(listOf("hi"), unavailable.map { it.languageCode })
+        assertTrue(unavailable.first().volumes.isEmpty())
+        assertTrue("Unavailable Hindi edition must explain verification status", unavailable.first().unavailableReason.isNotBlank())
+    }
+
+    @Test
+    fun `al mukhtasar hindi v1 loads all 114 surahs and 6236 verbatim entries independently of tazkirul quran`() = runBlocking {
+        val islamBooks = repository.getCompanionBooksForReligion("islam")
+        assertEquals(listOf("tazkirul_quran", "al_mukhtasar"), islamBooks.map { it.bookId })
+
+        val book = repository.getCompanionBookById("al_mukhtasar")!!
+        assertEquals("Al-Mukhtasar — Hindi", book.title)
+        assertEquals("Tafsir Center for Quranic Studies", book.author)
+        assertEquals(listOf("hi"), book.availableEditions.map { it.languageCode })
+
+        val hiEd = book.editionFor("hi")!!
+        assertFalse(hiEd.isRtl)
+        assertTrue(hiEd.displayLabel.contains("V1.0.0"))
+        assertTrue(hiEd.attribution.contains("Tafsir Center for Quranic Studies"))
+        assertTrue(hiEd.attribution.contains("QuranEnc.com"))
+        assertTrue(hiEd.attribution.contains("V1.0.0"))
+        assertEquals(4, hiEd.volumes.size)
+
+        var totalEntries = 0
+        for (vol in hiEd.volumes) {
+            val res = repository.loadCompanionVolumeContent(book, hiEd, vol)
+            assertTrue("Failed loading Al-Mukhtasar HI vol ${vol.volumeNumber}: ${res.exceptionOrNull()}", res.isSuccess)
+            val loaded = res.getOrThrow()
+            assertFalse(loaded.chapters.first().isRtl)
+            assertTrue(loaded.pages.isNotEmpty())
+            assertEquals(vol.sectionCount, loaded.chapters.size)
+            assertTrue("No empty entries allowed", loaded.chapters.all { it.body.isNotBlank() })
+            assertTrue("No replacement chars allowed", loaded.chapters.none { it.body.contains('\uFFFD') })
+            totalEntries += loaded.chapters.size
         }
+        assertEquals(6236, totalEntries)
+
+        // Exact mapping for 2:255 -> Vol 1, ch[261] and 18:10 -> Vol 2, ch[989]
+        val kursiHi = repository.lookupTafsirForAyah(2, 255, "hi", bookId = "al_mukhtasar")!!
+        assertEquals(1, kursiHi.volumeNumber)
+        assertEquals(261, kursiHi.chapterIndex)
+
+        val kahfHi = repository.lookupTafsirForAyah(18, 10, "hi", bookId = "al_mukhtasar")!!
+        assertEquals(2, kahfHi.volumeNumber)
+        assertEquals(989, kahfHi.chapterIndex)
+
+        // Verify exact verbatim preservation of source text (including unedited 114:1)
+        val vol4 = repository.loadCompanionVolumeContent(book, hiEd, hiEd.volumes[3]).getOrThrow()
+        assertTrue(
+            "Source text must be preserved verbatim without silent editing",
+            vol4.chapters.first { it.title.contains("Surah 114.") && it.title.endsWith("Ayah 1") }.body.contains("पानलहारी")
+        )
+
+        // Smart search inside Al-Mukhtasar Hindi finds vol 2, 2:255, 18:10, and Hindi keywords
+        val vol1 = repository.loadCompanionVolumeContent(book, hiEd, hiEd.volumes[0]).getOrThrow()
+        assertTrue(repository.smartSearchScripture(vol1, "vol 2").any { it.targetVolumeNumber == 2 })
+        assertTrue(repository.smartSearchScripture(vol1, "2:255").any { it.targetVolumeNumber == 1 && it.chapterIndex == 261 })
+        assertTrue(repository.smartSearchScripture(vol1, "18:10").any { it.targetVolumeNumber == 2 && it.chapterIndex == 989 })
+        assertTrue(repository.smartSearchScripture(vol1, "अल्लाह").isNotEmpty())
+
+        // Verify independent progress & bookmarks vs Tazkirul Quran English
+        repository.saveProgress("tazkirul_quran_v1", "en", 14, 120, 4)
+        repository.saveProgress("al_mukhtasar_v1", "hi", 42, 300, 12)
+        repository.toggleBookmark("al_mukhtasar_v1", "hi", 42, 12, "Surah 2", "अल्लाह", currentlyBookmarked = false)
+
+        val allProg = repository.allProgress.first()
+        assertEquals(14, allProg.first { it.scriptureId == "tazkirul_quran_v1" && it.languageCode == "en" }.lastPage)
+        assertEquals(42, allProg.first { it.scriptureId == "al_mukhtasar_v1" && it.languageCode == "hi" }.lastPage)
+
+        val allBms = repository.allBookmarks.first()
+        assertEquals(1, allBms.count { it.scriptureId == "al_mukhtasar_v1" && it.languageCode == "hi" })
+        assertEquals(0, allBms.count { it.scriptureId == "tazkirul_quran_v1" && it.languageCode == "hi" })
     }
 
     @Test

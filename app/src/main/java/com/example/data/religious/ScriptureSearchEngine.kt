@@ -40,7 +40,7 @@ internal data class NormalizedPageEntry(
 
 /**
  * Cached, edition-isolated offline search engine shared across ALL 6 religious books:
- * Quran, Bible, Bhagavad Gita, Dhammapada, Torah, and Tafsir Ibn Kathir.
+ * Quran, Bible, Bhagavad Gita, Dhammapada, Torah, and Tazkirul Quran.
  *
  * Built once per loaded `LoadedScriptureContent` instance so typing never rebuilds the index.
  */
@@ -59,7 +59,7 @@ class ScriptureSearchIndex internal constructor(
     val isGita: Boolean get() = scriptureId == "scripture_gita"
     val isDhammapada: Boolean get() = scriptureId == "scripture_dhammapada"
     val isTorah: Boolean get() = scriptureId == "scripture_torah"
-    val isTafsir: Boolean get() = scriptureId.startsWith("tafsir_ibn_kathir")
+    val isTafsir: Boolean get() = scriptureId.startsWith("tazkirul_quran") || scriptureId.startsWith("al_mukhtasar")
     val isVeda: Boolean
         get() = scriptureId == "scripture_rigveda" ||
             scriptureId == "scripture_samaveda" ||
@@ -536,7 +536,7 @@ class ScriptureSearchIndex internal constructor(
             }
         }
 
-        // 2. Exact Surah:Ayah mapping across ALL 8 volumes using ibn_kathir_ar_index.json
+        // 2. Exact Surah:Ayah mapping across ALL volumes using the active commentary index
         val refMatch = SURAH_AYAH_REGEX.matchEntire(q)
         if (refMatch != null) {
             val sNum = refMatch.groupValues[1].toIntOrNull()
@@ -564,7 +564,7 @@ class ScriptureSearchIndex internal constructor(
             }
         }
 
-        // 3. Bare number: match Volume (1..8) and Surah (1..114)
+        // 3. Bare number: match Volume (1..4) and Surah (1..114)
         val num = q.toIntOrNull()
         if (num != null) {
             tafsirVolumes.firstOrNull { it.volumeNumber == num }?.let { vol ->
@@ -600,7 +600,7 @@ class ScriptureSearchIndex internal constructor(
             if (hits.isNotEmpty()) return hits
         }
 
-        // 4. Surah name search across ALL 8 volumes
+        // 4. Surah name search across ALL volumes
         val compactQ = compactToken(normQ)
         val rawAr = stripArabicMarks(q)
         for (s in surahs) {

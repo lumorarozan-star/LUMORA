@@ -112,7 +112,7 @@ fun ScriptureCoverArt(
 }
 
 /**
- * Dignified cloth-bound archival cover for Tafsir Ibn Kathir (no external image needed).
+ * Dignified cloth-bound archival cover for Quran commentaries (no external image needed).
  */
 @Composable
 fun TafsirBookCover(
@@ -120,6 +120,11 @@ fun TafsirBookCover(
     modifier: Modifier = Modifier,
     elevation: Dp = 8.dp,
     cornerRadius: Dp = 8.dp,
+    arabicTitle: String = "تذكير القرآن",
+    englishTitle: String = "TAZKIRUL QURAN",
+    topColor: Color = Color(0xFF143C34),
+    baseColor: Color = Color(0xFF0E2B26),
+    bottomColor: Color = Color(0xFF091E1B),
 ) {
     val shape = RoundedCornerShape(
         topStart = 3.dp,
@@ -127,7 +132,6 @@ fun TafsirBookCover(
         topEnd = cornerRadius,
         bottomEnd = cornerRadius,
     )
-    val base = Color(0xFF0E2B26)
     val gold = Color(0xFFC9A24B)
     Box(
         modifier = modifier
@@ -135,7 +139,7 @@ fun TafsirBookCover(
             .clip(shape)
             .background(
                 Brush.verticalGradient(
-                    listOf(Color(0xFF143C34), base, Color(0xFF091E1B))
+                    listOf(topColor, baseColor, bottomColor)
                 )
             )
             .border(0.8.dp, gold.copy(alpha = 0.6f), shape)
@@ -170,7 +174,7 @@ fun TafsirBookCover(
                 modifier = Modifier.padding(horizontal = 8.dp)
             ) {
                 androidx.compose.material3.Text(
-                    text = "تفسير ابن كثير",
+                    text = arabicTitle,
                     color = Color(0xFFE9CD82),
                     fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
                     textAlign = androidx.compose.ui.text.style.TextAlign.Center,
@@ -183,7 +187,7 @@ fun TafsirBookCover(
                 )
                 androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 6.dp))
                 androidx.compose.material3.Text(
-                    text = "TAFSIR IBN KATHIR",
+                    text = englishTitle,
                     color = Color(0xFFF3EFE4),
                     fontFamily = com.example.ui.theme.PlayfairDisplayFamily,
                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,

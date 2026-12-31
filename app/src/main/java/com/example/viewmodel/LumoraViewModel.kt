@@ -203,6 +203,9 @@ data class ReligiousLibraryState(
     fun companionBookFor(religionId: String): CompanionBook? =
         companionBooks.firstOrNull { it.religionId == religionId }
 
+    fun companionBooksFor(religionId: String): List<CompanionBook> =
+        companionBooks.filter { it.religionId == religionId }
+
     fun companionBookById(bookId: String): CompanionBook? =
         companionBooks.firstOrNull { it.bookId == bookId }
 

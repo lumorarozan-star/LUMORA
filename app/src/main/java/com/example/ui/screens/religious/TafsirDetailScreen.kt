@@ -127,17 +127,23 @@ fun TafsirDetailScreen(
                     horizontalArrangement = Arrangement.spacedBy(18.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+                    val isAlMukhtasar = book.bookId == "al_mukhtasar"
                     TafsirBookCover(
-                        volumeLabel = "${activeEdition?.volumeCount ?: 8} Volumes",
+                        volumeLabel = "${activeEdition?.volumeCount ?: 4} Volumes",
+                        arabicTitle = book.arabicTitle,
+                        englishTitle = if (isAlMukhtasar) "AL-MUKHTASAR" else "TAZKIRUL QURAN",
+                        topColor = if (isAlMukhtasar) androidx.compose.ui.graphics.Color(0xFF1D2D50) else androidx.compose.ui.graphics.Color(0xFF143C34),
+                        baseColor = if (isAlMukhtasar) androidx.compose.ui.graphics.Color(0xFF13203C) else androidx.compose.ui.graphics.Color(0xFF0E2B26),
+                        bottomColor = if (isAlMukhtasar) androidx.compose.ui.graphics.Color(0xFF0B1326) else androidx.compose.ui.graphics.Color(0xFF091E1B),
                         modifier = Modifier
                             .width(114.dp)
                             .aspectRatio(3f / 4f)
                     )
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = "ISLAM · MAIN BOOK",
+                            text = if (isAlMukhtasar) "ISLAM · SEPARATE COMMENTARY · V1.0.0" else "ISLAM · SEPARATE COMMENTARY",
                             style = MaterialTheme.typography.labelSmall.copy(
-                                letterSpacing = 0.9.sp,
+                                letterSpacing = 0.8.sp,
                                 fontWeight = FontWeight.SemiBold
                             ),
                             color = extras.goldAccent
@@ -303,6 +309,24 @@ fun TafsirDetailScreen(
                             style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
+                    }
+                }
+                val unavailableEditions = remember(book.editions) { book.editions.filter { !it.available } }
+                if (unavailableEditions.isNotEmpty()) {
+                    HorizontalDivider()
+                    unavailableEditions.forEach { ed ->
+                        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(
+                                text = "${ed.displayLabel} · ${ed.licenseName}",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                            Text(
+                                text = ed.unavailableReason,
+                                style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
                     }
                 }
             }

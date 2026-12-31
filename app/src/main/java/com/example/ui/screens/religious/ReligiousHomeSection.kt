@@ -74,7 +74,7 @@ private fun ReligiousCategoryHomeCard(
 ) {
     val extras = LocalLumoraColors.current
     val languagesSummary = when (category.religionId) {
-        "islam" -> "2 Books · Quran & Tafsir Ibn Kathir"
+        "islam" -> "3 Books · Quran & 2 Commentaries"
         "hinduism" -> "5 Books · Gita & Four Vedas"
         else -> category.availableEditions.joinToString(" · ") { it.shortLabel }
     }
