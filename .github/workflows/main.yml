@@ -1,22 +1,13 @@
-name: Build LUMORA Release APK
+name: Build LUMORA Test Release APK
 
 on:
   workflow_dispatch:
-    inputs:
-      build_mode:
-        description: 'release_signed (requires real keystore) or test_unsigned (phone test only)'
-        required: false
-        default: 'release_signed'
-        type: choice
-        options:
-          - release_signed
-          - test_unsigned
 
 permissions:
   contents: read
 
 jobs:
-  build-release-apk:
+  build-test-release-apk:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -43,74 +34,83 @@ jobs:
       - name: Setup Gradle cache
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Prepare signing configuration
-        id: signing
+      - name: Prepare runner-only test signing for Release APK
         working-directory: ${{ steps.locate.outputs.project_dir }}
-        env:
-          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
-          BUILD_MODE: ${{ inputs.build_mode }}
         run: |
-          KEYSTORE_PATH="my-upload-key.jks"
-          if [ -n "$UPLOAD_KEYSTORE_BASE64" ]; then
-            printf '%s' "$UPLOAD_KEYSTORE_BASE64" | tr -d '\r\n' | base64 -d > "$KEYSTORE_PATH"
-            ls -lh "$KEYSTORE_PATH"
-            echo "signed=true" >> "$GITHUB_OUTPUT"
-          elif [ -f "$KEYSTORE_PATH" ]; then
-            echo "Using repository keystore at $KEYSTORE_PATH"
-            echo "signed=true" >> "$GITHUB_OUTPUT"
-          elif [ "$BUILD_MODE" = "test_unsigned" ]; then
-            echo "WARNING: Building TEST-ONLY unsigned/unverified release APK (NOT for Samsung Galaxy Store)."
-            echo "signed=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "ERROR: UPLOAD_KEYSTORE_BASE64 secret is missing and $KEYSTORE_PATH is not in repo."
-            echo "Either add UPLOAD_KEYSTORE_BASE64, or re-run with build_mode=test_unsigned for phone testing only."
+          APP_GRADLE=$(find . -maxdepth 3 -path "*/app/build.gradle*" | head -n 1)
+          if [ -z "$APP_GRADLE" ]; then
+            echo "ERROR: app/build.gradle(.kts) not found."
             exit 1
           fi
-
-      - name: Build Release APK
-        working-directory: ${{ steps.locate.outputs.project_dir }}
-        run: |
-          if [ "${{ steps.signing.outputs.signed }}" = "true" ]; then
-            ./gradlew --stacktrace assembleRelease
-          else
-            # Fallback for test_unsigned only when app/build.gradle still references my-upload-key.jks
-            APP_GRADLE=$(find . -maxdepth 3 -path "*/app/build.gradle*" | head -n 1)
-            if [ -n "$APP_GRADLE" ] && grep -q "my-upload-key.jks" "$APP_GRADLE"; then
-              python3 - "$APP_GRADLE" <<'PY'
+          echo "Patching $APP_GRADLE only inside runner memory/workspace for test APK..."
+          python3 - "$APP_GRADLE" <<'PY'
           import pathlib, re, sys
           p = pathlib.Path(sys.argv[1])
           s = p.read_text(encoding="utf-8")
-          s = re.sub(r'(signingConfig\s*=\s*signingConfigs\.release)', r'// \1', s)
+          # Remove release signingConfig reference so missing my-upload-key.jks does not block test build
+          s = re.sub(r'^\s*signingConfig\s*=\s*signingConfigs\.release\s*$', '            // signingConfig removed for runner test APK', s, flags=re.M)
+          s = re.sub(r'signingConfig\s+signingConfigs\.release', '// signingConfig removed for runner test APK', s)
           p.write_text(s, encoding="utf-8")
           PY
-            fi
-            ./gradlew --stacktrace assembleRelease
-          fi
 
-      - name: Verify Release APK and print size
-        id: apk
+      - name: Build Release APK
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        run: ./gradlew --stacktrace assembleRelease
+
+      - name: Sign test APK with temporary debug key so Android installs it
+        id: sign_test
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: |
-          APK_PATH=$(find app/build/outputs/apk/release -type f -name "*.apk" | head -n 1)
-          if [ -z "$APK_PATH" ] || [ ! -f "$APK_PATH" ]; then
+          APK_RAW=$(find app/build/outputs/apk/release -type f -name "*.apk" | head -n 1)
+          if [ -z "$APK_RAW" ] || [ ! -f "$APK_RAW" ]; then
             echo "ERROR: Release APK not found."
             exit 1
           fi
-          case "$APK_PATH" in
+          case "$APK_RAW" in
             *debug*)
-              echo "ERROR: Refusing to upload a Debug APK: $APK_PATH"
+              echo "ERROR: Refusing to use a Debug APK: $APK_RAW"
               exit 1
               ;;
           esac
-          SIZE_BYTES=$(stat -c%s "$APK_PATH")
-          SIZE_MB=$(awk "BEGIN { printf \"%.2f\", $SIZE_BYTES / 1048576 }")
-          echo "Verified Release APK: $APK_PATH"
-          echo "Release APK size: ${SIZE_MB} MB"
-          echo "apk_path=$APK_PATH" >> "$GITHUB_OUTPUT"
 
-      - name: Upload Release APK artifact
+          ANDROID_SDK="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          BUILD_TOOLS_DIR=$(find "$ANDROID_SDK/build-tools" -maxdepth 1 -mindepth 1 | sort -V | tail -n 1)
+          ZIPALIGN="$BUILD_TOOLS_DIR/zipalign"
+          APKSIGNER="$BUILD_TOOLS_DIR/apksigner"
+
+          TEST_KS="$RUNNER_TEMP/test-only.keystore"
+          keytool -genkeypair -v -keystore "$TEST_KS" \
+            -alias lumora_test -keyalg RSA -keysize 2048 -validity 30 \
+            -storepass testpass123 -keypass testpass123 \
+            -dname "CN=LUMORA Test, OU=Test, O=ROZAN, L=NA, S=NA, C=IN"
+
+          ALIGNED_APK="$RUNNER_TEMP/LUMORA-test-release-aligned.apk"
+          SIGNED_APK="$RUNNER_TEMP/LUMORA-test-release-signed.apk"
+
+          if [ -x "$ZIPALIGN" ]; then
+            "$ZIPALIGN" -f -p 4 "$APK_RAW" "$ALIGNED_APK"
+          else
+            cp "$APK_RAW" "$ALIGNED_APK"
+          fi
+
+          if [ -x "$APKSIGNER" ]; then
+            "$APKSIGNER" sign --ks "$TEST_KS" \
+              --ks-pass pass:testpass123 --key-pass pass:testpass123 \
+              --out "$SIGNED_APK" "$ALIGNED_APK"
+            FINAL_APK="$SIGNED_APK"
+          else
+            FINAL_APK="$ALIGNED_APK"
+          fi
+
+          SIZE_BYTES=$(stat -c%s "$FINAL_APK")
+          SIZE_MB=$(awk "BEGIN { printf \"%.2f\", $SIZE_BYTES / 1048576 }")
+          echo "Test Release APK ready: $FINAL_APK"
+          echo "Test Release APK size: ${SIZE_MB} MB"
+          echo "final_apk=$FINAL_APK" >> "$GITHUB_OUTPUT"
+
+      - name: Upload Test Release APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: LUMORA-optimized-release-APK
-          path: ${{ steps.locate.outputs.project_dir }}/${{ steps.apk.outputs.apk_path }}
+          path: ${{ steps.sign_test.outputs.final_apk }}
           if-no-files-found: error
