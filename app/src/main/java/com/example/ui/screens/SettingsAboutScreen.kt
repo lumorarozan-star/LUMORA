@@ -21,11 +21,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.outlined.AccessTime
-import androidx.compose.material.icons.outlined.AdminPanelSettings
 import androidx.compose.material.icons.outlined.Balance
 import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.Language
-import androidx.compose.material.icons.outlined.Lock
 import androidx.compose.material.icons.outlined.Palette
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
@@ -63,13 +61,11 @@ import com.example.viewmodel.LumoraUiState
 fun SettingsAboutScreen(
     uiState: LumoraUiState,
     readingInsights: ReadingInsightsSummary,
-    isAdminUnlocked: Boolean,
     onBack: () -> Unit,
     onSetAppTheme: (AppThemeMode) -> Unit,
     onSetReaderTheme: (ReaderThemeMode) -> Unit,
     onSetPreferredLanguage: (BookLanguage) -> Unit,
     onOpenReadingInsights: () -> Unit,
-    onOpenAdminManager: () -> Unit,
     onOpenAboutLegal: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -282,22 +278,7 @@ fun SettingsAboutScreen(
                     )
                 }
 
-                // D. Book Manager
-                item {
-                    SettingsSectionHeader("Book Manager")
-                    Spacer(Modifier.height(8.dp))
-                    SettingsNavigationRow(
-                        icon = if (isAdminUnlocked) Icons.Outlined.AdminPanelSettings else Icons.Outlined.Lock,
-                        title = "Book Manager (Admin)",
-                        subtitle = if (isAdminUnlocked) "Unlocked — Manage books & chapters" else "Protected access",
-                        contentDescription = "Open Book Manager",
-                        onClick = onOpenAdminManager,
-                        highlightedBorder = true,
-                        testTag = "settings_admin_manager_card",
-                    )
-                }
-
-                // E. About & Legal
+                // D. About & Legal
                 item {
                     SettingsSectionHeader("About & Legal")
                     Spacer(Modifier.height(8.dp))
@@ -349,7 +330,6 @@ private fun SettingsNavigationRow(
     contentDescription: String,
     onClick: () -> Unit,
     testTag: String,
-    highlightedBorder: Boolean = false,
 ) {
     val extras = LocalLumoraColors.current
     Surface(
@@ -357,7 +337,7 @@ private fun SettingsNavigationRow(
         color = MaterialTheme.colorScheme.surface,
         border = BorderStroke(
             width = 1.dp,
-            color = if (highlightedBorder) extras.goldAccent.copy(alpha = 0.35f) else MaterialTheme.colorScheme.outlineVariant,
+            color = MaterialTheme.colorScheme.outlineVariant,
         ),
         modifier = Modifier
             .fillMaxWidth()

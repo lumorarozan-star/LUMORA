@@ -57,10 +57,6 @@ import com.example.ui.screens.ReaderScreen
 import com.example.ui.screens.ReadingInsightsScreen
 import com.example.ui.screens.SearchScreen
 import com.example.ui.screens.SettingsAboutScreen
-import com.example.ui.screens.admin.AdminBookEditorScreen
-import com.example.ui.screens.admin.AdminBookManagerScreen
-import com.example.ui.screens.admin.AdminChaptersScreen
-import com.example.ui.screens.admin.AdminGateScreen
 import com.example.ui.screens.religious.ReligiousCategoryScreen
 import com.example.ui.screens.religious.ReligiousReaderScreen
 import com.example.ui.screens.religious.SharedScriptureReaderScaffold
@@ -135,8 +131,7 @@ fun LumoraApp(viewModel: LumoraViewModel) {
         } ?: readerBook?.selectedLanguage ?: uiState.preferences.preferredReadingLanguage
         val loadedReadyBook = (readerState as? com.example.viewmodel.ReaderContentState.Ready)?.content
             ?.takeIf { readerBook != null && it.title == readerBook.title }
-        val shouldTrackReading = !current.isAdminPreview &&
-            readerBook != null &&
+        val shouldTrackReading = readerBook != null &&
             loadedReadyBook != null &&
             loadedReadyBook.isCompleteBook
         BindReadingSessionTimer(
@@ -158,7 +153,6 @@ fun LumoraApp(viewModel: LumoraViewModel) {
                 initialPage = current.initialPage,
                 initialChapterIndex = current.initialChapterIndex,
                 initialLanguage = resolvedLang,
-                isAdminPreview = current.isAdminPreview,
                 uiState = uiState,
                 readerState = readerState,
                 onLoadBook = { b, lang -> viewModel.loadReaderBook(b, lang) },
@@ -634,19 +628,11 @@ fun LumoraApp(viewModel: LumoraViewModel) {
                             LumoraDestination.Settings -> SettingsAboutScreen(
                                 uiState = uiState,
                                 readingInsights = readingInsights,
-                                isAdminUnlocked = uiState.isAdminUnlocked,
                                 onBack = ::popBack,
                                 onSetAppTheme = viewModel::setAppTheme,
                                 onSetReaderTheme = viewModel::setReaderTheme,
                                 onSetPreferredLanguage = viewModel::setPreferredLanguage,
                                 onOpenReadingInsights = { push(LumoraDestination.ReadingInsights) },
-                                onOpenAdminManager = {
-                                    if (uiState.isAdminUnlocked) {
-                                        push(LumoraDestination.AdminManager)
-                                    } else {
-                                        push(LumoraDestination.AdminGate)
-                                    }
-                                },
                                 onOpenAboutLegal = { push(LumoraDestination.AboutLegal) },
                             )
                             LumoraDestination.ReadingInsights -> ReadingInsightsScreen(
@@ -739,76 +725,6 @@ fun LumoraApp(viewModel: LumoraViewModel) {
                                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                                         CircularProgressIndicator(color = extras.goldAccent)
                                     }
-                                }
-                            }
-                            LumoraDestination.AdminGate -> AdminGateScreen(
-                                isConfigured = uiState.preferences.isAdminPassphraseConfigured,
-                                onBack = ::popBack,
-                                onSetupPassphrase = viewModel::setupAdminPassphrase,
-                                onUnlock = viewModel::unlockAdmin,
-                                onSuccess = {
-                                    if (backStack.lastOrNull() == LumoraDestination.AdminGate) {
-                                        backStack.removeAt(backStack.lastIndex)
-                                    }
-                                    push(LumoraDestination.AdminManager)
-                                },
-                            )
-                            LumoraDestination.AdminManager -> {
-                                if (!uiState.isAdminUnlocked) {
-                                    LaunchedEffect(Unit) {
-                                        popBack()
-                                    }
-                                } else {
-                                    AdminBookManagerScreen(
-                                        uiState = uiState,
-                                        onBack = ::popBack,
-                                        onLockSession = {
-                                            viewModel.lockAdmin()
-                                            popBack()
-                                        },
-                                        onAddBook = { push(LumoraDestination.AdminBookEditor(bookId = null)) },
-                                        onEditBook = { push(LumoraDestination.AdminBookEditor(bookId = it)) },
-                                        onManageChapters = { push(LumoraDestination.AdminChapters(bookId = it)) },
-                                        onPreviewBook = { push(LumoraDestination.Reader(bookId = it, isAdminPreview = true)) },
-                                        onTogglePublished = viewModel::setBookPublished,
-                                        onDeleteBook = viewModel::deleteBook,
-                                    )
-                                }
-                            }
-                            is LumoraDestination.AdminBookEditor -> {
-                                if (!uiState.isAdminUnlocked) {
-                                    LaunchedEffect(Unit) {
-                                        popBack()
-                                    }
-                                } else {
-                                    AdminBookEditorScreen(
-                                        bookId = current.bookId,
-                                        uiState = uiState,
-                                        onBack = ::popBack,
-                                        onSaveBook = viewModel::saveAdminBook,
-                                        onAttachCover = viewModel::attachCoverImage,
-                                        onImportContent = viewModel::importContentForBook,
-                                        onFetchOnlineContent = viewModel::fetchAuthorizedOnlineBook,
-                                        onOpenChapters = { push(LumoraDestination.AdminChapters(bookId = it)) },
-                                        onPreviewBook = { push(LumoraDestination.Reader(bookId = it, isAdminPreview = true)) },
-                                    )
-                                }
-                            }
-                            is LumoraDestination.AdminChapters -> {
-                                if (!uiState.isAdminUnlocked) {
-                                    LaunchedEffect(Unit) {
-                                        popBack()
-                                    }
-                                } else {
-                                    AdminChaptersScreen(
-                                        bookId = current.bookId,
-                                        uiState = uiState,
-                                        onBack = ::popBack,
-                                        onPreviewBook = { push(LumoraDestination.Reader(bookId = it, isAdminPreview = true)) },
-                                        onSaveChapter = viewModel::saveChapter,
-                                        onDeleteChapter = viewModel::deleteChapter,
-                                        onMoveChapter = viewModel::moveChapter,
-                                    )
                                 }
                             }
                             is LumoraDestination.Reader -> Unit

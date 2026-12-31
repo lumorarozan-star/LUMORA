@@ -310,23 +310,20 @@ class ReadingInsightsAndRefinementTest {
     }
 
     @Test
-    fun `settings screen shows 5 sections and triggers reading insights and about legal callbacks`() {
+    fun `settings screen shows 4 sections and triggers reading insights and about legal callbacks`() {
         var insightsClicked = false
         var aboutClicked = false
-        var adminClicked = false
 
         composeRule.setContent {
             LumoraTheme(darkTheme = true) {
                 SettingsAboutScreen(
                     uiState = LumoraUiState(isLoading = false),
                     readingInsights = ReadingInsightsSummary(lifetimeSeconds = 5_400L),
-                    isAdminUnlocked = false,
                     onBack = {},
                     onSetAppTheme = {},
                     onSetReaderTheme = {},
                     onSetPreferredLanguage = {},
                     onOpenReadingInsights = { insightsClicked = true },
-                    onOpenAdminManager = { adminClicked = true },
                     onOpenAboutLegal = { aboutClicked = true },
                 )
             }
@@ -339,10 +336,6 @@ class ReadingInsightsAndRefinementTest {
         composeRule.onNodeWithText("1h 30m").assertIsDisplayed()
         composeRule.onNodeWithTag("settings_reading_insights_row").performClick()
         assertTrue(insightsClicked)
-
-        composeRule.onNode(hasScrollToNodeAction()).performScrollToNode(hasTestTag("settings_admin_manager_card"))
-        composeRule.onNodeWithTag("settings_admin_manager_card").performClick()
-        assertTrue(adminClicked)
 
         composeRule.onNode(hasScrollToNodeAction()).performScrollToNode(hasTestTag("settings_about_legal_row"))
         composeRule.onNodeWithTag("settings_about_legal_row").performClick()

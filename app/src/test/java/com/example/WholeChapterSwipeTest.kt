@@ -440,7 +440,6 @@ class WholeChapterSwipeTest {
                     bookId = book.id,
                     initialPage = 1, // inside Chapter 1 (page 2 of 9)
                     initialLanguage = BookLanguage.ENGLISH,
-                    isAdminPreview = false,
                     uiState = uiState,
                     readerState = ReaderContentState.Ready(loaded),
                     onLoadBook = { _, _ -> },
@@ -547,7 +546,6 @@ class WholeChapterSwipeTest {
                     initialPage = 0,
                     initialLanguage = BookLanguage.ENGLISH,
                     initialNavigationMode = ReadingNavigationMode.WHOLE_CHAPTER_SWIPE,
-                    isAdminPreview = false,
                     uiState = uiState,
                     readerState = ReaderContentState.Ready(loaded),
                     onLoadBook = { _, _ -> },

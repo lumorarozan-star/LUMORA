@@ -13,7 +13,6 @@ import java.io.BufferedInputStream
 import java.io.File
 import java.io.InputStream
 import java.util.zip.GZIPInputStream
-import java.util.zip.ZipInputStream
 
 data class ReaderChapter(
     val index: Int,
@@ -51,12 +50,10 @@ object BookContentLoader {
     private const val CHARS_PER_PAGE = 1450
 
     /**
-     * Hybrid offline-first content loader for LUMORA:
-     * 1) Local PDF file (imported by Admin) -> native PdfRenderer
-     * 2) Structured Room chapters & subchapters (admin-authored / edited / imported)
-     * 3) Pre-bundled gzipped JSON complete book asset in app/src/main/assets/books/<id>.lbook
-     * 4) Attached local TXT/EPUB/HTML fallback if present on disk
-     * 5) Honest unavailable notice — NEVER fabricates missing chapters or pretends a book is complete!
+     * Offline-first content loader for LUMORA:
+     * 1) Pre-bundled compressed JSON complete book asset in app/src/main/assets/books/<id>.lbook
+     * 2) Structured Room chapters & subchapters if present
+     * 3) Honest unavailable notice — NEVER fabricates missing chapters or pretends a book is complete!
      */
     fun loadBook(
         book: BookEntity,
@@ -104,20 +101,6 @@ object BookContentLoader {
                 .getOrDefault(emptyList())
             if (assetChapters.isNotEmpty()) {
                 return buildFromChapters(book, assetChapters, BookLanguage.ENGLISH)
-            }
-        }
-
-        if (!localPath.isNullOrBlank()) {
-            val file = File(localPath)
-            if (file.exists() && file.length() > 0L) {
-                val parsed = when (book.localFileFormat?.uppercase()) {
-                    "EPUB" -> runCatching { parseEpubToChapters(book.id, file) }.getOrDefault(emptyList())
-                    "HTML", "HTM" -> runCatching { parseHtmlToChapters(book.id, book.title, file.readText(Charsets.UTF_8)) }.getOrDefault(emptyList())
-                    else -> runCatching { parsePlainTextToChapters(book.id, file.readText(Charsets.UTF_8)) }.getOrDefault(emptyList())
-                }
-                if (parsed.isNotEmpty()) {
-                    return buildFromChapters(book, parsed, BookLanguage.ENGLISH)
-                }
             }
         }
 
@@ -299,7 +282,7 @@ object BookContentLoader {
             appendLine()
             appendLine("CONTENT NOT YET LOADED")
             appendLine()
-            appendLine("The full readable text for this title has not yet been added by the administrator.")
+            appendLine("The full readable text for this title is currently unavailable offline.")
             appendLine()
             appendLine("Title Summary")
             appendLine(book.description)
@@ -355,167 +338,6 @@ object BookContentLoader {
             offset = end
         }
         return if (out.isEmpty()) listOf(clean) else out
-    }
-
-    /**
-     * Converts a plain-text book (including Project Gutenberg files) into structured ChapterEntity rows.
-     */
-    fun parsePlainTextToChapters(bookId: String, rawText: String): List<ChapterEntity> {
-        var text = rawText
-        val startMarker = Regex("\\*\\*\\*\\s*START OF (THE|THIS) PROJECT GUTENBERG[^*]+\\*\\*\\*", RegexOption.IGNORE_CASE)
-        val endMarker = Regex("\\*\\*\\*\\s*END OF (THE|THIS) PROJECT GUTENBERG[^*]+\\*\\*\\*", RegexOption.IGNORE_CASE)
-        startMarker.find(text)?.let { text = text.substring(it.range.last + 1) }
-        endMarker.find(text)?.let { text = text.substring(0, it.range.first) }
-
-        val normalized = text.replace("\r\n", "\n").replace(Regex("\n{3,}"), "\n\n").trim()
-        if (normalized.isBlank()) return emptyList()
-
-        val headingRegex = Regex("^(CHAPTER|BOOK|PART|SECTION|ESSAY|LETTER|VOLUME)\\s+[IVXLCDM0-9]+[.:\\-\\s]*.*$", RegexOption.IGNORE_CASE)
-        val chapters = mutableListOf<ChapterEntity>()
-        var currentTitle = "Introduction"
-        val currentBody = StringBuilder()
-
-        fun flushChapter() {
-            val bodyStr = currentBody.toString().trim()
-            if (bodyStr.length >= 20) {
-                chapters.add(
-                    ChapterEntity(
-                        bookId = bookId,
-                        title = currentTitle.take(80),
-                        orderIndex = chapters.size,
-                        contentFormat = ChapterFormat.PLAIN_TEXT.name,
-                        body = bodyStr
-                    )
-                )
-            }
-            currentBody.clear()
-        }
-
-        for (para in normalized.split("\n\n")) {
-            val trimmed = para.trim()
-            if (trimmed.isEmpty()) continue
-            val firstLine = trimmed.lineSequence().first().trim()
-            if (firstLine.length in 4..80 && headingRegex.matches(firstLine) && chapters.size < 160) {
-                flushChapter()
-                currentTitle = firstLine
-                val remainder = trimmed.substringAfter(firstLine).trim()
-                if (remainder.isNotEmpty()) currentBody.append(remainder)
-            } else {
-                if (currentBody.isNotEmpty()) currentBody.append("\n\n")
-                currentBody.append(trimmed)
-            }
-        }
-        flushChapter()
-
-        if (chapters.isEmpty()) {
-            return listOf(
-                ChapterEntity(
-                    bookId = bookId,
-                    title = "Complete Text",
-                    orderIndex = 0,
-                    contentFormat = ChapterFormat.PLAIN_TEXT.name,
-                    body = normalized
-                )
-            )
-        }
-        return chapters
-    }
-
-    /**
-     * Converts an HTML document into structured HTML ChapterEntity rows by heading boundaries.
-     */
-    fun parseHtmlToChapters(bookId: String, defaultTitle: String, rawHtml: String): List<ChapterEntity> {
-        val bodyMatch = Regex("<body[^>]*>(.*)</body>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
-            .find(rawHtml)
-        val body = bodyMatch?.groupValues?.getOrNull(1) ?: rawHtml
-        val clean = body
-            .replace(Regex("<script[^>]*>.*?</script>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)), "")
-            .replace(Regex("<style[^>]*>.*?</style>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)), "")
-            .trim()
-        if (clean.isBlank()) return emptyList()
-
-        val parts = clean.split(Regex("(?=<h[12][^>]*>)", RegexOption.IGNORE_CASE))
-        val chapters = mutableListOf<ChapterEntity>()
-        parts.forEach { part ->
-            val trimmed = part.trim()
-            if (stripHtmlRegex(trimmed).length < 15) return@forEach
-            val hMatch = Regex("<h[12][^>]*>(.*?)</h[12]>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)).find(trimmed)
-            val title = hMatch?.groupValues?.getOrNull(1)?.let(::stripHtmlRegex)?.trim()
-                ?.takeIf { it.isNotBlank() } ?: "$defaultTitle — Part ${chapters.size + 1}"
-            chapters.add(
-                ChapterEntity(
-                    bookId = bookId,
-                    title = title.take(80),
-                    orderIndex = chapters.size,
-                    contentFormat = ChapterFormat.HTML.name,
-                    body = trimmed
-                )
-            )
-        }
-        return if (chapters.isNotEmpty()) chapters else listOf(
-            ChapterEntity(
-                bookId = bookId,
-                title = defaultTitle.take(80),
-                orderIndex = 0,
-                contentFormat = ChapterFormat.HTML.name,
-                body = clean
-            )
-        )
-    }
-
-    /**
-     * Extracts XHTML/HTML chapters from an imported legal EPUB archive directly into Room ChapterEntity rows.
-     */
-    fun parseEpubToChapters(bookId: String, file: File): List<ChapterEntity> {
-        val rawEntries = mutableListOf<Pair<String, String>>()
-        file.inputStream().use { fis ->
-            extractEpubHtmlEntries(fis, rawEntries)
-        }
-        if (rawEntries.isEmpty()) return emptyList()
-        rawEntries.sortBy { it.first }
-        val chapters = mutableListOf<ChapterEntity>()
-        for ((name, html) in rawEntries.take(150)) {
-            val headingMatch = Regex("<(h1|h2|title)[^>]*>(.*?)</\\1>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
-                .find(html)
-            val heading = headingMatch?.groupValues?.getOrNull(2)?.let(::stripHtmlRegex)?.trim().orEmpty()
-                .ifBlank { name.substringAfterLast('/').substringBeforeLast('.').replace('_', ' ').replace('-', ' ') }
-
-            val bodyMatch = Regex("<body[^>]*>(.*)</body>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
-                .find(html)
-            val bodyHtml = (bodyMatch?.groupValues?.getOrNull(1) ?: html)
-                .replace(Regex("<script[^>]*>.*?</script>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)), "")
-                .replace(Regex("<style[^>]*>.*?</style>", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)), "")
-                .trim()
-            if (stripHtmlRegex(bodyHtml).length < 40) continue
-            chapters.add(
-                ChapterEntity(
-                    bookId = bookId,
-                    title = heading.ifBlank { "Chapter ${chapters.size + 1}" }.take(80),
-                    orderIndex = chapters.size,
-                    contentFormat = ChapterFormat.HTML.name,
-                    body = bodyHtml
-                )
-            )
-        }
-        return chapters
-    }
-
-    private fun extractEpubHtmlEntries(inputStream: InputStream, out: MutableList<Pair<String, String>>) {
-        ZipInputStream(inputStream).use { zis ->
-            var entry = zis.nextEntry
-            while (entry != null) {
-                val lower = entry.name.lowercase()
-                if (!entry.isDirectory &&
-                    (lower.endsWith(".xhtml") || lower.endsWith(".html") || lower.endsWith(".htm")) &&
-                    !lower.contains("nav") && !lower.contains("toc")
-                ) {
-                    val content = zis.bufferedReader(Charsets.UTF_8).readText()
-                    out.add(entry.name to content)
-                }
-                zis.closeEntry()
-                entry = zis.nextEntry
-            }
-        }
     }
 
     private fun stripHtmlRegex(html: String): String {

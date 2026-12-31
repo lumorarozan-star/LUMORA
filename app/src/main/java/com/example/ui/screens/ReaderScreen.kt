@@ -169,7 +169,6 @@ fun ReaderScreen(
     initialPage: Int?,
     initialChapterIndex: Int? = null,
     initialLanguage: BookLanguage? = null,
-    isAdminPreview: Boolean,
     uiState: LumoraUiState,
     readerState: ReaderContentState,
     onLoadBook: (BookEntity, BookLanguage) -> Unit,
@@ -322,7 +321,7 @@ fun ReaderScreen(
     }
 
     fun emitProgress(page: Int, chapterIdx: Int, mode: ReadingNavigationMode) {
-        if (book == null || isAdminPreview || readyContent == null) return
+        if (book == null || readyContent == null) return
         if (readyContent.language != activeLanguage || !readyContent.isCompleteBook) return
         val safePage = page.coerceIn(0, (totalPages - 1).coerceAtLeast(0))
         val safeCh = chapterIdx.coerceIn(0, (totalChapters - 1).coerceAtLeast(0))
@@ -378,7 +377,7 @@ fun ReaderScreen(
     // Save reading progress independently per language & mode after page/chapter turn settles
     LaunchedEffect(normalPagerState, totalPages, readyContent, activeLanguage, effectiveWholeChapterMode) {
         if (effectiveWholeChapterMode) return@LaunchedEffect
-        if (book == null || isAdminPreview || readyContent == null) return@LaunchedEffect
+        if (book == null || readyContent == null) return@LaunchedEffect
         if (readyContent.language != activeLanguage || !readyContent.isCompleteBook) return@LaunchedEffect
         snapshotFlow { normalPagerState.settledPage }
             .distinctUntilChanged()
@@ -393,7 +392,7 @@ fun ReaderScreen(
 
     LaunchedEffect(chapterPagerState, totalChapters, readyContent, activeLanguage, effectiveWholeChapterMode) {
         if (!effectiveWholeChapterMode) return@LaunchedEffect
-        if (book == null || isAdminPreview) return@LaunchedEffect
+        if (book == null) return@LaunchedEffect
         if (readyContent.language != activeLanguage || !readyContent.isCompleteBook) return@LaunchedEffect
         snapshotFlow { chapterPagerState.settledPage }
             .distinctUntilChanged()
@@ -739,7 +738,6 @@ fun ReaderScreen(
                                     unitSingular = unitSpec.unitSingular,
                                     allPages = readyContent?.pages.orEmpty(),
                                     pageRange = chRange,
-                                    isAdminPreview = isAdminPreview,
                                     isBookmarked = pagerIndex in bookmarkedChapterStarts,
                                     fontFamily = readerFontFamily,
                                     fontSizeSp = prefs.readerFontSizeSp,
@@ -767,7 +765,6 @@ fun ReaderScreen(
                                     pageIndex = pagerIndex,
                                     totalPages = totalPages,
                                     isChapterStart = isChapterStart,
-                                    isAdminPreview = isAdminPreview,
                                     isBookmarked = pagerIndex in bookmarkedPages,
                                     fontFamily = readerFontFamily,
                                     fontSizeSp = prefs.readerFontSizeSp,
@@ -888,7 +885,7 @@ fun ReaderScreen(
                     ) {
                         Icon(Icons.AutoMirrored.Outlined.List, contentDescription = "Table of contents", tint = colors.ink)
                     }
-                    if (!isAdminPreview && readyContent?.isCompleteBook == true) {
+                    if (readyContent?.isCompleteBook == true) {
                         IconButton(
                             onClick = {
                                 controlInteractionTick++
@@ -1657,7 +1654,6 @@ private fun ClassicBookPageLeaf(
     pageIndex: Int,
     totalPages: Int,
     isChapterStart: Boolean,
-    isAdminPreview: Boolean,
     isBookmarked: Boolean,
     fontFamily: FontFamily,
     fontSizeSp: Float,
@@ -1764,20 +1760,6 @@ private fun ClassicBookPageLeaf(
                     .verticalScroll(pageScroll)
                     .padding(top = 18.dp, bottom = 12.dp)
             ) {
-                if (isAdminPreview) {
-                    Surface(
-                        color = DeepNavy,
-                        shape = RoundedCornerShape(6.dp),
-                        modifier = Modifier.padding(bottom = 12.dp)
-                    ) {
-                        Text(
-                            text = "ADMIN PREVIEW",
-                            style = MaterialTheme.typography.labelSmall.copy(color = BrightGold, letterSpacing = 1.sp),
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
-                        )
-                    }
-                }
-
                 if (isChapterStart && chapterTitle.isNotBlank()) {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
@@ -1909,7 +1891,6 @@ private fun ClassicFullChapterLeaf(
     unitSingular: String,
     allPages: List<ReaderPage>,
     pageRange: IntRange,
-    isAdminPreview: Boolean,
     isBookmarked: Boolean,
     fontFamily: FontFamily,
     fontSizeSp: Float,
@@ -2015,19 +1996,6 @@ private fun ClassicFullChapterLeaf(
                             .fillMaxWidth()
                             .padding(bottom = 20.dp)
                     ) {
-                        if (isAdminPreview) {
-                            Surface(
-                                color = DeepNavy,
-                                shape = RoundedCornerShape(6.dp),
-                                modifier = Modifier.padding(bottom = 10.dp)
-                            ) {
-                                Text(
-                                    text = "ADMIN PREVIEW",
-                                    style = MaterialTheme.typography.labelSmall.copy(color = BrightGold, letterSpacing = 1.sp),
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
-                                )
-                            }
-                        }
                         Box(
                             modifier = Modifier
                                 .width(32.dp)

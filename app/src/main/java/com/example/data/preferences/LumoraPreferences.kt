@@ -23,13 +23,7 @@ data class UserPreferences(
     val readerFullScreen: Boolean = true,
     val preferredReadingLanguage: BookLanguage = BookLanguage.ENGLISH,
     val readingNavigationMode: ReadingNavigationMode = ReadingNavigationMode.NORMAL_PAGE_SWIPE,
-    // Admin credential stored strictly as salted PBKDF2 hash — never plaintext, never hardcoded
-    val adminPassphraseSalt: String = "",
-    val adminPassphraseHash: String = "",
-) {
-    val isAdminPassphraseConfigured: Boolean
-        get() = adminPassphraseSalt.isNotBlank() && adminPassphraseHash.isNotBlank()
-}
+)
 
 class LumoraPreferences(private val context: Context) {
     private object Keys {
@@ -40,8 +34,6 @@ class LumoraPreferences(private val context: Context) {
         val READER_FULL_SCREEN = booleanPreferencesKey("reader_full_screen")
         val PREFERRED_LANGUAGE = stringPreferencesKey("preferred_reading_language")
         val READING_NAVIGATION_MODE = stringPreferencesKey("reading_navigation_mode")
-        val ADMIN_SALT = stringPreferencesKey("admin_passphrase_salt")
-        val ADMIN_HASH = stringPreferencesKey("admin_passphrase_hash")
     }
 
     val preferencesFlow: Flow<UserPreferences> = context.lumoraDataStore.data.map { prefs ->
@@ -61,8 +53,6 @@ class LumoraPreferences(private val context: Context) {
             readingNavigationMode = prefs[Keys.READING_NAVIGATION_MODE]?.let {
                 runCatching { ReadingNavigationMode.valueOf(it) }.getOrNull()
             } ?: ReadingNavigationMode.NORMAL_PAGE_SWIPE,
-            adminPassphraseSalt = prefs[Keys.ADMIN_SALT] ?: "",
-            adminPassphraseHash = prefs[Keys.ADMIN_HASH] ?: "",
         )
     }
 
@@ -92,12 +82,5 @@ class LumoraPreferences(private val context: Context) {
 
     suspend fun setReadingNavigationMode(mode: ReadingNavigationMode) {
         context.lumoraDataStore.edit { it[Keys.READING_NAVIGATION_MODE] = mode.name }
-    }
-
-    suspend fun saveAdminCredential(saltBase64: String, hashBase64: String) {
-        context.lumoraDataStore.edit {
-            it[Keys.ADMIN_SALT] = saltBase64
-            it[Keys.ADMIN_HASH] = hashBase64
-        }
     }
 }

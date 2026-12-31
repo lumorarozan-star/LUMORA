@@ -1,14 +1,11 @@
 package com.example.data.repository
 
 import android.content.Context
-import android.net.Uri
-import android.provider.OpenableColumns
 import com.example.data.local.BookEntity
 import com.example.data.local.BookLanguage
 import com.example.data.local.BookmarkEntity
 import com.example.data.local.CategoryEntity
 import com.example.data.local.ChapterEntity
-import com.example.data.local.ChapterFormat
 import com.example.data.local.ContentSourceType
 import com.example.data.local.LumoraDao
 import com.example.data.local.LumoraSeedData
@@ -21,24 +18,11 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
-import org.json.JSONObject
-import java.io.File
-import java.net.HttpURLConnection
-import java.net.URL
-import java.util.UUID
 
 class LumoraRepository(
     private val context: Context,
     private val dao: LumoraDao,
 ) {
-
-    private val booksDir: File by lazy {
-        File(context.filesDir, "lumora_books").apply { mkdirs() }
-    }
-
-    private val coversDir: File by lazy {
-        File(context.filesDir, "lumora_covers").apply { mkdirs() }
-    }
 
     val categories: Flow<List<CategoryEntity>> = dao.observeCategories()
     val allBooks: Flow<List<BookEntity>> = dao.observeAllBooks()
@@ -293,237 +277,5 @@ class LumoraRepository(
 
     suspend fun deleteBookmark(bookmarkId: Long) {
         dao.deleteBookmark(bookmarkId)
-    }
-
-    // ---- Protected Admin Book Manager Operations ----
-
-    suspend fun saveAdminBook(book: BookEntity): BookEntity = withContext(Dispatchers.IO) {
-        val id = book.id.ifBlank { "book_${UUID.randomUUID().toString().take(8)}" }
-        val chapterCount = dao.getChapterCountForBook(id)
-        val hasPdf = book.localFileFormat.equals("PDF", ignoreCase = true) && !book.localFilePath.isNullOrBlank()
-        val hasContent = chapterCount > 0 || hasPdf || book.hasCompleteContent
-        val normalized = book.copy(
-            id = id,
-            hasCompleteContent = hasContent,
-            contentSourceType = if (chapterCount > 0 && book.contentSourceType == ContentSourceType.METADATA_ONLY.name) {
-                ContentSourceType.ADMIN_CHAPTERS.name
-            } else {
-                book.contentSourceType
-            }
-        )
-        dao.upsertBook(normalized)
-        normalized
-    }
-
-    suspend fun deleteBook(book: BookEntity) = withContext(Dispatchers.IO) {
-        book.localFilePath?.let { runCatching { File(it).delete() } }
-        book.coverImagePath?.let { runCatching { File(it).delete() } }
-        dao.deleteBookById(book.id)
-    }
-
-    suspend fun setBookPublished(bookId: String, published: Boolean) {
-        dao.setBookPublished(bookId, published)
-    }
-
-    suspend fun saveBookCoverFromUri(bookId: String, uri: Uri): Result<String> = withContext(Dispatchers.IO) {
-        runCatching {
-            val dest = File(coversDir, "${bookId}_${System.currentTimeMillis()}.jpg")
-            context.contentResolver.openInputStream(uri)?.use { input ->
-                dest.outputStream().use { output -> input.copyTo(output) }
-            } ?: throw IllegalStateException("Could not read selected image.")
-            dao.updateCoverImage(bookId, dest.absolutePath)
-            dest.absolutePath
-        }
-    }
-
-    suspend fun saveChapter(chapter: ChapterEntity): Long = withContext(Dispatchers.IO) {
-        val id = dao.upsertChapter(chapter.copy(updatedAt = System.currentTimeMillis()))
-        val book = dao.getBookById(chapter.bookId)
-        if (book != null) {
-            val source = if (book.contentSourceType == ContentSourceType.METADATA_ONLY.name) {
-                ContentSourceType.ADMIN_CHAPTERS.name
-            } else {
-                book.contentSourceType
-            }
-            dao.updateContentStatus(chapter.bookId, true, source)
-        }
-        id
-    }
-
-    suspend fun deleteChapter(chapter: ChapterEntity) = withContext(Dispatchers.IO) {
-        dao.deleteChapterById(chapter.id)
-        val remaining = dao.getChapterCountForBook(chapter.bookId)
-        val book = dao.getBookById(chapter.bookId)
-        val hasPdf = book?.localFileFormat.equals("PDF", ignoreCase = true) && !book?.localFilePath.isNullOrBlank()
-        if (remaining == 0 && !hasPdf) {
-            dao.updateContentStatus(chapter.bookId, false, ContentSourceType.METADATA_ONLY.name)
-        }
-    }
-
-    suspend fun moveChapterOrder(bookId: String, chapterId: Long, moveUp: Boolean) = withContext(Dispatchers.IO) {
-        val list = dao.getChaptersForBook(bookId).toMutableList()
-        val idx = list.indexOfFirst { it.id == chapterId }
-        if (idx == -1) return@withContext
-        val swapIdx = if (moveUp) idx - 1 else idx + 1
-        if (swapIdx !in list.indices) return@withContext
-        val tmp = list[idx]
-        list[idx] = list[swapIdx]
-        list[swapIdx] = tmp
-        list.forEachIndexed { newOrder, ch ->
-            dao.updateChapterOrder(ch.id, newOrder)
-        }
-    }
-
-    /**
-     * Admin-only content importer: imports legally reusable TXT, HTML, EPUB, or PDF content
-     * and converts TXT/HTML/EPUB directly into structured ChapterEntity rows for the built-in reader.
-     */
-    suspend fun importContentForBook(book: BookEntity, uri: Uri): Result<Int> = withContext(Dispatchers.IO) {
-        runCatching {
-            val resolver = context.contentResolver
-            val displayName = resolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)
-                ?.use { cursor -> if (cursor.moveToFirst()) cursor.getString(0) else null }
-                ?: "imported_book"
-            val ext = displayName.substringAfterLast('.', "").lowercase()
-            val mime = resolver.getType(uri).orEmpty().lowercase()
-
-            when {
-                ext == "pdf" || mime.contains("pdf") -> {
-                    val dest = File(booksDir, "${book.id}.pdf")
-                    resolver.openInputStream(uri)?.use { input ->
-                        dest.outputStream().use { output -> input.copyTo(output) }
-                    } ?: throw IllegalStateException("Could not open PDF file.")
-                    dao.updateContentAttachment(
-                        bookId = book.id,
-                        downloaded = true,
-                        path = dest.absolutePath,
-                        format = "PDF",
-                        sourceType = ContentSourceType.IMPORTED_PDF.name,
-                        hasContent = true
-                    )
-                    1
-                }
-                ext == "epub" || mime.contains("epub") -> {
-                    val dest = File(booksDir, "${book.id}.epub")
-                    resolver.openInputStream(uri)?.use { input ->
-                        dest.outputStream().use { output -> input.copyTo(output) }
-                    } ?: throw IllegalStateException("Could not open EPUB file.")
-                    val chapters = BookContentLoader.parseEpubToChapters(book.id, dest)
-                    if (chapters.isEmpty()) throw IllegalStateException("No readable chapters found in EPUB archive.")
-                    dao.deleteChaptersForBook(book.id)
-                    dao.insertChapters(chapters)
-                    dao.updateContentAttachment(
-                        bookId = book.id,
-                        downloaded = true,
-                        path = dest.absolutePath,
-                        format = "EPUB",
-                        sourceType = ContentSourceType.IMPORTED_EPUB.name,
-                        hasContent = true
-                    )
-                    chapters.size
-                }
-                ext == "html" || ext == "htm" || mime.contains("html") -> {
-                    val rawHtml = resolver.openInputStream(uri)?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }
-                        ?: throw IllegalStateException("Could not read HTML file.")
-                    val chapters = BookContentLoader.parseHtmlToChapters(book.id, book.title, rawHtml)
-                    if (chapters.isEmpty()) throw IllegalStateException("No readable content found in HTML file.")
-                    dao.deleteChaptersForBook(book.id)
-                    dao.insertChapters(chapters)
-                    dao.updateContentAttachment(
-                        bookId = book.id,
-                        downloaded = true,
-                        path = null,
-                        format = "HTML",
-                        sourceType = ContentSourceType.IMPORTED_HTML.name,
-                        hasContent = true
-                    )
-                    chapters.size
-                }
-                else -> {
-                    val rawText = resolver.openInputStream(uri)?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }
-                        ?: throw IllegalStateException("Could not read text file.")
-                    val chapters = BookContentLoader.parsePlainTextToChapters(book.id, rawText)
-                    if (chapters.isEmpty()) throw IllegalStateException("Text file appears empty.")
-                    dao.deleteChaptersForBook(book.id)
-                    dao.insertChapters(chapters)
-                    dao.updateContentAttachment(
-                        bookId = book.id,
-                        downloaded = true,
-                        path = null,
-                        format = "TXT",
-                        sourceType = ContentSourceType.IMPORTED_TXT.name,
-                        hasContent = true
-                    )
-                    chapters.size
-                }
-            }
-        }
-    }
-
-    /**
-     * Admin-only authorized online source fetcher: loads complete legally licensed text/HTML
-     * from a Project Gutenberg ID or authorized HTTPS URL directly into Room chapters.
-     */
-    suspend fun fetchAuthorizedOnlineContent(book: BookEntity, overrideUrl: String? = null): Result<Int> = withContext(Dispatchers.IO) {
-        val urls = buildList {
-            if (!overrideUrl.isNullOrBlank()) add(overrideUrl.trim())
-            val gid = book.gutenbergId
-            if (gid != null) {
-                add("https://www.gutenberg.org/cache/epub/$gid/pg$gid.txt")
-                add("https://www.gutenberg.org/files/$gid/$gid-0.txt")
-                add("https://www.gutenberg.org/files/$gid/$gid.txt")
-            }
-        }
-        if (urls.isEmpty()) {
-            return@withContext Result.failure(IllegalArgumentException("Enter an authorized direct TXT or HTML URL, or set a verified Gutenberg ID."))
-        }
-        var lastError: Exception? = null
-        for (url in urls) {
-            try {
-                if (!url.startsWith("https://", ignoreCase = true)) {
-                    throw IllegalArgumentException("Only HTTPS authorized URLs are allowed.")
-                }
-                val conn = (URL(url).openConnection() as HttpURLConnection).apply {
-                    requestMethod = "GET"
-                    connectTimeout = 15_000
-                    readTimeout = 45_000
-                    instanceFollowRedirects = true
-                    setRequestProperty("User-Agent", "LUMORA-Admin-CMS/2.0 (Authorized Educational Library)")
-                }
-                try {
-                    val code = conn.responseCode
-                    if (code !in 200..299) {
-                        lastError = IllegalStateException("HTTP $code from source")
-                    } else {
-                        val contentType = conn.contentType.orEmpty().lowercase()
-                        val body = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-                        if (body.length < 300) throw IllegalStateException("Source returned too little content.")
-                        val isHtml = contentType.contains("html") || url.lowercase().endsWith(".html") || url.lowercase().endsWith(".htm")
-                        val chapters = if (isHtml) {
-                            BookContentLoader.parseHtmlToChapters(book.id, book.title, body)
-                        } else {
-                            BookContentLoader.parsePlainTextToChapters(book.id, body)
-                        }
-                        if (chapters.isEmpty()) throw IllegalStateException("Could not extract chapters from source.")
-                        dao.deleteChaptersForBook(book.id)
-                        dao.insertChapters(chapters)
-                        dao.updateContentAttachment(
-                            bookId = book.id,
-                            downloaded = true,
-                            path = null,
-                            format = if (isHtml) "HTML" else "TXT",
-                            sourceType = ContentSourceType.AUTHORIZED_REMOTE.name,
-                            hasContent = true
-                        )
-                        return@withContext Result.success(chapters.size)
-                    }
-                } finally {
-                    conn.disconnect()
-                }
-            } catch (e: Exception) {
-                lastError = e
-            }
-        }
-        Result.failure(lastError ?: IllegalStateException("Unable to load authorized online source."))
     }
 }

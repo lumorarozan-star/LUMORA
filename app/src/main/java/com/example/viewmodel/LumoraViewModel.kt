@@ -1,6 +1,5 @@
 package com.example.viewmodel
 
-import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
@@ -38,7 +37,6 @@ import com.example.data.religious.ScriptureSearchHit
 import com.example.data.religious.SurahMetadata
 import com.example.data.religious.TafsirLookupResult
 import com.example.data.repository.LumoraRepository
-import com.example.security.AdminSecurity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -60,9 +58,6 @@ data class LumoraUiState(
     val bookmarks: List<BookmarkEntity> = emptyList(),
     val modeProgressList: List<ReadingModeProgressEntity> = emptyList(),
     val preferences: UserPreferences = UserPreferences(),
-    val isAdminUnlocked: Boolean = false,
-    val isBusyImporting: Boolean = false,
-    val busyBookId: String? = null,
 ) {
     fun modeProgressFor(
         bookId: String,
@@ -255,9 +250,6 @@ class LumoraViewModel(
     )
 
     private val _isLoading = MutableStateFlow(true)
-    private val _adminUnlocked = MutableStateFlow(false)
-    private val _isBusyImporting = MutableStateFlow(false)
-    private val _busyBookId = MutableStateFlow<String?>(null)
 
     private val _messages = MutableSharedFlow<String>(extraBufferCapacity = 6)
     val messages: SharedFlow<String> = _messages.asSharedFlow()
@@ -306,21 +298,16 @@ class LumoraViewModel(
         combine(repository.allBookmarks, repository.allModeProgress, preferences.preferencesFlow) { bms, modeProg, prefs ->
             Triple(bms, modeProg, prefs)
         },
-        combine(_adminUnlocked, _isLoading, _isBusyImporting, _busyBookId) { unlocked, loading, busy, busyId ->
-            listOf(unlocked, loading, busy, busyId)
-        },
-    ) { (cats, books, chMap), (bms, modeProg, prefs), flags ->
+        _isLoading,
+    ) { (cats, books, chMap), (bms, modeProg, prefs), loading ->
         LumoraUiState(
-            isLoading = flags[1] as Boolean,
+            isLoading = loading,
             categories = cats,
             allBooks = books,
             chaptersByBook = chMap,
             bookmarks = bms,
             modeProgressList = modeProg,
             preferences = prefs,
-            isAdminUnlocked = flags[0] as Boolean,
-            isBusyImporting = flags[2] as Boolean,
-            busyBookId = flags[3] as String?,
         )
     }.stateIn(
         scope = viewModelScope,
@@ -477,131 +464,6 @@ class LumoraViewModel(
 
     fun setReadingNavigationMode(mode: ReadingNavigationMode) {
         viewModelScope.launch { preferences.setReadingNavigationMode(mode) }
-    }
-
-    // ---- Secure Admin Passphrase (Zero Hardcoded Credentials) ----
-
-    suspend fun setupAdminPassphrase(passphrase: String): Result<Unit> = withContext(Dispatchers.Default) {
-        runCatching {
-            val hashed = AdminSecurity.createCredential(passphrase)
-            preferences.saveAdminCredential(hashed.saltBase64, hashed.hashBase64)
-            _adminUnlocked.value = true
-            _messages.tryEmit("Admin passphrase set. Welcome, ROZAN.")
-            Unit
-        }
-    }
-
-    suspend fun unlockAdmin(passphrase: String): Boolean = withContext(Dispatchers.Default) {
-        val prefs = uiState.value.preferences
-        val ok = AdminSecurity.verify(passphrase, prefs.adminPassphraseSalt, prefs.adminPassphraseHash)
-        if (ok) {
-            _adminUnlocked.value = true
-            _messages.tryEmit("Admin Book Manager unlocked.")
-        }
-        ok
-    }
-
-    fun lockAdmin() {
-        _adminUnlocked.value = false
-        _messages.tryEmit("Admin session locked.")
-    }
-
-    // ---- Protected Admin Book Manager CRUD ----
-
-    suspend fun saveAdminBook(book: BookEntity): Result<BookEntity> {
-        return runCatching {
-            val saved = repository.saveAdminBook(book)
-            _messages.tryEmit("Saved \"${saved.title}\"")
-            saved
-        }.onFailure {
-            _messages.tryEmit("Save failed: ${it.message}")
-        }
-    }
-
-    fun deleteBook(book: BookEntity) {
-        viewModelScope.launch {
-            repository.deleteBook(book)
-            _messages.tryEmit("Deleted \"${book.title}\"")
-        }
-    }
-
-    fun setBookPublished(book: BookEntity, published: Boolean) {
-        viewModelScope.launch {
-            if (published && !book.rightsVerified) {
-                _messages.tryEmit("Verify copyright & embedding permissions before publishing.")
-                return@launch
-            }
-            if (published && !book.hasCompleteContent) {
-                _messages.tryEmit("Add chapters or import content before publishing a complete book.")
-                return@launch
-            }
-            repository.setBookPublished(book.id, published)
-            _messages.tryEmit(if (published) "Published \"${book.title}\"" else "Unpublished \"${book.title}\"")
-        }
-    }
-
-    fun attachCoverImage(bookId: String, uri: Uri) {
-        viewModelScope.launch {
-            repository.saveBookCoverFromUri(bookId, uri)
-                .onSuccess { _messages.tryEmit("Cover image updated.") }
-                .onFailure { _messages.tryEmit("Cover update failed: ${it.message}") }
-        }
-    }
-
-    fun saveChapter(chapter: ChapterEntity, onDone: () -> Unit = {}) {
-        viewModelScope.launch {
-            runCatching { repository.saveChapter(chapter) }
-                .onSuccess {
-                    _messages.tryEmit("Saved chapter \"${chapter.title}\"")
-                    onDone()
-                }
-                .onFailure { _messages.tryEmit("Chapter save failed: ${it.message}") }
-        }
-    }
-
-    fun deleteChapter(chapter: ChapterEntity) {
-        viewModelScope.launch {
-            repository.deleteChapter(chapter)
-            _messages.tryEmit("Deleted \"${chapter.title}\"")
-        }
-    }
-
-    fun moveChapter(bookId: String, chapterId: Long, moveUp: Boolean) {
-        viewModelScope.launch {
-            repository.moveChapterOrder(bookId, chapterId, moveUp)
-        }
-    }
-
-    fun importContentForBook(book: BookEntity, uri: Uri) {
-        viewModelScope.launch {
-            _isBusyImporting.value = true
-            _busyBookId.value = book.id
-            repository.importContentForBook(book, uri)
-                .onSuccess { count ->
-                    _messages.tryEmit("Imported $count ${if (count == 1) "section" else "chapters"} into \"${book.title}\"")
-                }
-                .onFailure { err ->
-                    _messages.tryEmit("Import failed: ${err.message}")
-                }
-            _isBusyImporting.value = false
-            _busyBookId.value = null
-        }
-    }
-
-    fun fetchAuthorizedOnlineBook(book: BookEntity, overrideUrl: String? = null) {
-        viewModelScope.launch {
-            _isBusyImporting.value = true
-            _busyBookId.value = book.id
-            repository.fetchAuthorizedOnlineContent(book, overrideUrl)
-                .onSuccess { count ->
-                    _messages.tryEmit("Loaded $count chapters from authorized source.")
-                }
-                .onFailure { err ->
-                    _messages.tryEmit("Online fetch failed: ${err.message}")
-                }
-            _isBusyImporting.value = false
-            _busyBookId.value = null
-        }
     }
 
     // ---- Religious Library ----

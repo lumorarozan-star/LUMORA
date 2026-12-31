@@ -15,16 +15,11 @@ sealed class LumoraDestination {
         val bookId: String,
         val initialPage: Int? = null,
         val initialChapterIndex: Int? = null,
-        val isAdminPreview: Boolean = false,
         val language: String? = null,
     ) : LumoraDestination()
     data object Settings : LumoraDestination()
     data object ReadingInsights : LumoraDestination()
     data object AboutLegal : LumoraDestination()
-    data object AdminGate : LumoraDestination()
-    data object AdminManager : LumoraDestination()
-    data class AdminBookEditor(val bookId: String?) : LumoraDestination()
-    data class AdminChapters(val bookId: String) : LumoraDestination()
     data class ReligiousCategory(
         val religionId: String,
         val scriptureId: String? = null,
