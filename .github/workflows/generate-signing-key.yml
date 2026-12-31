@@ -1,0 +1,51 @@
+name: Generate Permanent Signing Key
+
+on:
+  workflow_dispatch:
+    inputs:
+      store_password:
+        description: 'Apna permanent Store Password likho'
+        required: true
+        type: string
+      key_password:
+        description: 'Apna permanent Key Password likho'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  create-key:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate my-upload-key.jks and Base64
+        env:
+          STORE_PASS: ${{ inputs.store_password }}
+          KEY_PASS: ${{ inputs.key_password }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/lumora-key"
+          KEY_FILE="$RUNNER_TEMP/lumora-key/my-upload-key.jks"
+          B64_FILE="$RUNNER_TEMP/lumora-key/RELEASE_KEYSTORE_BASE64.txt"
+
+          keytool -genkeypair -v \
+            -keystore "$KEY_FILE" \
+            -storetype JKS \
+            -alias upload \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -storepass "$STORE_PASS" \
+            -keypass "$KEY_PASS" \
+            -dname "CN=LUMORA, OU=ROZAN, O=ROZAN, L=Kolkata, S=West Bengal, C=IN"
+
+          base64 -w 0 "$KEY_FILE" > "$B64_FILE"
+          ls -lh "$RUNNER_TEMP/lumora-key"
+
+      - name: Upload Keystore Package
+        uses: actions/upload-artifact@v4
+        with:
+          name: LUMORA-PERMANENT-KEY-BACKUP
+          path: ${{ runner.temp }}/lumora-key/*
+          retention-days: 1
+          if-no-files-found: error
