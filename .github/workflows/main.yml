@@ -2,6 +2,15 @@ name: Build LUMORA Release APK
 
 on:
   workflow_dispatch:
+    inputs:
+      build_mode:
+        description: 'release_signed (requires real keystore) or test_unsigned (phone test only)'
+        required: false
+        default: 'release_signed'
+        type: choice
+        options:
+          - release_signed
+          - test_unsigned
 
 permissions:
   contents: read
@@ -34,35 +43,55 @@ jobs:
       - name: Setup Gradle cache
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Restore release keystore
+      - name: Prepare signing configuration
+        id: signing
         working-directory: ${{ steps.locate.outputs.project_dir }}
         env:
           UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          BUILD_MODE: ${{ inputs.build_mode }}
         run: |
           KEYSTORE_PATH="my-upload-key.jks"
           if [ -n "$UPLOAD_KEYSTORE_BASE64" ]; then
             printf '%s' "$UPLOAD_KEYSTORE_BASE64" | tr -d '\r\n' | base64 -d > "$KEYSTORE_PATH"
             ls -lh "$KEYSTORE_PATH"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
           elif [ -f "$KEYSTORE_PATH" ]; then
-            echo "Using existing repository keystore at $KEYSTORE_PATH"
+            echo "Using repository keystore at $KEYSTORE_PATH"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$BUILD_MODE" = "test_unsigned" ]; then
+            echo "WARNING: Building TEST-ONLY unsigned/unverified release APK (NOT for Samsung Galaxy Store)."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
           else
-            echo "ERROR: Missing $KEYSTORE_PATH and UPLOAD_KEYSTORE_BASE64 secret is not set."
-            echo "Add your real keystore as GitHub Secret UPLOAD_KEYSTORE_BASE64 before running release builds."
+            echo "ERROR: UPLOAD_KEYSTORE_BASE64 secret is missing and $KEYSTORE_PATH is not in repo."
+            echo "Either add UPLOAD_KEYSTORE_BASE64, or re-run with build_mode=test_unsigned for phone testing only."
             exit 1
           fi
 
       - name: Build Release APK
         working-directory: ${{ steps.locate.outputs.project_dir }}
-        run: ./gradlew --stacktrace assembleRelease
+        run: |
+          if [ "${{ steps.signing.outputs.signed }}" = "true" ]; then
+            ./gradlew --stacktrace assembleRelease
+          else
+            # Fallback for test_unsigned only when app/build.gradle still references my-upload-key.jks
+            APP_GRADLE=$(find . -maxdepth 3 -path "*/app/build.gradle*" | head -n 1)
+            if [ -n "$APP_GRADLE" ] && grep -q "my-upload-key.jks" "$APP_GRADLE"; then
+              python3 - "$APP_GRADLE" <<'PY'
+          import pathlib, re, sys
+          p = pathlib.Path(sys.argv[1])
+          s = p.read_text(encoding="utf-8")
+          s = re.sub(r'(signingConfig\s*=\s*signingConfigs\.release)', r'// \1', s)
+          p.write_text(s, encoding="utf-8")
+          PY
+            fi
+            ./gradlew --stacktrace assembleRelease
+          fi
 
       - name: Verify Release APK and print size
         id: apk
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: |
-          APK_PATH=$(find app/build/outputs/apk/release -type f -name "*.apk" ! -name "*unsigned*" | head -n 1)
-          if [ -z "$APK_PATH" ]; then
-            APK_PATH=$(find app/build/outputs/apk/release -type f -name "*.apk" | head -n 1)
-          fi
+          APK_PATH=$(find app/build/outputs/apk/release -type f -name "*.apk" | head -n 1)
           if [ -z "$APK_PATH" ] || [ ! -f "$APK_PATH" ]; then
             echo "ERROR: Release APK not found."
             exit 1
