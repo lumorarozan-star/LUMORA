@@ -20,23 +20,17 @@ import com.example.data.reader.ReadingNavigationMode
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
-import okhttp3.OkHttpClient
-import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
+import java.net.HttpURLConnection
+import java.net.URL
 import java.util.UUID
-import java.util.concurrent.TimeUnit
 
 class LumoraRepository(
     private val context: Context,
     private val dao: LumoraDao,
 ) {
-    private val httpClient = OkHttpClient.Builder()
-        .connectTimeout(15, TimeUnit.SECONDS)
-        .readTimeout(45, TimeUnit.SECONDS)
-        .followRedirects(true)
-        .build()
 
     private val booksDir: File by lazy {
         File(context.filesDir, "lumora_books").apply { mkdirs() }
@@ -489,16 +483,20 @@ class LumoraRepository(
                 if (!url.startsWith("https://", ignoreCase = true)) {
                     throw IllegalArgumentException("Only HTTPS authorized URLs are allowed.")
                 }
-                val request = Request.Builder()
-                    .url(url)
-                    .header("User-Agent", "LUMORA-Admin-CMS/2.0 (Authorized Educational Library)")
-                    .build()
-                httpClient.newCall(request).execute().use { response ->
-                    if (!response.isSuccessful) {
-                        lastError = IllegalStateException("HTTP ${response.code} from source")
+                val conn = (URL(url).openConnection() as HttpURLConnection).apply {
+                    requestMethod = "GET"
+                    connectTimeout = 15_000
+                    readTimeout = 45_000
+                    instanceFollowRedirects = true
+                    setRequestProperty("User-Agent", "LUMORA-Admin-CMS/2.0 (Authorized Educational Library)")
+                }
+                try {
+                    val code = conn.responseCode
+                    if (code !in 200..299) {
+                        lastError = IllegalStateException("HTTP $code from source")
                     } else {
-                        val contentType = response.header("Content-Type").orEmpty().lowercase()
-                        val body = response.body?.string().orEmpty()
+                        val contentType = conn.contentType.orEmpty().lowercase()
+                        val body = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
                         if (body.length < 300) throw IllegalStateException("Source returned too little content.")
                         val isHtml = contentType.contains("html") || url.lowercase().endsWith(".html") || url.lowercase().endsWith(".htm")
                         val chapters = if (isHtml) {
@@ -519,6 +517,8 @@ class LumoraRepository(
                         )
                         return@withContext Result.success(chapters.size)
                     }
+                } finally {
+                    conn.disconnect()
                 }
             } catch (e: Exception) {
                 lastError = e

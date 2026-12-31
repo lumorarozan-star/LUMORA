@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "totalAssetBytes": 15295779,
+  "totalAssetBytes": 10709408,
   "categories": [
     {
       "religionId": "islam",
@@ -29,8 +29,8 @@
           "sourceUrl": "https://tanzil.net",
           "unavailableReason": "",
           "assetPath": "religious/quran_ar.lbook",
-          "sizeBytes": 280143,
-          "sha256": "427aa18655473be6055212b36440a2851377060a153a05fdbbef804ca59a4770",
+          "sizeBytes": 184840,
+          "sha256": "ba323152581f151b89a26dbe85884b37442557576b5528c4bd5497bf8ee679b7",
           "chapterCount": 114,
           "verseCount": 6236
         },
@@ -48,8 +48,8 @@
           "sourceUrl": "https://quranenc.com/en/browse/hindi_omari",
           "unavailableReason": "",
           "assetPath": "religious/quran_hi.lbook",
-          "sizeBytes": 596573,
-          "sha256": "22059e8fb95aed7e32974cd880c5dbae814a13dd35049f2b302080e7249c6972",
+          "sizeBytes": 388632,
+          "sha256": "4800b75db0b23d26c7bf93725ab58d382ba23e9a989f6339c466a988657e6d37",
           "chapterCount": 114,
           "verseCount": 6236
         },
@@ -67,8 +67,8 @@
           "sourceUrl": "https://quranenc.com/en/browse/urdu_junagarhi",
           "unavailableReason": "",
           "assetPath": "religious/quran_ur.lbook",
-          "sizeBytes": 1546880,
-          "sha256": "19aa85875d993bb5b0078553c9c64978799ad26cfc5fa492be7de566ebe4072c",
+          "sizeBytes": 1039884,
+          "sha256": "f3381a64d05ddea18535f692e97b59271d1999556358f10a5d616a7c0ede4848",
           "chapterCount": 114,
           "verseCount": 6236
         },
@@ -86,8 +86,8 @@
           "sourceUrl": "https://quranenc.com/en/browse/english_saheeh",
           "unavailableReason": "",
           "assetPath": "religious/quran_en.lbook",
-          "sizeBytes": 356305,
-          "sha256": "c7bb6b657aa254d33ce6f74154064059565463fec3c9aed9cb88b6c0f62f049c",
+          "sizeBytes": 262152,
+          "sha256": "78a5b64ae2304ed034e77c3a46458381246b3e2009b4a3410f4828db86684aef",
           "chapterCount": 114,
           "verseCount": 6236
         },
@@ -158,8 +158,8 @@
           "sourceUrl": "https://ebible.org/details.php?id=hboWLC",
           "unavailableReason": "",
           "assetPath": "religious/bible_orig.lbook",
-          "sizeBytes": 1805851,
-          "sha256": "743e838f6b751c45edc1e27d55758a9babf4d868480530768ce7738564ed98c5",
+          "sizeBytes": 1243828,
+          "sha256": "0d0dec3bb4c54ceb1dc339229bd6c94d5e4e6c9ba328febaed0d38fb2f904936",
           "chapterCount": 1189,
           "verseCount": 31152
         },
@@ -177,8 +177,8 @@
           "sourceUrl": "https://ebible.org/details.php?id=hin2017",
           "unavailableReason": "",
           "assetPath": "religious/bible_hi.lbook",
-          "sizeBytes": 1701199,
-          "sha256": "9a41bc22940daaba1d4041158a17c153320c1ae712e92f9b012ddc522583d7d9",
+          "sizeBytes": 1121540,
+          "sha256": "0b2e2ac02bf375dbfa595e7479b29f69638a919e35c02b31b367b1c80d2853c8",
           "chapterCount": 1189,
           "verseCount": 31104
         },
@@ -196,8 +196,8 @@
           "sourceUrl": "https://ebible.org/details.php?id=engwebp",
           "unavailableReason": "",
           "assetPath": "religious/bible_en.lbook",
-          "sizeBytes": 1264253,
-          "sha256": "b0743c8e23ab5681100b9be3188905a43c0584b089b09c89044a893a02e6f3da",
+          "sizeBytes": 939748,
+          "sha256": "644a71e2662f8f690d015ee7c931e87291c0dc7faa498223f761e5871c4b3199",
           "chapterCount": 1189,
           "verseCount": 31098
         },
@@ -249,8 +249,8 @@
           "sourceUrl": "https://github.com/gita/gita",
           "unavailableReason": "",
           "assetPath": "religious/gita_sa.lbook",
-          "sizeBytes": 40605,
-          "sha256": "7f557fc896230546a56472d51ef1771286492f007e1f9c7e0d6b44d0ab7e1a9b",
+          "sizeBytes": 33108,
+          "sha256": "68569a52794022b162f64a9f07121229a0a95c3d6e30cabf61fba90aaa348cfe",
           "chapterCount": 18,
           "verseCount": 701
         },
@@ -268,8 +268,8 @@
           "sourceUrl": "https://github.com/gita/gita",
           "unavailableReason": "",
           "assetPath": "religious/gita_hi.lbook",
-          "sizeBytes": 47390,
-          "sha256": "13f9fd5a1bb2ef80a55c7a6bc9abce9f714de171e8900b39e80eec7492e879b3",
+          "sizeBytes": 38388,
+          "sha256": "5a92f633967bedcf838f88b9afdaafa84b09ee10409b48ab18fb689174444ee1",
           "chapterCount": 18,
           "verseCount": 701
         },
@@ -287,8 +287,8 @@
           "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)",
           "unavailableReason": "",
           "assetPath": "religious/gita_en.lbook",
-          "sizeBytes": 39372,
-          "sha256": "d276b7b33928c7e69d8219eeff6c5869dc4c772b61e9fe4506443af0e04c756d",
+          "sizeBytes": 35200,
+          "sha256": "ab86cd4d4e93b7566c040b6d945e0b5d3f8a6498b309021867fb14f1c47b8d6a",
           "chapterCount": 18,
           "verseCount": 701
         },
@@ -340,8 +340,8 @@
           "sourceUrl": "https://suttacentral.net/dhp",
           "unavailableReason": "",
           "assetPath": "religious/dhammapada_pi.lbook",
-          "sizeBytes": 22005,
-          "sha256": "04aea0cae95477dedec0a313d67ac0062a28baeb15b14451103fb82c7b7b743c",
+          "sizeBytes": 20276,
+          "sha256": "f553a8fe915b76ea6669e6380ef1fb7d368d4aa56bc66e6d22b58497ca3a602b",
           "chapterCount": 26,
           "verseCount": 423
         },
@@ -359,8 +359,8 @@
           "sourceUrl": "https://suttacentral.net/dhp",
           "unavailableReason": "",
           "assetPath": "religious/dhammapada_hi.lbook",
-          "sizeBytes": 30716,
-          "sha256": "a10655eb30fb74987d3e22f597a361929313211dce5886e0f7b4b2dbdc2f253e",
+          "sizeBytes": 25568,
+          "sha256": "67f36a8d08af634ffa24858bcc027130f86ce7616c1d187744f8d4ba1c6ecc06",
           "chapterCount": 26,
           "verseCount": 423
         },
@@ -378,8 +378,8 @@
           "sourceUrl": "https://suttacentral.net/dhp",
           "unavailableReason": "",
           "assetPath": "religious/dhammapada_en.lbook",
-          "sizeBytes": 22451,
-          "sha256": "c5dd163417028851bdb63aaab221b8dca4cf55e929b6ea242947dafd6b2a9726",
+          "sizeBytes": 20596,
+          "sha256": "2e4fec9e95665a00b539c1e24390d6278917ef71f734527463f8bf6f165e1d06",
           "chapterCount": 26,
           "verseCount": 423
         },
@@ -431,8 +431,8 @@
           "sourceUrl": "https://ebible.org/details.php?id=hboWLC",
           "unavailableReason": "",
           "assetPath": "religious/torah_he.lbook",
-          "sizeBytes": 332466,
-          "sha256": "6221597fddb929774f49a341ebeb401534f045a5dd0a8a1f3ea05b1944694654",
+          "sizeBytes": 239028,
+          "sha256": "3c86bd31e2688adadea43fe52aa387d2afcca6f6d0677ac1fee860e9c7b0bbe5",
           "chapterCount": 187,
           "verseCount": 5853
         },
@@ -450,8 +450,8 @@
           "sourceUrl": "https://ebible.org/details.php?id=hin2017",
           "unavailableReason": "",
           "assetPath": "religious/torah_hi.lbook",
-          "sizeBytes": 301819,
-          "sha256": "c3fc0e4fa8ce0b0291508e401b410b9136e161e47e19b56a5032b156a1258ec9",
+          "sizeBytes": 218604,
+          "sha256": "382bea7550d7223dd8c56aaed1cc864661ff046e26a46a019f202c999763e15c",
           "chapterCount": 187,
           "verseCount": 5852
         },
@@ -469,8 +469,8 @@
           "sourceUrl": "https://ebible.org/details.php?id=engwebp",
           "unavailableReason": "",
           "assetPath": "religious/torah_en.lbook",
-          "sizeBytes": 222052,
-          "sha256": "4d8adde6f1fda3ea4f0e4104c31d4bed8bc6b7680d2b26079ba8604c353324bc",
+          "sizeBytes": 177552,
+          "sha256": "3a33d66c55ec6b1b9470ca550e912ec390f0ef0f61b646608e4e004f320ec8f1",
           "chapterCount": 187,
           "verseCount": 5852
         },
@@ -522,7 +522,7 @@
           "unavailableReason": "",
           "volumeCount": 4,
           "sectionCount": 1966,
-          "sizeBytes": 746222,
+          "sizeBytes": 596256,
           "volumes": [
             {
               "volumeNumber": 1,
@@ -532,8 +532,8 @@
               "surahEnd": 7,
               "sectionCount": 524,
               "assetPath": "religious/tafsir/tazkirul_quran_en_v1.lbook",
-              "sizeBytes": 236548,
-              "sha256": "1dc2fbfb3de4855be9b0514551def77dfbc6a04b8ee1bc02cddfdc4819ce7073"
+              "sizeBytes": 187788,
+              "sha256": "df781e3972e2be48f5d8949fd95087f7b3c00a5993e559a57f43dbf8281ddb7a"
             },
             {
               "volumeNumber": 2,
@@ -543,8 +543,8 @@
               "surahEnd": 18,
               "sectionCount": 470,
               "assetPath": "religious/tafsir/tazkirul_quran_en_v2.lbook",
-              "sizeBytes": 212605,
-              "sha256": "0b2f1e646fbccb38d1fe370b1740221f63b6095aa48c6447ee94e5c455c8a875"
+              "sizeBytes": 169472,
+              "sha256": "ff1bcb173e59c21cd53bfd67a97f9170943b963e61af2cfd09a7712cdc08cb2c"
             },
             {
               "volumeNumber": 3,
@@ -554,8 +554,8 @@
               "surahEnd": 37,
               "sectionCount": 485,
               "assetPath": "religious/tafsir/tazkirul_quran_en_v3.lbook",
-              "sizeBytes": 165753,
-              "sha256": "1ca9b11d046bb7dc765af83a04506819e0bcd1e1f9359bf9ed1423fd0deda49d"
+              "sizeBytes": 132792,
+              "sha256": "7a1359c7a2a447f337fed06ace9be79458040285ce2f71c49ccb077e3e919c3e"
             },
             {
               "volumeNumber": 4,
@@ -565,8 +565,8 @@
               "surahEnd": 114,
               "sectionCount": 487,
               "assetPath": "religious/tafsir/tazkirul_quran_en_v4.lbook",
-              "sizeBytes": 131316,
-              "sha256": "4a450eb996871c168327f75f88dee77f00b3682467b0a3ade18441232d27a14d"
+              "sizeBytes": 106204,
+              "sha256": "f329340390e82d818414d25af785c93b95f7da4ecb0e165df9768db0f0afc25f"
             }
           ]
         },
@@ -616,7 +616,7 @@
           "unavailableReason": "",
           "volumeCount": 4,
           "sectionCount": 6236,
-          "sizeBytes": 875992,
+          "sizeBytes": 602960,
           "volumes": [
             {
               "volumeNumber": 1,
@@ -626,8 +626,8 @@
               "surahEnd": 7,
               "sectionCount": 1160,
               "assetPath": "religious/tafsir/al_mukhtasar_hi_v1.lbook",
-              "sizeBytes": 247368,
-              "sha256": "0af52a84f42b46424736b11c9bdc87799f19c9f95c6a5db6086130da84fca963"
+              "sizeBytes": 169324,
+              "sha256": "2a40a61d2ebb57ec158f85ff76fa057134a170cdf67f96ca0acb138fb149e32e"
             },
             {
               "volumeNumber": 2,
@@ -637,8 +637,8 @@
               "surahEnd": 18,
               "sectionCount": 1090,
               "assetPath": "religious/tafsir/al_mukhtasar_hi_v2.lbook",
-              "sizeBytes": 184940,
-              "sha256": "3653d0cedb139f1e3548507ba2b0deef896270c6d6f9ce855474c863377a180d"
+              "sizeBytes": 130200,
+              "sha256": "aa7859389f16b9003a1e47c261732961bf0293f79472dd7d7c23028469fde013"
             },
             {
               "volumeNumber": 3,
@@ -648,8 +648,8 @@
               "surahEnd": 37,
               "sectionCount": 1720,
               "assetPath": "religious/tafsir/al_mukhtasar_hi_v3.lbook",
-              "sizeBytes": 219839,
-              "sha256": "107793548996825da920fd9188ae58172c8b3c47332d246e9484cd606a22579b"
+              "sizeBytes": 150352,
+              "sha256": "2e8faeadbeec6b927b59d8a64e8efae17e3e3f3d09bb3fee22737211418c1c63"
             },
             {
               "volumeNumber": 4,
@@ -659,8 +659,8 @@
               "surahEnd": 114,
               "sectionCount": 2266,
               "assetPath": "religious/tafsir/al_mukhtasar_hi_v4.lbook",
-              "sizeBytes": 223845,
-              "sha256": "d7aad34cc4aab087c5bff649cdf1666886d92053dfa3e0be9e6108fd5e53c8af"
+              "sizeBytes": 153084,
+              "sha256": "edeba9e3eac721b499274a0fe8fb9bc606206161732730d3c5ddaf724ab7885c"
             }
           ]
         }
@@ -695,8 +695,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/rigveda",
           "unavailableReason": "",
           "assetPath": "religious/rigveda_sa.lbook",
-          "sizeBytes": 710903,
-          "sha256": "d7c33162c151de82b216f46ce2ddce303553a22769efd0a69dd925d1be7e0b1a",
+          "sizeBytes": 490768,
+          "sha256": "bfd0e69867787066801987610c0364ee3f7cb1ae605fedb95a27d8c212bc528a",
           "chapterCount": 1028,
           "verseCount": 10552
         },
@@ -714,8 +714,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/rigveda",
           "unavailableReason": "",
           "assetPath": "religious/rigveda_hi.lbook",
-          "sizeBytes": 1641841,
-          "sha256": "54bf54771c08d6608bef515860e246a7d43787ab917c3980617917bd7cbfe8cd",
+          "sizeBytes": 1071944,
+          "sha256": "7a5bed59f69e46bb49a727aefbd1c80e281e3027c17b572a0a0942bb79364661",
           "chapterCount": 1028,
           "verseCount": 8766
         },
@@ -733,8 +733,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/rigveda",
           "unavailableReason": "",
           "assetPath": "religious/rigveda_en.lbook",
-          "sizeBytes": 652905,
-          "sha256": "9bba55f0a2cc540ca3f643a988f61f1d7c167864c870238ff79a61e63ae81324",
+          "sizeBytes": 503556,
+          "sha256": "29d6a420538cdea8502920ef6a7c47d58eedd49a28626ea9ffe34909dc67ec3c",
           "chapterCount": 1028,
           "verseCount": 10552
         }
@@ -767,8 +767,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/samaveda",
           "unavailableReason": "",
           "assetPath": "religious/samaveda_sa.lbook",
-          "sizeBytes": 117929,
-          "sha256": "ac4dd391972fe2dc0b88ae2190f564be2440a7ccd960d876750baceddc4d5493",
+          "sizeBytes": 82688,
+          "sha256": "c49d980956cb4e0085b298c5c869c0cb404fa2d66c1a0a4bc5196964fcacb97d",
           "chapterCount": 17,
           "verseCount": 1875
         },
@@ -786,8 +786,8 @@
           "sourceUrl": "https://github.com/bhavykhatri/DharmicData/tree/main/Samaveda",
           "unavailableReason": "",
           "assetPath": "religious/samaveda_en.lbook",
-          "sizeBytes": 94893,
-          "sha256": "6ebe94cf5085493c86465082ce2901cf3205d8b50b11804810af08be8d2eb416",
+          "sizeBytes": 74004,
+          "sha256": "0d684895ec278d9a6847e453b7e53dc8a216eaa13ca2718be97466b5dbfbfb55",
           "chapterCount": 34,
           "verseCount": 1794
         },
@@ -839,8 +839,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/yajurveda",
           "unavailableReason": "",
           "assetPath": "religious/yajurveda_sa.lbook",
-          "sizeBytes": 158831,
-          "sha256": "6e19421a17273699570a9df4e9aa4d872b651d7577e23b93cb285a0f22ecc260",
+          "sizeBytes": 116636,
+          "sha256": "c24249880b0867319f1df6f3e1c712cb1233eb08d9badb1243dbf038c54956cb",
           "chapterCount": 40,
           "verseCount": 1975
         },
@@ -858,8 +858,8 @@
           "sourceUrl": "https://huggingface.co/datasets/shinigamiRaj/IndianVedasOriginal",
           "unavailableReason": "",
           "assetPath": "religious/yajurveda_en.lbook",
-          "sizeBytes": 134775,
-          "sha256": "248a531b2ecc74149242a6195190add0982093d7b2d38e5e9e78b1f72d99b610",
+          "sizeBytes": 112312,
+          "sha256": "4087cdb78a2c396f97a7b7a5f63311131e82f506848e37f7ec5661337ea93103",
           "chapterCount": 40,
           "verseCount": 1966
         },
@@ -911,8 +911,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/atharvaveda",
           "unavailableReason": "",
           "assetPath": "religious/atharvaveda_sa.lbook",
-          "sizeBytes": 358241,
-          "sha256": "d53afab90fd53958174f67c28c29f5563705bfd3be30137b6ea984ddb5262fdd",
+          "sizeBytes": 258428,
+          "sha256": "77d4c258aa41211f36e0b082cf3d99de845ee89b2d285c397ac52192f2d997e4",
           "chapterCount": 731,
           "verseCount": 5933
         },
@@ -930,8 +930,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/atharvaveda",
           "unavailableReason": "",
           "assetPath": "religious/atharvaveda_hi.lbook",
-          "sizeBytes": 855019,
-          "sha256": "ca51aeebefa3978772d1409e3e613601813eb526fe555e97cb25384138f68591",
+          "sizeBytes": 546864,
+          "sha256": "9227ab89c9047dd67b028add551c296df2bb113a010e0c9c5875103f89e540e9",
           "chapterCount": 731,
           "verseCount": 5933
         },
@@ -949,8 +949,8 @@
           "sourceUrl": "https://github.com/vedicscriptures/atharvaveda",
           "unavailableReason": "",
           "assetPath": "religious/atharvaveda_en.lbook",
-          "sizeBytes": 338148,
-          "sha256": "e7394e9e2c690f38447fe2f32c0bd04f420e9e87a1b4869e81ef595c17e331f1",
+          "sizeBytes": 264048,
+          "sha256": "8afa6ee0437d6cbc877895d1a053076c660e5a351b77a6c9fbf8f5d5a0dc0adb",
           "chapterCount": 731,
           "verseCount": 5933
         }

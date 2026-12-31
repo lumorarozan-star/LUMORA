@@ -40,13 +40,13 @@ The previously bundled *Tafsir Ibn Kathir* assets (all 18 `ibn_kathir_*` volume 
 
 ## 4. Bundled Asset Inventory — *Tazkirul Quran (English)*
 
-| Volume | Surahs | Sections | Unique Words | Uncompressed JSON | Compressed `.lbook` | SHA-256 |
+| Volume | Surahs | Sections | Unique Words | Uncompressed JSON | Compressed `.lbook` (XZ/LZMA2) | SHA-256 |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| `tazkirul_quran_en_v1.lbook` | 1–7 (7) | 524 | 115,575 | 748,922 B | 236,548 B | `1dc2fbfb3de4855be9b0514551def77dfbc6a04b8ee1bc02cddfdc4819ce7073` |
-| `tazkirul_quran_en_v2.lbook` | 8–18 (11) | 470 | 105,652 | 677,500 B | 212,605 B | `0b2f1e646fbccb38d1fe370b1740221f63b6095aa48c6447ee94e5c455c8a875` |
-| `tazkirul_quran_en_v3.lbook` | 19–37 (19) | 485 | 77,648 | 524,562 B | 165,753 B | `1ca9b11d046bb7dc765af83a04506819e0bcd1e1f9359bf9ed1423fd0deda49d` |
-| `tazkirul_quran_en_v4.lbook` | 38–114 (77) | 487 | 63,206 | 438,701 B | 131,316 B | `4a450eb996871c168327f75f88dee77f00b3682467b0a3ade18441232d27a14d` |
-| **Total (4 `.lbook` volumes)** | **1–114 (114)** | **1,966** | **362,081** | **2,389,685 B (2.28 MiB)** | **746,222 B (0.71 MiB / 0.75 MB)** | — |
+| `tazkirul_quran_en_v1.lbook` | 1–7 (7) | 524 | 115,575 | 748,922 B | 187,788 B | `df781e3972e2be48f5d8949fd95087f7b3c00a5993e559a57f43dbf8281ddb7a` |
+| `tazkirul_quran_en_v2.lbook` | 8–18 (11) | 470 | 105,652 | 677,500 B | 169,472 B | `ff1bcb173e59c21cd53bfd67a97f9170943b963e61af2cfd09a7712cdc08cb2c` |
+| `tazkirul_quran_en_v3.lbook` | 19–37 (19) | 485 | 77,648 | 524,562 B | 132,792 B | `7a1359c7a2a447f337fed06ace9be79458040285ce2f71c49ccb077e3e919c3e` |
+| `tazkirul_quran_en_v4.lbook` | 38–114 (77) | 487 | 63,206 | 438,701 B | 106,204 B | `f329340390e82d818414d25af785c93b95f7da4ecb0e165df9768db0f0afc25f` |
+| **Total (4 `.lbook` volumes)** | **1–114 (114)** | **1,966** | **362,081** | **2,389,685 B (2.28 MiB)** | **596,256 B (0.57 MiB / 0.60 MB)** | — |
 
 Lookup Index:
 - `tazkirul_quran_en_index.json` — `28,081` bytes, SHA-256 `64d51e5cb6134e8a6f843a300ae17bc35b39790078a830554bacbf7a2576596f`
@@ -76,13 +76,13 @@ Lookup Index:
 
 ### Bundled Asset Inventory (Hindi Edition — V1.0.0)
 
-| Volume | Surahs | Ayah Entries | Words | Uncompressed JSON | Compressed `.lbook` | SHA-256 |
+| Volume | Surahs | Ayah Entries | Words | Uncompressed JSON | Compressed `.lbook` (XZ/LZMA2) | SHA-256 |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| `al_mukhtasar_hi_v1.lbook` | 1–7 (7) | 1,160 | 107,549 | 1,528,905 B | 247,368 B | `0af52a84f42b46424736b11c9bdc87799f19c9f95c6a5db6086130da84fca963` |
-| `al_mukhtasar_hi_v2.lbook` | 8–18 (11) | 1,090 | 78,278 | 1,146,026 B | 184,940 B | `3653d0cedb139f1e3548507ba2b0deef896270c6d6f9ce855474c863377a180d` |
-| `al_mukhtasar_hi_v3.lbook` | 19–37 (19) | 1,720 | 90,217 | 1,403,224 B | 219,839 B | `107793548996825da920fd9188ae58172c8b3c47332d246e9484cd606a22579b` |
-| `al_mukhtasar_hi_v4.lbook` | 38–114 (77) | 2,266 | 89,975 | 1,496,021 B | 223,845 B | `d7aad34cc4aab087c5bff649cdf1666886d92053dfa3e0be9e6108fd5e53c8af` |
-| **Total (4 `.lbook` volumes)** | **1–114 (114)** | **6,236** | **366,019** | **5,574,176 B (5.32 MiB)** | **875,992 B (0.84 MiB / 0.88 MB)** | — |
+| `al_mukhtasar_hi_v1.lbook` | 1–7 (7) | 1,160 | 107,549 | 1,528,905 B | 169,324 B | `2a40a61d2ebb57ec158f85ff76fa057134a170cdf67f96ca0acb138fb149e32e` |
+| `al_mukhtasar_hi_v2.lbook` | 8–18 (11) | 1,090 | 78,278 | 1,146,026 B | 130,200 B | `aa7859389f16b9003a1e47c261732961bf0293f79472dd7d7c23028469fde013` |
+| `al_mukhtasar_hi_v3.lbook` | 19–37 (19) | 1,720 | 90,217 | 1,403,224 B | 150,352 B | `2e8faeadbeec6b927b59d8a64e8efae17e3e3f3d09bb3fee22737211418c1c63` |
+| `al_mukhtasar_hi_v4.lbook` | 38–114 (77) | 2,266 | 89,975 | 1,496,021 B | 153,084 B | `edeba9e3eac721b499274a0fe8fb9bc606206161732730d3c5ddaf724ab7885c` |
+| **Total (4 `.lbook` volumes)** | **1–114 (114)** | **6,236** | **366,019** | **5,574,176 B (5.32 MiB)** | **602,960 B (0.58 MiB / 0.60 MB)** | — |
 
 Lookup Index:
 - `al_mukhtasar_hi_index.json` — `89,903` bytes, SHA-256 `cd07c78bea41b5afd9ed22640bc239830e91a45bf220dbd95441e392843cebfa`

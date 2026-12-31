@@ -1,14 +1,13 @@
 package com.example.data.religious
 
 import android.content.Context
+import com.example.data.reader.BookContentLoader
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedInputStream
 import java.io.ByteArrayOutputStream
-import java.util.zip.GZIPInputStream
 
 class ReligiousRepository(
     private val context: Context,
@@ -570,14 +569,7 @@ class ReligiousRepository(
 
     private fun readAssetMaybeGzip(assetPath: String): ByteArray {
         return context.assets.open(assetPath).use { raw ->
-            val buffered = BufferedInputStream(raw)
-            buffered.mark(2)
-            val b0 = buffered.read()
-            val b1 = buffered.read()
-            buffered.reset()
-            val isGzip = (b0 == 0x1f && b1 == 0x8b)
-            val source = if (isGzip) GZIPInputStream(buffered) else buffered
-            source.use { stream ->
+            BookContentLoader.openCompressedStream(raw).use { stream ->
                 val out = ByteArrayOutputStream()
                 val buf = ByteArray(16 * 1024)
                 while (true) {

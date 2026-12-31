@@ -24,6 +24,7 @@ import androidx.compose.material.icons.automirrored.outlined.ArrowForward
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.DeleteOutline
@@ -317,15 +318,48 @@ fun ReligiousCategoryScreen(
                             val availEds = cBook.editions.filter { it.available }
                             val edsLabel = availEds.joinToString(", ") { it.shortLabel }
                             val totalVols = availEds.firstOrNull()?.volumeCount ?: 0
-                            TafsirMainBookCard(
-                                book = cBook,
-                                bookLabel = "BOOK ${idx + 2} OF $totalIslamBooks · SEPARATE COMMENTARY",
-                                editionsLabel = edsLabel,
-                                volumeCount = totalVols,
-                                cardTestTag = if (idx == 0) "islam_main_book_tafsir" else "islam_main_book_tafsir_${cBook.bookId}",
-                                buttonTestTag = if (idx == 0) "tafsir_primary_open_btn" else "tafsir_open_btn_${cBook.bookId}",
-                                onClick = { onOpenCompanionBook(cBook.bookId) }
-                            )
+                            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                Surface(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .testTag("tafsir_recommended_badge_${cBook.bookId}"),
+                                    shape = RoundedCornerShape(10.dp),
+                                    color = extras.goldAccent.copy(alpha = 0.14f),
+                                    border = BorderStroke(1.dp, extras.goldAccent.copy(alpha = 0.6f))
+                                ) {
+                                    Row(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .padding(horizontal = 12.dp, vertical = 8.dp),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Filled.Star,
+                                            contentDescription = null,
+                                            tint = extras.goldAccent,
+                                            modifier = Modifier.size(16.dp)
+                                        )
+                                        Text(
+                                            text = "Highly Recommended — Essential Reading for Understanding the Quran",
+                                            style = MaterialTheme.typography.labelMedium.copy(
+                                                fontWeight = FontWeight.SemiBold,
+                                                lineHeight = 16.sp
+                                            ),
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                    }
+                                }
+                                TafsirMainBookCard(
+                                    book = cBook,
+                                    bookLabel = "BOOK ${idx + 2} OF $totalIslamBooks · SEPARATE COMMENTARY",
+                                    editionsLabel = edsLabel,
+                                    volumeCount = totalVols,
+                                    cardTestTag = if (idx == 0) "islam_main_book_tafsir" else "islam_main_book_tafsir_${cBook.bookId}",
+                                    buttonTestTag = if (idx == 0) "tafsir_primary_open_btn" else "tafsir_open_btn_${cBook.bookId}",
+                                    onClick = { onOpenCompanionBook(cBook.bookId) }
+                                )
+                            }
                         }
                     }
                 }

@@ -30,11 +30,3 @@
     public static **[] values();
     public static ** valueOf(java.lang.String);
 }
-
-# OkHttp / Conscrypt / BouncyCastle optional runtime classes
--dontwarn okhttp3.**
--dontwarn okio.**
--dontwarn org.conscrypt.**
--dontwarn org.bouncycastle.**
--dontwarn org.openjsse.**
-

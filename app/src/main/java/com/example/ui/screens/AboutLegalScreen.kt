@@ -300,7 +300,7 @@ fun AboutLegalScreen(
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                             Text(
-                                text = "• Open-source libraries: Kotlin, Jetpack Compose, Material 3, AndroidX Lifecycle, Room, DataStore, OkHttp, and Android PdfRenderer.",
+                                text = "• Open-source libraries: Kotlin, Jetpack Compose, Material 3, AndroidX Lifecycle, Room, DataStore, XZ for Java, and Android PdfRenderer.",
                                 style = MaterialTheme.typography.bodySmall.copy(lineHeight = 19.sp),
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )

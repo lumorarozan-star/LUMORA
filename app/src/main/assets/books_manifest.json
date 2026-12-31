@@ -25,8 +25,8 @@
     "chapterCount": 54,
     "wordCount": 380832,
     "rawBytes": 2439127,
-    "compressedBytes": 709441,
-    "sha256": "7698534bb001029cb0b40dc0aa99a9c6b50f62cd5fd7e9bb0e50af6ac5b9f51a",
+    "compressedBytes": 536352,
+    "sha256": "47becba959d2b46cb27be81e0f395787ed7df20c3eeee9285b51af911bac94f0",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -247,8 +247,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/biz_wealth_of_nations.lbook",
     "hinglishWordCount": 399102,
-    "hinglishCompressedBytes": 665015,
-    "hinglishSha256": "13472ce533ab57410b8b5abe4d3541f6d3be60c1a468faf470cbbe4c83a32f32"
+    "hinglishCompressedBytes": 519888,
+    "hinglishSha256": "d82da671bd9a1252e579fbe2afd797467e4a663419b98c780cc6cba6e9e8807d"
   },
   {
     "id": "biz_scientific_mgmt",
@@ -276,8 +276,8 @@
     "chapterCount": 4,
     "wordCount": 36480,
     "rawBytes": 211883,
-    "compressedBytes": 70549,
-    "sha256": "8fa377a17120a95314ce2c7a46a73f9749c90d0d6aa31bb004a27af08b9f057d",
+    "compressedBytes": 61200,
+    "sha256": "ed7acb41f742bd9b0017a851ad42ecdff2c43e496525eaa6a40dd2f91e6a84ce",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -298,8 +298,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/biz_scientific_mgmt.lbook",
     "hinglishWordCount": 39311,
-    "hinglishCompressedBytes": 70061,
-    "hinglishSha256": "6d44ee1434e6d5840d518657e7692eacf3efba0024fd5d87423e79b3bb78d9c0"
+    "hinglishCompressedBytes": 60196,
+    "hinglishSha256": "1996a654b45b53a29ba114678cc1bf80b018c1d7f835a17dd5e17c73eb428a22"
   },
   {
     "id": "biz_intro_business",
@@ -327,8 +327,8 @@
     "chapterCount": 153,
     "wordCount": 295752,
     "rawBytes": 2021837,
-    "compressedBytes": 664898,
-    "sha256": "c16d49ef2bee2c3a4cc0dc3f4db5242994e2c8bb77e35590d9b5e4beef95328c",
+    "compressedBytes": 519680,
+    "sha256": "de8b03cb749fec035c8fb5f096c03ef9d83e8d7cfacd6a90a31a2e3a14e9299b",
     "tocPreview": [
       {
         "title": "Preface",
@@ -653,8 +653,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/biz_intro_business.lbook",
     "hinglishWordCount": 345041,
-    "hinglishCompressedBytes": 716900,
-    "hinglishSha256": "c2f0d33d661c6ad0a4eca3108a0dd76f036f180b0205eb01a031dd59b3d314b0"
+    "hinglishCompressedBytes": 554804,
+    "hinglishSha256": "75dead474cd20ef5d2f4ba96470d685bbd7a36ab45e893f72b0b8f4dd6e81b76"
   },
   {
     "id": "biz_org_behavior",
@@ -682,8 +682,8 @@
     "chapterCount": 121,
     "wordCount": 277097,
     "rawBytes": 1880173,
-    "compressedBytes": 605480,
-    "sha256": "908b0d86fbe8a61affda0cd1f985a974646f67ecd51bf10a12f1eb5e1757e037",
+    "compressedBytes": 471556,
+    "sha256": "3763a1f98633814c48ba9cec5853ef67195153a534dd77a60412129c3c83ecc8",
     "tocPreview": [
       {
         "title": "Preface",
@@ -1008,8 +1008,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/biz_org_behavior.lbook",
     "hinglishWordCount": 326164,
-    "hinglishCompressedBytes": 650011,
-    "hinglishSha256": "4a58de90ec4c16a92de1e379509155d1b34fdabc8569fe42e2ae2184cd8f1532"
+    "hinglishCompressedBytes": 502872,
+    "hinglishSha256": "795b8de71d52fee3b3b00a6e21a5a5538cd9648c9da19e6ab75e6cccc7412a75"
   },
   {
     "id": "biz_entrepreneurship",
@@ -1037,8 +1037,8 @@
     "chapterCount": 79,
     "wordCount": 272743,
     "rawBytes": 1821320,
-    "compressedBytes": 604253,
-    "sha256": "c0407ee39eb6c6d041b211ee6d730553137403d4c29899797976950a63deafec",
+    "compressedBytes": 468104,
+    "sha256": "3cc583afb4f35382c085da3c6993196c55979909d93907c381b5e11eb12bf7d7",
     "tocPreview": [
       {
         "title": "Preface",
@@ -1359,8 +1359,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/biz_entrepreneurship.lbook",
     "hinglishWordCount": 320967,
-    "hinglishCompressedBytes": 652927,
-    "hinglishSha256": "8b6ba60f5b869d63b39f636665c59d8f266b9fb1458850e824dab77ea4464859"
+    "hinglishCompressedBytes": 502772,
+    "hinglishSha256": "2a75b50bc60ad89e7b64925849c353fc5cc4acf79017e86cf3cf4670a78a6442"
   },
   {
     "id": "fin_principles_finance",
@@ -1388,8 +1388,8 @@
     "chapterCount": 131,
     "wordCount": 227251,
     "rawBytes": 1413453,
-    "compressedBytes": 414055,
-    "sha256": "16d289e8b223a6817fe48c9b490bff2f7da61025afd27611c9cdf63bbe6a453d",
+    "compressedBytes": 328232,
+    "sha256": "33709c0135515e21e91153ef923f97c87ee8d7b2be74adb979e03835c4c957ba",
     "tocPreview": [
       {
         "title": "Preface",
@@ -1714,8 +1714,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/fin_principles_finance.lbook",
     "hinglishWordCount": 250709,
-    "hinglishCompressedBytes": 436082,
-    "hinglishSha256": "d075a09413fe0e9e8eae14462b2bc848ac9aae661be7a2b28e02bd2e80c878d7"
+    "hinglishCompressedBytes": 346024,
+    "hinglishSha256": "262809fbe16902ac1e13489b6a76f77aa125032ecd51eb3e3ff2487a179465b0"
   },
   {
     "id": "fin_financial_accounting",
@@ -1743,8 +1743,8 @@
     "chapterCount": 104,
     "wordCount": 311049,
     "rawBytes": 2021763,
-    "compressedBytes": 525445,
-    "sha256": "6cc9fd84b3481fb6c390710966fcec8f0dcbfbb8dc9ae54a7171ddfd1b256eac",
+    "compressedBytes": 403504,
+    "sha256": "b86b28148f2f498774ddc5e9434a0ffc6eb39b455246a40e4e1afc897133c9e5",
     "tocPreview": [
       {
         "title": "Preface",
@@ -2069,8 +2069,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/fin_financial_accounting.lbook",
     "hinglishWordCount": 346198,
-    "hinglishCompressedBytes": 553589,
-    "hinglishSha256": "afe19653719d2953a25e218abc66d2d98c3eeb1e78085f538bfc599a18373e67"
+    "hinglishCompressedBytes": 424696,
+    "hinglishSha256": "d0a8a1e2f54b5c8799308ce93e6efb5c313c188601ebe22d3a62dc781ae647f5"
   },
   {
     "id": "fin_managerial_accounting",
@@ -2098,8 +2098,8 @@
     "chapterCount": 81,
     "wordCount": 240663,
     "rawBytes": 1562516,
-    "compressedBytes": 426933,
-    "sha256": "69d2be67fca5b1eebc3f5ad2975c883dac3734c51ad56256f1ffd813c46901ee",
+    "compressedBytes": 338844,
+    "sha256": "ffc05ec651af4c357e6d6a3b0e4d12ff0a776c3da6d5fa0a6678fac88714cdc8",
     "tocPreview": [
       {
         "title": "Preface",
@@ -2424,8 +2424,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/fin_managerial_accounting.lbook",
     "hinglishWordCount": 271034,
-    "hinglishCompressedBytes": 451206,
-    "hinglishSha256": "31a6393825fa2a71a142dd9e4c58fe87b72dc815a367e2969bbd814fc47cd95b"
+    "hinglishCompressedBytes": 357464,
+    "hinglishSha256": "a7a042b285feb6b57436ecdf37191d6770946a0a85f83d5863021c1efca7b8cb"
   },
   {
     "id": "fin_economics_3e",
@@ -2453,8 +2453,8 @@
     "chapterCount": 182,
     "wordCount": 425173,
     "rawBytes": 2671887,
-    "compressedBytes": 816932,
-    "sha256": "cc5703939c0e3b77ae52098f1b2e16a4620803092f5a253b24dbdd742fc6e9ad",
+    "compressedBytes": 625748,
+    "sha256": "ffe63a6936ee22007eb0fc9ac545100296d3f3314852ab59200a809d60819be9",
     "tocPreview": [
       {
         "title": "Preface",
@@ -2779,8 +2779,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/fin_economics_3e.lbook",
     "hinglishWordCount": 474219,
-    "hinglishCompressedBytes": 859526,
-    "hinglishSha256": "0e4e6b65830c876db2e6d688d668604575da30b30627ce0db63f815748ca77ec"
+    "hinglishCompressedBytes": 664332,
+    "hinglishSha256": "6485e10441990c258062fd84c4a718d487cf048493978bb095ee8480397ca77a"
   },
   {
     "id": "fin_economic_consequences",
@@ -2808,8 +2808,8 @@
     "chapterCount": 9,
     "wordCount": 69951,
     "rawBytes": 433941,
-    "compressedBytes": 154633,
-    "sha256": "3028b3213e58d96cc0ef80ed5775f154bf052c89c941202513b20c35c6999b72",
+    "compressedBytes": 128812,
+    "sha256": "4dc480bb52f8cc0b689cd78408c6fe94f72481bf52702d5905e756a2b443146e",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -2849,8 +2849,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/fin_economic_consequences.lbook",
-    "hinglishCompressedBytes": 150411,
-    "hinglishSha256": "a62ac408ba72dfd89c66327121585bb8d0c47c8b0bb553d06ba33d9be4a03260",
+    "hinglishCompressedBytes": 125468,
+    "hinglishSha256": "4149122933bc52af80e313d25b1b4acfcff1c888ea27355288e99a4f0bdd5fb2",
     "hinglishWordCount": 73610
   },
   {
@@ -2879,8 +2879,8 @@
     "chapterCount": 149,
     "wordCount": 452290,
     "rawBytes": 2496962,
-    "compressedBytes": 718521,
-    "sha256": "3aa699ffe7f1d5e8d9c80fc83c95c01717142122e23c13766b74c541120085e3",
+    "compressedBytes": 564176,
+    "sha256": "c4eb57491dcc03554fba76f633c18df1e40b169707669cac9b24201ec02cb21c",
     "tocPreview": [
       {
         "title": "Preface",
@@ -3205,8 +3205,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/sci_chemistry_2e.lbook",
     "hinglishWordCount": 479099,
-    "hinglishCompressedBytes": 733760,
-    "hinglishSha256": "3824020b0f67ca0468804939a749d9679b852ec9a0b74ef774a1b3da1c8e81a7"
+    "hinglishCompressedBytes": 579228,
+    "hinglishSha256": "caa02b5e1f6d9b9ccbaf0cc5947ef873c17b2a4c7b024e59cd9a61ee52ea7c91"
   },
   {
     "id": "sci_univ_physics_v1",
@@ -3234,8 +3234,8 @@
     "chapterCount": 123,
     "wordCount": 411610,
     "rawBytes": 2100560,
-    "compressedBytes": 614027,
-    "sha256": "00df282f30d042ae8fe0eb3511d8103fcdd793d569f4fa4cb41f7fa0fbe3f4c2",
+    "compressedBytes": 481940,
+    "sha256": "58495080776456d9d9f825ca69dcca1d39f6bc93008dee8e8a179ae635e6202e",
     "tocPreview": [
       {
         "title": "Preface",
@@ -3560,8 +3560,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/sci_univ_physics_v1.lbook",
     "hinglishWordCount": 422564,
-    "hinglishCompressedBytes": 635521,
-    "hinglishSha256": "646bec742ab9beb54af263e403821371c16faed11994077ad37007c7379afdad"
+    "hinglishCompressedBytes": 503604,
+    "hinglishSha256": "bd1bfec8b090121b557e14a09630a4949c9b6394199d9af5630a6c72054899c7"
   },
   {
     "id": "sci_concepts_biology",
@@ -3589,8 +3589,8 @@
     "chapterCount": 105,
     "wordCount": 228930,
     "rawBytes": 1486149,
-    "compressedBytes": 449398,
-    "sha256": "cb2b99f30c6f667aa11c4c79ee2288a2d5a6050f036faec3483ce529950b39fc",
+    "compressedBytes": 364576,
+    "sha256": "fda6756f5fe633000864202d6ea83a58ff28f3ad74b464181efadeaf70426326",
     "tocPreview": [
       {
         "title": "Preface",
@@ -3915,8 +3915,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/sci_concepts_biology.lbook",
     "hinglishWordCount": 263044,
-    "hinglishCompressedBytes": 478690,
-    "hinglishSha256": "5c10b977f0c581b8d3506666c7c7bce4c23f515a64b8f5d00dbe03bff3ab1b4f"
+    "hinglishCompressedBytes": 390996,
+    "hinglishSha256": "7bf3770a9cd20c8131134c5de0cc4950bc04514c01ce9940005fda6e7b25c58c"
   },
   {
     "id": "psy_psychology_2e",
@@ -3944,8 +3944,8 @@
     "chapterCount": 105,
     "wordCount": 329021,
     "rawBytes": 2212542,
-    "compressedBytes": 735934,
-    "sha256": "97025773cd7d5a5907db1a6e43713f73cf7cebc6e5f864ff20ce0fa23e48950d",
+    "compressedBytes": 567508,
+    "sha256": "934469e8ec31a2e8419da2351054a85337a00b610cab0a58615030bd81cb4079",
     "tocPreview": [
       {
         "title": "Preface",
@@ -4270,8 +4270,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/psy_psychology_2e.lbook",
     "hinglishWordCount": 383310,
-    "hinglishCompressedBytes": 793426,
-    "hinglishSha256": "491e9aa1cb9d223f7d53afc0172f4e177b22db8ee06ac79099e9f5ea160242cd"
+    "hinglishCompressedBytes": 609044,
+    "hinglishSha256": "6d91628010c5065e7f7f9040401be433d7ddf83c91ce7ec40731e5aae1fd0243"
   },
   {
     "id": "psy_interpretation_dreams",
@@ -4299,8 +4299,8 @@
     "chapterCount": 3,
     "wordCount": 206424,
     "rawBytes": 1250307,
-    "compressedBytes": 443855,
-    "sha256": "34d69766a1368fd8a3c90ab14e74cbeca07842df4cb4c81bf7d1eb5b77ee6485",
+    "compressedBytes": 356132,
+    "sha256": "b62905562bc670177eb25b1cb7e21e74ba6013a8527b5874cc6a203f06958293",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -4317,8 +4317,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/psy_interpretation_dreams.lbook",
     "hinglishWordCount": 224083,
-    "hinglishCompressedBytes": 437997,
-    "hinglishSha256": "9f65c311c78488fe6054fdf0ddd6da252941a63cd8c59f2f51ee0d76ca36d345"
+    "hinglishCompressedBytes": 352944,
+    "hinglishSha256": "33af8e4495dde24cbddf50ca431e16168bba762506f9c4812d67e6613e9d1408"
   },
   {
     "id": "psy_the_crowd",
@@ -4346,8 +4346,8 @@
     "chapterCount": 17,
     "wordCount": 54914,
     "rawBytes": 340201,
-    "compressedBytes": 122600,
-    "sha256": "39a0e3154c78ac984a8844c8d4da64e5a5793f9250e90bd0d2fa3828f37c685a",
+    "compressedBytes": 103736,
+    "sha256": "b31bba2949ad62b075638e029d63e56f996d0a75b22dac3a8a553770efb07c86",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -4420,8 +4420,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/psy_the_crowd.lbook",
     "hinglishWordCount": 60098,
-    "hinglishCompressedBytes": 121650,
-    "hinglishSha256": "26516537d264139007e28758855cd7abc8255d8dfdbba4d16fb433c2a747b0b2"
+    "hinglishCompressedBytes": 102424,
+    "hinglishSha256": "32ae0bef426e5dc069d26c56b57179dbd923486497c06cebba11b30e248d093e"
   },
   {
     "id": "psy_angell_intro",
@@ -4449,8 +4449,8 @@
     "chapterCount": 22,
     "wordCount": 78076,
     "rawBytes": 556175,
-    "compressedBytes": 176217,
-    "sha256": "74ff61943cc1b880f46fbc6312e765a48e68f9fb28b5cfae6e1ff0f9e9c67029",
+    "compressedBytes": 144144,
+    "sha256": "32866e5c9e6863540f10515bc996d4d43e981020094cb83d9ddabdcb97725604",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -4542,8 +4542,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/psy_angell_intro.lbook",
-    "hinglishCompressedBytes": 161327,
-    "hinglishSha256": "d3895402f35ee938cf50274ed50d716fe954581a3e5adf0e31149bd7f1599f20",
+    "hinglishCompressedBytes": 133944,
+    "hinglishSha256": "2e1d38d6fc44d6e8d6e5ea0b212cb4067aa026287aa52b5e99b53adc86a91483",
     "hinglishWordCount": 82243
   },
   {
@@ -4572,8 +4572,8 @@
     "chapterCount": 12,
     "wordCount": 310664,
     "rawBytes": 1735286,
-    "compressedBytes": 614908,
-    "sha256": "1f4b3788ef750f32f487053a7b10809961cf116a1469c69a0739ed780359be57",
+    "compressedBytes": 480852,
+    "sha256": "2a136b6cb05bfccd8c06ff33387e0b70eb7f4c45c08cf1786dc50edf4c702e1b",
     "tocPreview": [
       {
         "title": "VOLUME 1",
@@ -4626,8 +4626,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/his_herodotus.lbook",
     "hinglishWordCount": 313163,
-    "hinglishCompressedBytes": 584383,
-    "hinglishSha256": "caa247999da4d827076e08d70d9ad70b841006337b4458b4c9036e8878abcd52"
+    "hinglishCompressedBytes": 465740,
+    "hinglishSha256": "4b568661fd844f2e6aadb66f37c96c492a9bc59dd2c6673e9c3d8b88201b18af"
   },
   {
     "id": "his_peloponnesian",
@@ -4655,8 +4655,8 @@
     "chapterCount": 28,
     "wordCount": 204599,
     "rawBytes": 1199033,
-    "compressedBytes": 419661,
-    "sha256": "f8dbe26df599cc7a11484e6c2984bb879df908b7d679af42e58591ad3890a221",
+    "compressedBytes": 330644,
+    "sha256": "c7091a0e52753898e3efc38d4fc3636f20284c2980b04e1dddacf7bd18ba787a",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -4773,8 +4773,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/his_peloponnesian.lbook",
     "hinglishWordCount": 217077,
-    "hinglishCompressedBytes": 407953,
-    "hinglishSha256": "2fdbcdedb0ffe23a80f267585eaa6cda7663eb6015ea1044b6759ef9147b6293"
+    "hinglishCompressedBytes": 323128,
+    "hinglishSha256": "6f72a0e5e806a1777c795aa876e217f894c110226aac0df0795c77ddc5f2eb1d"
   },
   {
     "id": "his_short_history_world",
@@ -4802,8 +4802,8 @@
     "chapterCount": 2,
     "wordCount": 119720,
     "rawBytes": 736334,
-    "compressedBytes": 277195,
-    "sha256": "286b9d8ee5c254a6a883973b8eae3f0a5fc40a91bf5ba27e430e2264a0470af5",
+    "compressedBytes": 227440,
+    "sha256": "11ead351736235e5cbbe94ff6500ab5ff62019b196eee543ebb8ec3931fea846",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -4815,8 +4815,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/his_short_history_world.lbook",
-    "hinglishCompressedBytes": 280224,
-    "hinglishSha256": "15a3c9177d3f1d0f0802e6a7428893d4885d868a4db95a6bfdf5ea71a654f80f",
+    "hinglishCompressedBytes": 229664,
+    "hinglishSha256": "77a1249ca4c9ae216c1ed3e1133d2a5bbf3fbdc0be2a953a47940afb90878882",
     "hinglishWordCount": 127541
   },
   {
@@ -4845,8 +4845,8 @@
     "chapterCount": 32,
     "wordCount": 198856,
     "rawBytes": 1181538,
-    "compressedBytes": 400701,
-    "sha256": "3efabebd24dc01443b1456c81b43955f04b871785c57f21b9fe3aad79151d889",
+    "compressedBytes": 315976,
+    "sha256": "da14445442fe63205ed061a6978c114300a317325c54fe9e5898ce14fb941d57",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -4978,8 +4978,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/spc_story_heavens.lbook",
-    "hinglishCompressedBytes": 387874,
-    "hinglishSha256": "fc68f5887ee72a38384bd9df1d96dd856ca70ccb9d5b2c99773c2084d2ba0e11",
+    "hinglishCompressedBytes": 308108,
+    "hinglishSha256": "36f8b430266ada387e9ad4d3411b063878be1366946f829fe321fa0676e16f0c",
     "hinglishWordCount": 207405
   },
   {
@@ -5008,8 +5008,8 @@
     "chapterCount": 15,
     "wordCount": 66452,
     "rawBytes": 404379,
-    "compressedBytes": 148307,
-    "sha256": "7d8558a65e9082f89d708d4032aa5616753c17e0c684d5cd1e6e296bc3e8093e",
+    "compressedBytes": 124424,
+    "sha256": "e3fdcdffce3a9f5ca760e8b9d70ba762e24f3e31dc21274030d5e8bc0dae17e5",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -5073,8 +5073,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/spc_astronomy_amateurs.lbook",
-    "hinglishCompressedBytes": 149352,
-    "hinglishSha256": "b7434e07f68d19978308d416026f6a56007614e4164b81642710908a36e2f2ce",
+    "hinglishCompressedBytes": 124548,
+    "hinglishSha256": "504de2ae05f154ff1d68df35b2090f7cf7af2988819b69fedf5f2fad5bbce2d7",
     "hinglishWordCount": 70810
   },
   {
@@ -5103,8 +5103,8 @@
     "chapterCount": 8,
     "wordCount": 87393,
     "rawBytes": 592534,
-    "compressedBytes": 203321,
-    "sha256": "c5901457277d89d4e3a5a3b69dabe15ed8ba949d06ebdbe70c67325cac61184b",
+    "compressedBytes": 168540,
+    "sha256": "130f314933d76dc5a9829e0ba8fc38cb70ae48a5458c52e7dad94811d9b24a8e",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -5141,8 +5141,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/spc_wonders_heavens.lbook",
     "hinglishWordCount": 93402,
-    "hinglishSha256": "35d09eaac8aeee732cfd4c23fb3537505b4eda20f2d940068e7c6782248d3602",
-    "hinglishCompressedBytes": 196314
+    "hinglishSha256": "acc73d21275c29705793f58789a1660ce15464ab286b191a9dc75b1d5ba970f4",
+    "hinglishCompressedBytes": 165584
   },
   {
     "id": "spc_the_moon",
@@ -5170,8 +5170,8 @@
     "chapterCount": 6,
     "wordCount": 69466,
     "rawBytes": 415220,
-    "compressedBytes": 132413,
-    "sha256": "a37f4789a78e0d5028d5286709c8c66ee206dd2b06c4631a8642d09a4335ba3c",
+    "compressedBytes": 108236,
+    "sha256": "2be6c3c3006d845caee974d410a990d866871954bdc0d61b8ab3b4c81ad2616d",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -5199,8 +5199,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/spc_the_moon.lbook",
-    "hinglishCompressedBytes": 125961,
-    "hinglishSha256": "e2a9ed9af584fff49e1a3764958b875cb2ae3b5bfa12534391d5edf991ad57e9",
+    "hinglishCompressedBytes": 102324,
+    "hinglishSha256": "d5fd482118df4baf9e70dfe04fdd5b13dd8e82002b7dbfe36a582f7a3b0f3208",
     "hinglishWordCount": 73517
   },
   {
@@ -5229,8 +5229,8 @@
     "chapterCount": 159,
     "wordCount": 426089,
     "rawBytes": 2887606,
-    "compressedBytes": 905490,
-    "sha256": "786bd86d9f22451dd4f8a8f7fac60f85278b0b49099bbf0abfc15bf45258507d",
+    "compressedBytes": 676340,
+    "sha256": "b9c191d05ec49e3cf8041b5dc261016144893c000df8697fd190ece5583fbe95",
     "tocPreview": [
       {
         "title": "Preface",
@@ -5555,8 +5555,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/med_microbiology.lbook",
     "hinglishWordCount": 474614,
-    "hinglishCompressedBytes": 934475,
-    "hinglishSha256": "6f01275dcd118eb5e0007cf4e78e21da1166cd2dfe7beebb543fb8cb2e36587f"
+    "hinglishCompressedBytes": 710840,
+    "hinglishSha256": "5d9309139b5272d3f541058f4b0fab13d589ce85dfe32aced547af3f675b8877"
   },
   {
     "id": "med_vital_signs",
@@ -5584,8 +5584,8 @@
     "chapterCount": 96,
     "wordCount": 27382,
     "rawBytes": 188297,
-    "compressedBytes": 47694,
-    "sha256": "1f606797b3a10250948f89c703fb56f50e9550ebfdcc0aa2e88d4f05ab888f84",
+    "compressedBytes": 39280,
+    "sha256": "7eef634ffb248451156dd56eb1cd09432f2a8fab90f5df4ac99892ec84a65c15",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -5910,8 +5910,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/med_vital_signs.lbook",
     "hinglishWordCount": 22776,
-    "hinglishCompressedBytes": 41696,
-    "hinglishSha256": "1b06044fba4fce3459045ab91975a40c40dfd604140a34e5916821fd5cfcc10d"
+    "hinglishCompressedBytes": 35668,
+    "hinglishSha256": "d50116d9ec313b86edd13bc5b0510852d5945b5a666535c145db51f8c8e125db"
   },
   {
     "id": "med_clinical_nursing",
@@ -5939,8 +5939,8 @@
     "chapterCount": 79,
     "wordCount": 129192,
     "rawBytes": 877907,
-    "compressedBytes": 246018,
-    "sha256": "a9810b25b6b83cb87b6c2e499a322b2bb90a82190bd4aa543f9ccbc0fbed703b",
+    "compressedBytes": 187608,
+    "sha256": "49df264172bc917a1fa17b44671c47a796c10c398910573ff86be314035d8656",
     "tocPreview": [
       {
         "title": "7.1 Introduction",
@@ -6260,8 +6260,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/med_clinical_nursing.lbook",
-    "hinglishCompressedBytes": 263878,
-    "hinglishSha256": "e13caf806ac7b9dcea9a5185ecc340e05ef739f8aa35d15f1bf231c87a9bf331",
+    "hinglishCompressedBytes": 201312,
+    "hinglishSha256": "6c58bc2d70bdded6671312ac5666f42d47cc7a5f487e978400df6635fcdf7f36",
     "hinglishWordCount": 150741
   },
   {
@@ -6290,8 +6290,8 @@
     "chapterCount": 33,
     "wordCount": 31003,
     "rawBytes": 210216,
-    "compressedBytes": 70915,
-    "sha256": "725a1b2875c6c7804dd801a0af21d48a8590124687d9c29f0eb64fd9278b92b7",
+    "compressedBytes": 61204,
+    "sha256": "b35c69f591570eb942ec3d466d749f36ff5fb4104bd8b51bd62692dabf7409e0",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -6428,8 +6428,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/med_human_nutrition.lbook",
     "hinglishWordCount": 37518,
-    "hinglishCompressedBytes": 79320,
-    "hinglishSha256": "a89724c4baac7c903664fb2b42594df75986a3918b0eb53f9eea84572533cb6f"
+    "hinglishCompressedBytes": 67472,
+    "hinglishSha256": "f1e3f1510cc2f1aa60ce040c126024b792119f1dbdb5bce8b072dacd4efd81d0"
   },
   {
     "id": "pol_republic",
@@ -6457,8 +6457,8 @@
     "chapterCount": 22,
     "wordCount": 216134,
     "rawBytes": 1225817,
-    "compressedBytes": 434980,
-    "sha256": "a0f01546ccab1993a48bb740c34bdcbb1196304e07da73badca28c4e4324eb26",
+    "compressedBytes": 346876,
+    "sha256": "9b7879bbbbe0d0ce3a636a70f72f31032212cafc3f6c314430c916177186270b",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -6551,8 +6551,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/pol_republic.lbook",
     "hinglishWordCount": 233680,
-    "hinglishCompressedBytes": 434823,
-    "hinglishSha256": "94984456b8d2d3a3122f01aaa1d2c5f7593e8700a3ab7ecc956278c3240503c0"
+    "hinglishCompressedBytes": 349344,
+    "hinglishSha256": "65eec75385a54682334cd0a1222ae5551400ac4e7fded04f74469c946a2bdafc"
   },
   {
     "id": "pol_aristotle_politics",
@@ -6580,8 +6580,8 @@
     "chapterCount": 105,
     "wordCount": 102132,
     "rawBytes": 589530,
-    "compressedBytes": 193473,
-    "sha256": "2eacfcaba1b1e8b5e4c25d43600e695620d3fd7c278722bf67148446f6362448",
+    "compressedBytes": 160708,
+    "sha256": "e5aaf2d3126e13dd125c3f4a756382c7fbf8a751e0904a328643c5cbe34b7b2b",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -6905,8 +6905,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/pol_aristotle_politics.lbook",
-    "hinglishCompressedBytes": 195703,
-    "hinglishSha256": "03bd6c4639966932ae995cd2f7b2918fef49d6cdd1df77528e4d29c6d5790f6e",
+    "hinglishCompressedBytes": 162628,
+    "hinglishSha256": "03067fd9518c5724c96263ff62513ae55fd02732d1093ee0aef8d365df122217",
     "hinglishWordCount": 110268
   },
   {
@@ -6935,8 +6935,8 @@
     "chapterCount": 58,
     "wordCount": 123396,
     "rawBytes": 725347,
-    "compressedBytes": 260230,
-    "sha256": "023b986cced88086dc5ee1d5f725e03795e02669fdc2d7eaf16c163cc1043836",
+    "compressedBytes": 215128,
+    "sha256": "6961b051391c90b011fb30dcec81b832f7120d314cb45da83cf0559e0e1bcfd9",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -7172,8 +7172,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/pol_social_contract.lbook",
-    "hinglishCompressedBytes": 265570,
-    "hinglishSha256": "30fea599c54069f260e8ed29f4431c11767ec2c504138b0a2c68e87cc2ea7054",
+    "hinglishCompressedBytes": 218116,
+    "hinglishSha256": "485174042f7dfe3d1a7e70595ae4c5d196a5499ce01e986b2a4792b5acebc48f",
     "hinglishWordCount": 136047
   },
   {
@@ -7202,8 +7202,8 @@
     "chapterCount": 99,
     "wordCount": 331181,
     "rawBytes": 2197043,
-    "compressedBytes": 737629,
-    "sha256": "37b04d225c586d7f844adb50af53e64f6335378bbd6d377f5baadc61e2c61db9",
+    "compressedBytes": 563180,
+    "sha256": "f4a6aa2d56222f8b90ca51fd7d9367d935b3e03c275a0e414779e4b806b5a611",
     "tocPreview": [
       {
         "title": "Preface",
@@ -7528,8 +7528,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/pol_american_gov_3e.lbook",
     "hinglishWordCount": 379228,
-    "hinglishCompressedBytes": 790173,
-    "hinglishSha256": "cbde7007e34dec1485da3a18edfd431ab8ec4beee73b7da17f9761d6d4d84a95"
+    "hinglishCompressedBytes": 602080,
+    "hinglishSha256": "7842cf5095f7acc1d77277066727b9315bd9a6b2cbd471006e106d82cfc5da7b"
   },
   {
     "id": "pol_federalist_papers",
@@ -7557,8 +7557,8 @@
     "chapterCount": 26,
     "wordCount": 192347,
     "rawBytes": 1169434,
-    "compressedBytes": 392414,
-    "sha256": "e97673f6047b4d9748f466f5789d05089ba78feb91360b034737bd8dfbacf538",
+    "compressedBytes": 304628,
+    "sha256": "df94377df2e01da16dae31141dc6f07cf788d5b645b3043d764fdbefbcc13ee0",
     "tocPreview": [
       {
         "title": "Complete Text — Part 1",
@@ -7666,8 +7666,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/pol_federalist_papers.lbook",
-    "hinglishCompressedBytes": 373646,
-    "hinglishSha256": "14cadab093cb4ca06ff145d9ecb767de213d93295f735bcbf33cd1a89eb360a8",
+    "hinglishCompressedBytes": 294932,
+    "hinglishSha256": "8e9cc62998d8cf7d594fbedfd5c275850e93b2b9188c1dc0e46cc8e0d1a43ac0",
     "hinglishWordCount": 199302
   },
   {
@@ -7696,8 +7696,8 @@
     "chapterCount": 9,
     "wordCount": 8521,
     "rawBytes": 50339,
-    "compressedBytes": 15634,
-    "sha256": "bd62133d68acdfaf81d1f374cd7b36d6fe4054dc89554b92827b2cb1005110dc",
+    "compressedBytes": 14728,
+    "sha256": "66d51b0c4cfb2facb4e7d1368c8004f6a24289670421f242077f5aab3567218b",
     "tocPreview": [
       {
         "title": "Axial Deformation of Bars",
@@ -7738,8 +7738,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/eng_strength_materials.lbook",
     "hinglishWordCount": 8628,
-    "hinglishCompressedBytes": 16015,
-    "hinglishSha256": "f723db3f11441645b8ed8788128c440fc3b41a1f7638bcb183e29eca0ff49e08"
+    "hinglishCompressedBytes": 15040,
+    "hinglishSha256": "07bb606b91df0c9704d1aa814bb2271eb3332eebc103477d188f7eb6485eb067"
   },
   {
     "id": "eng_statics",
@@ -7767,8 +7767,8 @@
     "chapterCount": 37,
     "wordCount": 60519,
     "rawBytes": 399326,
-    "compressedBytes": 116973,
-    "sha256": "707f0a12f90947b264e59002e91ca98bd6f1b16597885fd0f183be905d75a55b",
+    "compressedBytes": 96584,
+    "sha256": "e4b8b81d6de46dd1c48fb295c07d4f9bdfcff86b1019421a31c535c38ca928f4",
     "tocPreview": [
       {
         "title": "7.1 Center of Mass: Single Objects",
@@ -7921,8 +7921,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/eng_statics.lbook",
     "hinglishWordCount": 65124,
-    "hinglishCompressedBytes": 122817,
-    "hinglishSha256": "9d939236b20363711eaf831a2301cc5932ba965e1161d739147e5d1d71e83088"
+    "hinglishCompressedBytes": 101828,
+    "hinglishSha256": "c6baae387048b86f1bb79a401a0fd3d9164d30dc7fc717f2a9c5a5f3a7a4e28a"
   },
   {
     "id": "eng_thermodynamics",
@@ -7950,8 +7950,8 @@
     "chapterCount": 44,
     "wordCount": 38985,
     "rawBytes": 288750,
-    "compressedBytes": 70534,
-    "sha256": "b379682c0e42f6b84d402c97465e87e6cc34815d3866369e77ad0d1f82cba71c",
+    "compressedBytes": 57364,
+    "sha256": "1f7010afe69058a44310d62405c2acb1ca2825089af6ac2b3eeca0cbccf661d5",
     "tocPreview": [
       {
         "title": "3.0 Chapter introduction and learning objectives",
@@ -8132,8 +8132,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/eng_thermodynamics.lbook",
     "hinglishWordCount": 40260,
-    "hinglishCompressedBytes": 72041,
-    "hinglishSha256": "9188bc060a2af0cd083fa724d0c140ce31550965ada1b70299892c41ea9fd20b"
+    "hinglishCompressedBytes": 58824,
+    "hinglishSha256": "d38f3ba98ec8822246bf2e47764228a44e9b81cc1878b7145842bd77ef219853"
   },
   {
     "id": "eng_control_systems",
@@ -8161,8 +8161,8 @@
     "chapterCount": 23,
     "wordCount": 27295,
     "rawBytes": 175839,
-    "compressedBytes": 49629,
-    "sha256": "4617f73017e98fa598f32df9c3490f98d1c1c080108bc86705ec5cf5dd60f0e3",
+    "compressedBytes": 42984,
+    "sha256": "d4494f22068b03efbf123248527232da2e8d78e39c58a4167840189a0232df29",
     "tocPreview": [
       {
         "title": "Adaptive Control",
@@ -8259,8 +8259,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/eng_control_systems.lbook",
     "hinglishWordCount": 28167,
-    "hinglishCompressedBytes": 50419,
-    "hinglishSha256": "a270840747d94f7a1a3880833e26b95954685e829c4a8c13d96e2097cbbee9cf"
+    "hinglishCompressedBytes": 44008,
+    "hinglishSha256": "f7f6f57c7966541f1c16c36a4eb52aa2df62f5d302a420324c6d95bd3dc0d127"
   },
   {
     "id": "eng_materials_science",
@@ -8288,8 +8288,8 @@
     "chapterCount": 18,
     "wordCount": 19156,
     "rawBytes": 130360,
-    "compressedBytes": 43187,
-    "sha256": "08c63764bd7cf4111e2d2a926870feb5f645225d8e8bbf90539890387c329261",
+    "compressedBytes": 39068,
+    "sha256": "742166bc1e989355303625369a865d2b220b8638e527b37d6523fc35839aaa6f",
     "tocPreview": [
       {
         "title": "Analytical Techniques",
@@ -8366,8 +8366,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/eng_materials_science.lbook",
     "hinglishWordCount": 19553,
-    "hinglishCompressedBytes": 41821,
-    "hinglishSha256": "21f60cbb27e7a6a47a8510e3c558bd44101f54ecd48587e1b06490ffac9dfde8"
+    "hinglishCompressedBytes": 37704,
+    "hinglishSha256": "9bc81e265b70390e1b4e1c079c87d493594d07133f36d89bb21d2e2efa9ce7d7"
   },
   {
     "id": "nat_physical_geology",
@@ -8395,8 +8395,8 @@
     "chapterCount": 100,
     "wordCount": 122890,
     "rawBytes": 772273,
-    "compressedBytes": 251216,
-    "sha256": "0530cb488a977607d934d911a86fa356a838999a8a92bd8f7e8240eb1553c0b8",
+    "compressedBytes": 173348,
+    "sha256": "c4fd43a63deccc1c6c4ee6682bdaaa160b2a54682010e4e18586badce474510e",
     "tocPreview": [
       {
         "title": "14.1 Groundwater and Aquifers",
@@ -8720,8 +8720,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/nat_physical_geology.lbook",
-    "hinglishCompressedBytes": 266668,
-    "hinglishSha256": "5370dc3a1c11fefdc1a1c42ec630f3b5ca649e54ecf8abd0b2479d57dc73cf42",
+    "hinglishCompressedBytes": 185412,
+    "hinglishSha256": "115a5806953f707c156140f7cfadae20ac8772d6a42ec7676a94d41af22ba029",
     "hinglishWordCount": 134580
   },
   {
@@ -8750,8 +8750,8 @@
     "chapterCount": 27,
     "wordCount": 155439,
     "rawBytes": 952268,
-    "compressedBytes": 312361,
-    "sha256": "5d47329814d93850c8479e691184b9dd5434a544cf513a7205be50a92254ea3b",
+    "compressedBytes": 247868,
+    "sha256": "d868389338376ab5cb54d4c42600d3e1b77d3768835d8823ad563994260b9c78",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -8863,8 +8863,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/nat_origin_species.lbook",
-    "hinglishCompressedBytes": 316813,
-    "hinglishSha256": "68beb7a5a3468f9caa0ab9bb8c5a4e4698bf24c751a4052e933f587ae6c7cecb",
+    "hinglishCompressedBytes": 251628,
+    "hinglishSha256": "601103e92c21821c52cd1edbda34c6a28b7047108f5d2ea4ccafa6b5be2fdb51",
     "hinglishWordCount": 173393
   },
   {
@@ -8893,8 +8893,8 @@
     "chapterCount": 23,
     "wordCount": 205618,
     "rawBytes": 1209365,
-    "compressedBytes": 458650,
-    "sha256": "6c8061926fe28329532191583656addc9b8dfd42b756c74a5ccf4a753427bca1",
+    "compressedBytes": 363200,
+    "sha256": "37dfe8c8c5518bfca05b648cdd159e20933624e9db44c19fae2293e96e47e022",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -8991,8 +8991,8 @@
     ],
     "hinglishAssetPath": "books_hinglish/nat_voyage_beagle.lbook",
     "hinglishWordCount": 223063,
-    "hinglishCompressedBytes": 453768,
-    "hinglishSha256": "1cd1311c89949663362deee65985ddf5653ae2c480c440c856095c4bf0bd4af2"
+    "hinglishCompressedBytes": 359656,
+    "hinglishSha256": "ed209065a286cf7f593884a84c6865dda4da656c40d411db399fca43f690c4d8"
   },
   {
     "id": "nat_walden",
@@ -9020,8 +9020,8 @@
     "chapterCount": 15,
     "wordCount": 115813,
     "rawBytes": 649416,
-    "compressedBytes": 257371,
-    "sha256": "579c736b94ced6d5932e1c581a86d771fdcf86e4578cece0de6640e0cb81b886",
+    "compressedBytes": 216096,
+    "sha256": "fd2d15b85c0c5f778d5208e8f446eabca635279388adc5c1a34ddd8e59f6352d",
     "tocPreview": [
       {
         "title": "Complete Text — Part 1",
@@ -9085,8 +9085,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/nat_walden.lbook",
-    "hinglishCompressedBytes": 271403,
-    "hinglishSha256": "59ab49b48f554c6bfa059adec3a6acd804c396ff0f936ffdae5643f047e2dbb5",
+    "hinglishCompressedBytes": 225684,
+    "hinglishSha256": "850a85ffac8923776c72bff7bd88450f7a299ef81d0009469545f754842ff663",
     "hinglishWordCount": 130243
   },
   {
@@ -9115,8 +9115,8 @@
     "chapterCount": 111,
     "wordCount": 85278,
     "rawBytes": 504886,
-    "compressedBytes": 193250,
-    "sha256": "43f0786bb072267db8d2f3df5a07a5c5520da7995ad303ace1492745c7f426d4",
+    "compressedBytes": 163160,
+    "sha256": "13162bbe9c46ba44bdce24e418160ba43ab8e662a1fbd6e466d303310f22396c",
     "tocPreview": [
       {
         "title": "Introduction",
@@ -9440,8 +9440,8 @@
       }
     ],
     "hinglishAssetPath": "books_hinglish/nat_selborne.lbook",
-    "hinglishCompressedBytes": 195496,
-    "hinglishSha256": "f867d112fce3d98f8595af25dca45df90539ab2dc0f87a7bd6b996d61d70af5c",
+    "hinglishCompressedBytes": 163028,
+    "hinglishSha256": "abf5aa0ec16cfed092f7039fa330777eb20147c97049c6326d325005b26a08c0",
     "hinglishWordCount": 94223
   }
 ]

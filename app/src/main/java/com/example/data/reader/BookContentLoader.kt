@@ -8,6 +8,7 @@ import com.example.data.local.BookLanguage
 import com.example.data.local.ChapterEntity
 import com.example.data.local.ChapterFormat
 import org.json.JSONObject
+import org.tukaani.xz.XZInputStream
 import java.io.BufferedInputStream
 import java.io.File
 import java.io.InputStream
@@ -124,23 +125,43 @@ object BookContentLoader {
     }
 
     /**
-     * Reads complete chapters from a bundled .lbook (gzipped JSON) or plain .json book asset offline.
-     * Detects gzip magic bytes (0x1F 0x8B) rather than relying solely on file extension.
+     * Detects XZ/LZMA2 (FD 37 7A 58 5A 00) or GZIP (1F 8B) magic bytes on an input stream and
+     * returns the corresponding decompressing stream, falling back to the raw stream otherwise.
+     */
+    fun openCompressedStream(raw: InputStream): InputStream {
+        val buffered = BufferedInputStream(raw, 16 * 1024)
+        buffered.mark(6)
+        val header = ByteArray(6)
+        var filled = 0
+        while (filled < header.size) {
+            val n = buffered.read(header, filled, header.size - filled)
+            if (n <= 0) break
+            filled += n
+        }
+        buffered.reset()
+        val isXz = filled >= 6 &&
+            (header[0].toInt() and 0xFF) == 0xFD &&
+            (header[1].toInt() and 0xFF) == 0x37 &&
+            (header[2].toInt() and 0xFF) == 0x7A &&
+            (header[3].toInt() and 0xFF) == 0x58 &&
+            (header[4].toInt() and 0xFF) == 0x5A &&
+            (header[5].toInt() and 0xFF) == 0x00
+        if (isXz) {
+            return XZInputStream(buffered)
+        }
+        val isGzip = filled >= 2 &&
+            (header[0].toInt() and 0xFF) == 0x1F &&
+            (header[1].toInt() and 0xFF) == 0x8B
+        return if (isGzip) GZIPInputStream(buffered, 16 * 1024) else buffered
+    }
+
+    /**
+     * Reads complete chapters from a bundled .lbook (XZ/LZMA2 or gzipped JSON) or plain .json book asset offline.
+     * Detects magic bytes rather than relying solely on file extension.
      */
     fun loadAssetChapters(context: Context, bookId: String, assetPath: String): List<ChapterEntity> {
         val rawJson = context.assets.open(assetPath).use { raw ->
-            val buffered = BufferedInputStream(raw)
-            buffered.mark(2)
-            val b1 = buffered.read()
-            val b2 = buffered.read()
-            buffered.reset()
-            val isGzip = (b1 == 0x1F && b2 == 0x8B)
-            val reader = if (isGzip) {
-                GZIPInputStream(buffered).bufferedReader(Charsets.UTF_8)
-            } else {
-                buffered.bufferedReader(Charsets.UTF_8)
-            }
-            reader.use { it.readText() }
+            openCompressedStream(raw).bufferedReader(Charsets.UTF_8).use { it.readText() }
         }
         val json = JSONObject(rawJson)
         val arr = json.optJSONArray("chapters") ?: return emptyList()
