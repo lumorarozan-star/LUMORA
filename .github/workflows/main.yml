@@ -1,5 +1,4 @@
-
-name: Build LUMORA Android Release APK
+name: Build LUMORA Release APK
 
 on:
   workflow_dispatch:
@@ -7,114 +6,82 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: lumora-android-build
-  cancel-in-progress: false
-
 jobs:
-  build:
-    name: Build LUMORA Release APK
+  build-release-apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-
     steps:
-      - name: Checkout LUMORA Project
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Locate Android Gradle Project
-        shell: bash
+      - name: Locate Android project root
+        id: locate
         run: |
-          set -e
-          WRAPPER=$(find . -type f -name gradlew -not -path './.git/*' -print -quit)
-          if [ -z "$WRAPPER" ]; then
-            echo "::error::No gradlew found."
+          GRADELW_PATH=$(find . -maxdepth 3 -name gradlew -type f | head -n 1)
+          if [ -z "$GRADELW_PATH" ]; then
+            echo "ERROR: gradlew not found."
             exit 1
           fi
-          ANDROID_ROOT=$(cd "$(dirname "$WRAPPER")" && pwd)
-          echo "ANDROID_ROOT=$ANDROID_ROOT" >> "$GITHUB_ENV"
+          PROJECT_DIR=$(dirname "$GRADELW_PATH")
+          echo "project_dir=$PROJECT_DIR" >> "$GITHUB_OUTPUT"
+          chmod +x "$GRADELW_PATH"
 
-      - name: Set Up Java 17
+      - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: Set Up Gradle
-        uses: gradle/actions/setup-gradle@v6
-        with:
-          cache-read-only: false
+      - name: Setup Gradle cache
+        uses: gradle/actions/setup-gradle@v4
 
-      - name: Strip Google Services Plugin in Runner Workspace
-        shell: bash
+      - name: Restore release keystore
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        env:
+          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
         run: |
-          set -e
-          for f in "$ANDROID_ROOT/app/build.gradle" "$ANDROID_ROOT/app/build.gradle.kts" "$ANDROID_ROOT/build.gradle" "$ANDROID_ROOT/build.gradle.kts"; do
-            if [ -f "$f" ]; then
-              sed -i -E '/com\.google\.gms\.google-services|google-services/d' "$f"
-            fi
-          done
-
-      - name: Create Keystore Where LUMORA Expects It
-        shell: bash
-        run: |
-          set -e
-          KEYSTORE_PATH="$ANDROID_ROOT/debug.keystore"
-          if [ ! -f "$KEYSTORE_PATH" ]; then
-            keytool -genkeypair \
-              -keystore "$KEYSTORE_PATH" \
-              -storepass android \
-              -keypass android \
-              -alias androiddebugkey \
-              -keyalg RSA \
-              -keysize 2048 \
-              -validity 10000 \
-              -dname "CN=Android Debug,O=Android,C=US"
-          fi
-
-      - name: Grant Gradle Permission
-        run: chmod +x "$ANDROID_ROOT/gradlew"
-
-      - name: Build LUMORA Release APK
-        shell: bash
-        run: |
-          set -e
-          cd "$ANDROID_ROOT"
-          ./gradlew --no-daemon --stacktrace assembleRelease -x processReleaseGoogleServices
-
-      - name: Verify Release APK Files
-        shell: bash
-        run: |
-          set -e
-          OUTPUT="$RUNNER_TEMP/lumora-release-apks"
-          mkdir -p "$OUTPUT"
-
-          COUNT=0
-
-          while IFS= read -r APK; do
-            case "$APK" in
-              */build/outputs/apk/*release*/*.apk)
-                cp "$APK" "$OUTPUT/"
-                COUNT=$((COUNT + 1))
-                ;;
-            esac
-          done < <(find "$ANDROID_ROOT" -type f -path '*/build/outputs/apk/*' -name '*.apk')
-
-          echo "Release APK count: $COUNT"
-
-          if [ "$COUNT" -eq 0 ]; then
-            echo "::error::No Release APK generated."
+          KEYSTORE_PATH="my-upload-key.jks"
+          if [ -n "$UPLOAD_KEYSTORE_BASE64" ]; then
+            printf '%s' "$UPLOAD_KEYSTORE_BASE64" | tr -d '\r\n' | base64 -d > "$KEYSTORE_PATH"
+            ls -lh "$KEYSTORE_PATH"
+          elif [ -f "$KEYSTORE_PATH" ]; then
+            echo "Using existing repository keystore at $KEYSTORE_PATH"
+          else
+            echo "ERROR: Missing $KEYSTORE_PATH and UPLOAD_KEYSTORE_BASE64 secret is not set."
+            echo "Add your real keystore as GitHub Secret UPLOAD_KEYSTORE_BASE64 before running release builds."
             exit 1
           fi
 
-          ls -lh "$OUTPUT"
+      - name: Build Release APK
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        run: ./gradlew --stacktrace assembleRelease
 
-          echo "APK_OUTPUT=$OUTPUT" >> "$GITHUB_ENV"
+      - name: Verify Release APK and print size
+        id: apk
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        run: |
+          APK_PATH=$(find app/build/outputs/apk/release -type f -name "*.apk" ! -name "*unsigned*" | head -n 1)
+          if [ -z "$APK_PATH" ]; then
+            APK_PATH=$(find app/build/outputs/apk/release -type f -name "*.apk" | head -n 1)
+          fi
+          if [ -z "$APK_PATH" ] || [ ! -f "$APK_PATH" ]; then
+            echo "ERROR: Release APK not found."
+            exit 1
+          fi
+          case "$APK_PATH" in
+            *debug*)
+              echo "ERROR: Refusing to upload a Debug APK: $APK_PATH"
+              exit 1
+              ;;
+          esac
+          SIZE_BYTES=$(stat -c%s "$APK_PATH")
+          SIZE_MB=$(awk "BEGIN { printf \"%.2f\", $SIZE_BYTES / 1048576 }")
+          echo "Verified Release APK: $APK_PATH"
+          echo "Release APK size: ${SIZE_MB} MB"
+          echo "apk_path=$APK_PATH" >> "$GITHUB_OUTPUT"
 
-      - name: Upload LUMORA Release APK
+      - name: Upload Release APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: LUMORA-release-APKs
-          path: ${{ env.APK_OUTPUT }}/*.apk
+          name: LUMORA-optimized-release-APK
+          path: ${{ steps.locate.outputs.project_dir }}/${{ steps.apk.outputs.apk_path }}
           if-no-files-found: error
-          compression-level: 1
-          retention-days: 14
