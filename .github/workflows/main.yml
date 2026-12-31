@@ -34,30 +34,31 @@ jobs:
       - name: Setup Gradle cache
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Prepare runner-only test signing for Release APK
+      - name: Create runner-only test keystore at expected path
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: |
-          APP_GRADLE=$(find . -maxdepth 3 -path "*/app/build.gradle*" | head -n 1)
-          if [ -z "$APP_GRADLE" ]; then
-            echo "ERROR: app/build.gradle(.kts) not found."
-            exit 1
+          # Generates a temporary test-only keystore only inside the CI runner (not committed)
+          # so Gradle's release signingConfig validation passes for phone testing.
+          KEYSTORE_FILE="my-upload-key.jks"
+          if [ ! -f "$KEYSTORE_FILE" ]; then
+            keytool -genkeypair -v \
+              -keystore "$KEYSTORE_FILE" \
+              -storetype JKS \
+              -alias upload \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 30 \
+              -storepass android \
+              -keypass android \
+              -dname "CN=LUMORA Test, OU=Test, O=ROZAN, L=NA, S=NA, C=IN"
           fi
-          echo "Patching $APP_GRADLE only inside runner memory/workspace for test APK..."
-          python3 - "$APP_GRADLE" <<'PY'
-          import pathlib, re, sys
-          p = pathlib.Path(sys.argv[1])
-          s = p.read_text(encoding="utf-8")
-          # Remove release signingConfig reference so missing my-upload-key.jks does not block test build
-          s = re.sub(r'^\s*signingConfig\s*=\s*signingConfigs\.release\s*$', '            // signingConfig removed for runner test APK', s, flags=re.M)
-          s = re.sub(r'signingConfig\s+signingConfigs\.release', '// signingConfig removed for runner test APK', s)
-          p.write_text(s, encoding="utf-8")
-          PY
+          ls -lh "$KEYSTORE_FILE"
 
       - name: Build Release APK
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: ./gradlew --stacktrace assembleRelease
 
-      - name: Sign test APK with temporary debug key so Android installs it
+      - name: Verify and sign test Release APK for Android install
         id: sign_test
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: |
@@ -78,12 +79,6 @@ jobs:
           ZIPALIGN="$BUILD_TOOLS_DIR/zipalign"
           APKSIGNER="$BUILD_TOOLS_DIR/apksigner"
 
-          TEST_KS="$RUNNER_TEMP/test-only.keystore"
-          keytool -genkeypair -v -keystore "$TEST_KS" \
-            -alias lumora_test -keyalg RSA -keysize 2048 -validity 30 \
-            -storepass testpass123 -keypass testpass123 \
-            -dname "CN=LUMORA Test, OU=Test, O=ROZAN, L=NA, S=NA, C=IN"
-
           ALIGNED_APK="$RUNNER_TEMP/LUMORA-test-release-aligned.apk"
           SIGNED_APK="$RUNNER_TEMP/LUMORA-test-release-signed.apk"
 
@@ -94,9 +89,13 @@ jobs:
           fi
 
           if [ -x "$APKSIGNER" ]; then
-            "$APKSIGNER" sign --ks "$TEST_KS" \
-              --ks-pass pass:testpass123 --key-pass pass:testpass123 \
-              --out "$SIGNED_APK" "$ALIGNED_APK"
+            "$APKSIGNER" sign \
+              --ks "my-upload-key.jks" \
+              --ks-key-alias upload \
+              --ks-pass pass:android \
+              --key-pass pass:android \
+              --out "$SIGNED_APK" \
+              "$ALIGNED_APK"
             FINAL_APK="$SIGNED_APK"
           else
             FINAL_APK="$ALIGNED_APK"
@@ -104,11 +103,11 @@ jobs:
 
           SIZE_BYTES=$(stat -c%s "$FINAL_APK")
           SIZE_MB=$(awk "BEGIN { printf \"%.2f\", $SIZE_BYTES / 1048576 }")
-          echo "Test Release APK ready: $FINAL_APK"
-          echo "Test Release APK size: ${SIZE_MB} MB"
+          echo "Verified Release APK: $FINAL_APK"
+          echo "Release APK size: ${SIZE_MB} MB"
           echo "final_apk=$FINAL_APK" >> "$GITHUB_OUTPUT"
 
-      - name: Upload Test Release APK artifact
+      - name: Upload Release APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: LUMORA-optimized-release-APK
